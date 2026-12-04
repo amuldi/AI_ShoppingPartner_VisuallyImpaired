@@ -1,0 +1,32 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><title>택 정답 검증</title>
+<style>
+body{margin:0;font:15px -apple-system,sans-serif;background:#f4f5f7;color:#111}
+header{position:sticky;top:0;background:#111;color:#fff;padding:10px 16px;display:flex;gap:10px;align-items:center;z-index:2}
+header b{flex:1}button{font:inherit;padding:8px 14px;border-radius:8px;border:1px solid #999;cursor:pointer;background:#fff;color:#111}
+main{display:grid;grid-template-columns:1fr 420px;gap:16px;padding:16px}
+#pic{height:calc(100vh - 110px);overflow:auto;background:#222;border-radius:10px}#pic img{width:100%;display:block;cursor:zoom-in}#pic img.z{width:220%;cursor:zoom-out}
+label{display:block;margin:0 0 10px;font-weight:600}input,textarea{box-sizing:border-box;width:100%;font:inherit;padding:8px;border:1px solid #bbb;border-radius:8px;margin-top:3px}
+.ok{background:#0a7d33;color:#fff;border:0;width:100%;font-weight:700}small{color:#555;font-weight:400}
+</style>
+<header><b id="st"></b><button id="prev">← 이전</button><button id="next">다음 →</button><button id="save">tags.json 내려받기</button></header>
+<main><div id="pic"><img id="img" alt="택 사진"></div><div id="form"></div></main>
+<script src="labels/draft.js"></script>
+<script>
+const F=[["brand","브랜드"],["product_code","품번"],["price_krw","가격(원, 숫자만)"],["size_label","사이즈"],["composition","혼용률 (한 줄에: 부위,섬유,퍼센트)"],["country_of_origin","제조국"]];
+let D=structuredClone(DRAFT);try{Object.assign(D,JSON.parse(localStorage.getItem("verify")||"{}"))}catch(e){}
+const K=Object.keys(DRAFT);let i=Math.max(0,K.findIndex(k=>!D[k].verified));
+const $=id=>document.getElementById(id),keep=()=>{try{localStorage.setItem("verify",JSON.stringify(D))}catch(e){}};
+function read(){const d=D[K[i]];F.forEach(([f])=>{const v=$(f).value.trim();
+ if(f==="composition")d[f]=v?v.split("\n").filter(Boolean).map(l=>{const a=l.split(",").map(x=>x.trim());return[a[0],a[1]||"",a[2]?Number(a[2].replace("%","")):null]}):[];
+ else d[f]=!v?null:f==="price_krw"?Number(v.replace(/[^0-9]/g,"")):v});}
+function show(){const k=K[i],d=D[k];$("img").src="tags/"+k;$("img").className="";
+ $("st").textContent=`${i+1} / ${K.length}  ${k}  ·  확정 ${K.filter(k=>D[k].verified).length}장 ${d.verified?"✅":""}`;
+ $("form").innerHTML=F.map(([f,n])=>`<label>${n}${f==="composition"?`<textarea id="${f}" rows="5"></textarea>`:`<input id="${f}">`}</label>`).join("")+'<button class="ok" id="ok">사진과 대조 완료 → 다음</button><p><small>사진에 없는 값은 비워 두세요. 사진을 누르면 확대됩니다.</small></p>';
+ F.forEach(([f])=>$(f).value=f==="composition"?(d[f]||[]).map(r=>r.map(x=>x??"").join(",")).join("\n"):d[f]??"");
+ $("form").oninput=()=>{d.verified=false;read();keep()};
+ $("ok").onclick=()=>{read();d.verified=true;keep();if(i<K.length-1)i++;show()};}
+$("img").onclick=e=>e.target.classList.toggle("z");
+$("prev").onclick=()=>{i=Math.max(0,i-1);show()};$("next").onclick=()=>{i=Math.min(K.length-1,i+1);show()};
+$("save").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,1)],{type:"application/json"}));a.download="tags.json";a.click()};
+show();
+</script></html>
