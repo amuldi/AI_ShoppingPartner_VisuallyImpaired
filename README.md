@@ -42,14 +42,17 @@
 3. [주요 기능](#주요-기능)
 4. [사용 기술](#사용-기술)
 5. [아키텍처](#아키텍처)
-6. [계산식](#계산식)
-7. [신뢰 원칙](#신뢰-원칙)
-8. [평가 결과](#평가-결과)
-9. [실행 방법](#실행-방법)
-10. [API](#api)
-11. [파일 구조](#파일-구조)
-12. [한계와 다음 계획](#한계와-다음-계획)
-13. [데이터 출처](#데이터-출처)
+6. [데이터 흐름](#데이터-흐름)
+7. [데이터 구조](#데이터-구조)
+8. [계산식](#계산식)
+9. [신뢰 원칙](#신뢰-원칙)
+10. [평가 결과](#평가-결과)
+11. [문제와 해결](#문제와-해결)
+12. [실행 방법](#실행-방법)
+13. [API](#api)
+14. [파일 구조](#파일-구조)
+15. [한계와 다음 계획](#한계와-다음-계획)
+16. [데이터 출처](#데이터-출처)
 
 ## 개발 목적
 
@@ -144,21 +147,176 @@
 
 ## 아키텍처
 
+### 전체 구성
+
 ```mermaid
-flowchart LR
-    U([사용자]) -->|톡 · 꾹 · 밀기| APP[Expo 앱]
-    APP -->|택 사진| EX[① 택 인식<br>VLM + JSON 스키마]
-    EX --> Q[② 품질 판정<br>하이브리드 RAG]
-    EX --> PR[③ 최저가<br>품번 일치만]
-    KB[(섬유 기준표 25)] --> Q
-    Q --> SC[④ 추천 점수<br>코드 계산]
-    PR --> SC
-    SC -->|출처가 붙은 문장| APP
-    APP -->|음성 질문| AG[ReAct 에이전트<br>도구 5종 + 메모리]
-    AG --> APP
+flowchart TB
+    subgraph APP["앱 · Expo"]
+        UI["음성 홈 · 설정<br>app/src/app"]
+        IO["카메라 · 녹음 · 음성 안내<br>webcam · recorder · speech"]
+        GD["답변 가드<br>guard"]
+        ST[("AsyncStorage<br>설정 · 본 옷")]
+        VL[("IndexedDB<br>질문 녹음 · 답변")]
+    end
+    subgraph SV["서버 · FastAPI"]
+        API["main.py<br>API"]
+        EX["tag_extractor"]
+        QL["quality + knowledge"]
+        PS["naver_shop"]
+        SC["scoring"]
+        AG["agent"]
+        RT["llm_router + gemini<br>폴백"]
+        CA[("data/cache")]
+        SM[("세션 메모리")]
+    end
+    subgraph EXT["외부"]
+        GM["Gemini · Embedding"]
+        NV["네이버 쇼핑<br>(키 필요)"]
+        TT["OpenAI TTS<br>(키 필요)"]
+    end
+    UI --- IO
+    UI --- ST
+    UI --- VL
+    UI -->|HTTP| API
+    API --> EX & QL & PS & SC & AG
+    EX & QL & AG --> RT --> GM
+    PS -.-> NV
+    API -.-> TT
+    API --- CA
+    AG --- SM
+    API -->|응답| GD --> IO
 ```
 
-**AI는 인식·판정·도구 선택, 계산은 코드**가 맡습니다.
+| 계층 | 맡는 일 | 맡지 않는 일 |
+| --- | --- | --- |
+| 앱 | 입력, 음성 안내, 개인 설정과 기록, 답변 필터 | 모델 호출, API 키 보관 |
+| 서버 | 판독, 검색, 점수 계산, 대화, 폴백, 캐시 | 질문 녹음 저장 |
+| 모델 | 이미지 이해, 등급 판정, 도구 선택, 문장 작성 | 추천 점수 계산 |
+
+### 모듈 역할
+
+| 모듈 | 역할 |
+| --- | --- |
+| [`tag_extractor`](backend/app/services/tag_extractor.py) | 사진 회전 보정, 긴 변 1600px 축소, 구조화 판독 |
+| [`tag_summary`](backend/app/services/tag_summary.py) | 택 정보를 안내 문장으로 조립 |
+| [`knowledge`](backend/app/services/knowledge.py) | 기준표 하이브리드 검색, 임베딩 색인 |
+| [`quality`](backend/app/services/quality.py) | 옷 종류 추정, 근거 기반 등급 판정 |
+| [`naver_shop`](backend/app/services/naver_shop.py) | 품번 일치 최저가 검색 |
+| [`scoring`](backend/app/services/scoring.py) | 점수와 출처가 붙은 안내 문장 |
+| [`agent`](backend/app/services/agent.py) | 도구 호출 반복과 대화 메모리 |
+| [`llm_router`](backend/app/services/llm_router.py) · [`gemini`](backend/app/services/gemini.py) | 작업별 모델 배정, 재시도와 폴백 |
+| [`cache`](backend/app/services/cache.py) | 성공 결과 저장과 재사용 |
+| [`tts`](backend/app/services/tts.py) | 서버 음성 합성 |
+
+## 데이터 흐름
+
+### 1. 택 촬영부터 점수까지
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor U as 사용자
+    participant A as 앱
+    participant S as 서버
+    participant M as Gemini
+    U->>A: 화면 톡 (촬영)
+    A->>S: POST /api/tags/extract (사진)
+    S->>M: 사진 + 판독 규칙 + 스키마
+    M-->>S: TagInfo JSON
+    S-->>A: 택 정보 + 안내 문장
+    A-->>U: 음성으로 읽기
+    A->>S: POST /api/evaluate (택 + 설정)
+    par 품질 판정
+        S->>S: 기준표 하이브리드 검색
+        S->>M: 택 + 기준 문서
+        M-->>S: 항목별 등급 + 근거 id
+    and 가격 검색
+        S->>S: 품번 일치 최저가 (키가 있을 때)
+    end
+    S->>S: 코드가 점수 계산
+    S-->>A: 점수 + 출처가 붙은 문장
+    A-->>U: 음성 안내
+```
+
+### 2. 음성 질문
+
+```mermaid
+sequenceDiagram
+    autonumber
+    actor U as 사용자
+    participant A as 앱
+    participant S as 서버 에이전트
+    participant M as Gemini
+    U->>A: 꾹 누르고 말하기
+    A->>A: 녹음 + 브라우저 음성 인식
+    A->>S: POST /api/chat (인식한 글, 현재 택, 본 옷, 설정)
+    loop 최대 4단계
+        S->>M: 대화 메모리 + 현재 상태 + 도구 목록
+        M-->>S: 도구 호출 또는 답변
+        S->>S: 도구를 코드로 실행
+    end
+    S-->>A: 답변 + 사용한 도구
+    A->>A: 답변 가드
+    A-->>U: 음성 안내
+    A->>A: 녹음과 답변 저장
+```
+
+녹음 파일은 서버로 보내지 않고 브라우저에 저장합니다. 서버에는 인식한 글이 전달됩니다.
+
+### 3. 품질 판정 RAG
+
+```mermaid
+flowchart LR
+    T[TagInfo] --> G[옷 종류 추정<br>충전재 · 품명]
+    T --> F[섬유 목록]
+    G & F --> Q[검색 질의]
+    Q --> H[코사인 유사도<br>+ 일치 가산 0.25]
+    KB[(기준표 25)] --> H
+    H --> D[관련 문서 + 일반 규칙]
+    D --> L[LLM 등급 + 근거 id]
+    L --> V{검색된 문서를<br>인용했는가}
+    V -->|예| OK[등급 사용]
+    V -->|아니오| UK[unknown]
+```
+
+임베딩 호출이 실패하면 섬유·옷 종류 일치만으로 문서를 고릅니다.
+
+### 4. 모델 호출과 폴백
+
+```mermaid
+flowchart LR
+    R[요청] --> C{모델 호출<br>제한 30초}
+    C -->|성공| OK[결과]
+    C -->|429 · 500 · 503| RE[한 번 재시도]
+    RE -->|실패| NX[다음 모델]
+    C -->|시간 초과| NX
+    NX --> C
+```
+
+| 실패 종류 | 해당 모델을 뒤로 미루는 시간 |
+| --- | --- |
+| 일시 과부하 | 5분 |
+| 응답 없음 | 15분 |
+| 일일 한도 소진 | 1시간 |
+
+## 데이터 구조
+
+| 구조 | 주요 필드 |
+| --- | --- |
+| `TagInfo` | `readability`, `brand`, `product_name`, `product_code`, `size`, `price`, `composition[]`, `care[]`, `warnings[]`, `country_of_origin`, `uncertain_fields[]` |
+| `QualityJudgment` | `grades[]` = `criterion`, `grade`, `reason`, `evidence[]` |
+| `Prefs` | `budget_krw`, `weights`(0~5), `preferred_brands[]`, `my_sizes[]` |
+| 평가 응답 | `score`, `quality`, `price`, `speech[]`, `cached`, `latency_s` |
+| 대화 응답 | `reply`, `speech[]`, `tools_used[]`, `model`, `latency_s` |
+
+정의는 [`backend/app/schemas.py`](backend/app/schemas.py)에 있습니다.
+
+| 자료 | 저장 위치 | 지우는 방법 |
+| --- | --- | --- |
+| 설정, 본 옷 목록 | 기기 AsyncStorage | 설정에서 수정 · 기록 삭제 |
+| 질문 녹음 | 브라우저 IndexedDB | 설정 화면 |
+| 대화 메모리 (최근 12개 메시지) | 서버 메모리 | 대화 초기화 API, 서버 종료 |
+| 판독 · 품질 · 최저가 결과 | `data/cache/` | 파일 삭제 |
 
 ## 계산식
 
@@ -205,6 +363,33 @@ flowchart LR
 - 정답은 모델 판독 초안을 **한 사람이** 사진과 대조해 만들었으므로 초안의 영향을 받았을 수 있습니다.
 - 틀린 1건은 지워진 겉감의 섬유명을 추측한 경우입니다.
 - 이 수치는 **택 읽기** 정확도입니다. 품질 판정의 정확도는 정답 데이터가 없어 측정하지 못했습니다.
+
+### 항목별 결과
+
+| 항목 | 일치 | 정답에 값이 있는 사진 |
+| --- | --- | --- |
+| 브랜드 | 37 / 37 | 11 |
+| 품번 | 37 / 37 | 13 |
+| 가격 | 37 / 37 | **2** |
+| 사이즈 | 37 / 37 | 15 |
+| 혼용률 | 36 / 37 | 26 |
+| 제조국 | 37 / 37 | 16 |
+
+값이 없는 항목을 비워 둔 것도 일치로 셉니다. 특히 가격은 표본이 2장뿐이라 정확하다고 단정할 수 없습니다.
+
+### 품질 판정 일관성
+
+옷 5벌을 3회씩 판정했을 때 세 번 모두 같은 항목은 **60%**(12 / 20)였습니다. 표본이 작고 모델이 섞여 있으며, temperature 0이어도 등급이 달라질 수 있었습니다.
+
+## 문제와 해결
+
+| 문제 | 대응 |
+| --- | --- |
+| 흐린 사진이 직전 옷 정보를 덮어씀 | 읽지 못한 사진은 현재 옷을 바꾸지 않음 |
+| 긴 대기 중 아무 소리가 없음 | 주기적인 음성 안내와 취소 |
+| 컴퓨터에서 카메라 대신 파일 창이 열림 | 웹캠 촬영 화면 |
+| 가격이 없는데 "예산 안"이라고 답함 | 앱 답변 가드와 서버 규칙 보강 (완전 차단은 아님) |
+| 무료 한도와 모델 과부하 | 폴백과 결과 캐시 |
 
 ## 실행 방법
 
