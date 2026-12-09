@@ -1,6 +1,6 @@
 """기준표 검색 (RAG의 Retrieval).
 
-하이브리드 검색: 메타데이터 일치(택의 섬유·옷 종류) 가산점 + Gemini 임베딩 코사인 유사도.
+하이브리드 검색: 메타데이터 일치(택의 섬유·옷 종류) 가산점 + Qwen3-Embedding(엘리스 Ollama) 코사인 유사도.
 문서 임베딩은 한 번 계산해 data/knowledge/index_<모델>.json에 캐시한다(문서 내용이 바뀌면 다시 계산).
 임베딩 호출이 실패하면 메타데이터 일치만으로 고른다.
 """
@@ -11,13 +11,11 @@ import threading
 from dataclasses import dataclass
 from functools import lru_cache
 
-from google.genai import types
-
 from app.config import DATA_DIR, EMBED_MODEL
-from app.services.gemini import get_client
+from app.services.qwen import embed_local
 
 KB_PATH = DATA_DIR / "knowledge" / "criteria.json"
-INDEX_PATH = DATA_DIR / "knowledge" / f"index_{EMBED_MODEL}.json"
+INDEX_PATH = DATA_DIR / "knowledge" / f"index_{EMBED_MODEL.replace(':', '_')}.json"
 META_BONUS = 0.25  # 섬유·옷 종류가 직접 일치하는 문서 가산점
 _lock = threading.Lock()
 
@@ -48,10 +46,7 @@ def _digest(c: Chunk) -> str:
 
 
 def _embed(texts: list[str], task_type: str) -> list[list[float]]:
-    resp = get_client().models.embed_content(
-        model=EMBED_MODEL, contents=texts, config=types.EmbedContentConfig(task_type=task_type)
-    )
-    return [e.values for e in resp.embeddings]
+    return embed_local(texts, EMBED_MODEL, is_query=task_type == "RETRIEVAL_QUERY")
 
 
 def _doc_vectors() -> dict[str, list[float]]:

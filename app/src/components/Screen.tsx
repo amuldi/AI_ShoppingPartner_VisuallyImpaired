@@ -9,8 +9,11 @@ export function Screen({ title, subtitle, right, children }: { title: string; su
   const c = useTheme();
   const insets = useSafeAreaInsets();
   return (
-    <ScrollView style={{ flex: 1, backgroundColor: c.bg }} keyboardShouldPersistTaps="handled"
-      contentContainerStyle={[styles.content, { paddingTop: insets.top + 12, paddingBottom: insets.bottom + 48 }]}>
+    <ScrollView
+      style={{ flex: 1, backgroundColor: c.bg }}
+      keyboardShouldPersistTaps="handled"
+      contentContainerStyle={[styles.content, { paddingTop: insets.top + 12, paddingBottom: insets.bottom + 48 }]}
+    >
       <View style={styles.header}>
         <View style={{ flex: 1, gap: 2 }}>
           {subtitle && <Text style={[styles.subtitle, { color: c.sub }]}>{subtitle}</Text>}

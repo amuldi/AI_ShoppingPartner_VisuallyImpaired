@@ -1,4 +1,4 @@
-"""자연스러운 음성 안내 (OpenAI TTS).
+"""자연스러운 음성 안내 (OpenAI TTS, 키가 없으면 무료 Edge TTS 신경망 음성).
 
 같은 문장은 data/cache/tts/에 mp3로 저장해 다시 만들지 않는다(버튼 설명처럼 반복되는 문장은 한 번만 과금).
 키가 없거나 호출이 실패하면 None을 돌려주고, 앱은 기기 음성으로 대체한다.
@@ -7,6 +7,7 @@
 import hashlib
 import json
 import logging
+import os
 import urllib.request
 
 from app.config import DATA_DIR, OPENAI_API_KEY, OPENAI_TTS_MODEL, OPENAI_TTS_VOICE
@@ -20,11 +21,50 @@ INSTRUCTIONS = (
 )
 
 
+EDGE_VOICE = os.environ.get("MOTI_EDGE_VOICE", "ko-KR-SunHiNeural")
+
+
+def _edge_ok() -> bool:
+    try:
+        import edge_tts  # noqa: F401
+        return True
+    except ImportError:
+        return False
+
+
 def available() -> bool:
-    return bool(OPENAI_API_KEY)
+    return bool(OPENAI_API_KEY) or _edge_ok()
+
+
+def _edge(text: str) -> bytes | None:
+    """무료 Microsoft Edge 신경망 음성. 키가 필요 없지만 인터넷 연결이 필요하다.
+    일시적 429/연결 끊김이 잦아 최대 3번 짧게 재시도한다."""
+    import asyncio
+    import time
+    import edge_tts
+
+    async def run():
+        out = bytearray()
+        async for chunk in edge_tts.Communicate(text, EDGE_VOICE).stream():
+            if chunk["type"] == "audio":
+                out += chunk["data"]
+        return bytes(out)
+
+    for attempt in range(3):
+        try:
+            audio = asyncio.run(run())
+            if audio:
+                return audio
+        except Exception as e:
+            log.warning("Edge TTS 시도 %d/3 실패: %s", attempt + 1, e)
+        if attempt < 2:
+            time.sleep(0.25 * (attempt + 1))
+    return None
 
 
 def _key(text: str) -> str:
+    if not OPENAI_API_KEY:
+        return hashlib.sha256(f"edge|{EDGE_VOICE}|{text}".encode()).hexdigest()[:24]
     return hashlib.sha256(f"{OPENAI_TTS_MODEL}|{OPENAI_TTS_VOICE}|{INSTRUCTIONS}|{text}".encode()).hexdigest()[:24]
 
 
@@ -38,6 +78,13 @@ def synthesize(text: str):
         return path
     if not available():
         return None
+    if not OPENAI_API_KEY:
+        audio = _edge(text)
+        if not audio:
+            return None
+        TTS_DIR.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(audio)
+        return path
     body = json.dumps({
         "model": OPENAI_TTS_MODEL,
         "voice": OPENAI_TTS_VOICE,

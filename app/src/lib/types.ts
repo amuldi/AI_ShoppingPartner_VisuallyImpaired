@@ -55,7 +55,7 @@ export type EvaluateResponse = {
     lines: Line[];
   };
   quality: { available: boolean; garment_type: string };
-  price: { status: 'ok' | 'not_found' | 'no_code' | 'no_key' | 'error' | 'skipped'; lowest: PriceMatch | null };
+  price: { status: 'ok' | 'similar' | 'not_found' | 'no_code' | 'no_key' | 'error' | 'skipped'; lowest: PriceMatch | null };
   speech: string[];
   cached?: boolean;
   latency_s: number;
@@ -73,6 +73,30 @@ export type HistoryItem = {
   speech: string[];
 };
 
+// ───── 영구 저장되는 사용자 체형·취향 프로필 ─────
+export type UserProfile = {
+  onboarded: boolean;
+  height_cm: number | null;
+  weight_kg: number | null;
+  body_type: string | null;
+  preferred_styles: string[];
+  preferred_fabrics: string[];
+  avoid_notes: string[];
+  summary: string | null;
+};
+
+export type StyleSignal = {
+  query: string;
+  style: string;
+  at: number;
+};
+
+export type ProfileUpdateProposal = {
+  action: 'saved' | 'propose' | 'dismissed';
+  profile: UserProfile | null;
+  reason: string | null;
+};
+
 // ───── 대화형 쇼핑 에이전트 (/api/chat) ─────
 export type ToolTrace = { tool: string; label: string; summary: string };
 
@@ -80,6 +104,8 @@ export type ChatResponse = {
   reply: string;
   speech: string[];
   tools_used: ToolTrace[];
+  profile_update?: ProfileUpdateProposal | null;
+  detected_style?: string | null;
   model: string;
   latency_s: number;
 };

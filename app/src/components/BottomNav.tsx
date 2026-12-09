@@ -17,15 +17,15 @@ const ITEMS: Item[] = [
   { path: '/settings', label: '설정', hint: '예산, 중요도, 화면과 음성을 정합니다.', icon: 'settings' },
 ];
 
-export const NAV_HEIGHT = 96;
+export const NAV_HEIGHT = 86;
 
-/** 화면 아래 고정 탭바. 모든 탭에 아이콘과 이름을 함께 보여 주고, 선택된 탭은 채운 아이콘과 초록 점으로 표시 */
+/** 화면 아래 고정 탭바. 모든 탭에 아이콘과 이름을 함께 보여 주고, 선택된 탭은 채운 아이콘과 강조 점으로 표시 */
 export function BottomNav() {
   const c = useTheme();
   const path = usePathname();
   const insets = useSafeAreaInsets();
   return (
-    <View style={[styles.bar, { backgroundColor: c.nav.bg, borderColor: c.nav.border, paddingBottom: Math.max(insets.bottom, Platform.OS === 'web' ? 24 : 10) }]}>
+    <View style={[styles.bar, { backgroundColor: c.nav.bg, borderColor: c.nav.border, paddingBottom: Math.max(insets.bottom, Platform.OS === 'web' ? 18 : 10) }]}>
       {ITEMS.map((it) => {
         const active = path === it.path;
         const color = active ? c.nav.activeFg : c.nav.fg;

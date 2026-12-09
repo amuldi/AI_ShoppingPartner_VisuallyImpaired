@@ -61,7 +61,7 @@ function Toggle({ label, hint, value, onChange }: { label: string; hint: string;
 
 export default function SettingsScreen() {
   const c = useTheme();
-  const { prefs, setPrefs, ui, setUi, clearHistory, clearChatMessages, setCurrent, chatSessionId } = useStore();
+  const { prefs, setPrefs, ui, setUi, profile, resetProfile, clearHistory, clearChatMessages, setCurrent, chatSessionId } = useStore();
   // 바꾸는 즉시 저장한다. 입력 중인 글자는 draft에 두고, 건드리지 않은 칸은 저장된 값을 보여 준다
   const [draft, setDraft] = useState<{ budget?: string; brands?: string; sizes?: string }>({});
   const [confirming, setConfirming] = useState(false);
@@ -122,6 +122,27 @@ export default function SettingsScreen() {
         </Touchable>
       }>
       <Card>
+        <Text style={[styles.cardTitle, { color: c.text }]}>기억된 내 체형·취향</Text>
+        <Text style={[styles.example, { color: profile.onboarded ? c.text : c.sub, lineHeight: 26 }]}>
+          {profile.onboarded && profile.summary
+            ? profile.summary
+            : '아직 등록되지 않았어요. 첫 화면에서 마이크로 키·체형과 좋아하는 옷 스타일을 말씀해 주세요.'}
+        </Text>
+        {profile.onboarded && (
+          <BigButton
+            label="체형·취향 초기화"
+            icon="person-remove-outline"
+            variant="ghost"
+            hint="저장된 신체 정보와 취향 기록을 지우고 처음부터 다시 등록합니다."
+            onPress={() => {
+              resetProfile();
+              say(['저장된 체형과 취향 정보를 지웠습니다. 첫 화면에서 다시 말씀해 주세요']);
+            }}
+          />
+        )}
+      </Card>
+
+      <Card>
         <Text style={[styles.cardTitle, { color: c.text }]}>쇼핑 기준 (바로 저장)</Text>
         <Field label="예산 (원)" value={budget} onChange={setBudget} example="예: 100000" keyboardType="number-pad" />
         <Field label="선호 브랜드 (쉼표로 구분)" value={brands} onChange={setBrands} example="예: 유니클로, Columbia" />
@@ -158,7 +179,7 @@ export default function SettingsScreen() {
           hint="지금 쓰는 안내 목소리로 예시 문장을 읽어 줍니다."
           onPress={() => say([usingNaturalVoice()
             ? '안녕하세요. 자연스러운 목소리로 안내해 드릴게요. 추천 점수 85점입니다.'
-            : '안녕하세요. 지금은 기기 목소리로 안내합니다. 자연스러운 목소리를 쓰려면 서버에 오픈에이아이 키를 넣어 주세요.'])} />
+            : '안녕하세요. 지금은 기기 목소리로 안내합니다. 서버 연결이 확인되면 자연스러운 목소리로 바뀝니다.'])} />
       </Card>
 
       <BigButton label={confirming ? '한 번 더 누르면 삭제' : '음성 기록 지우기'} icon="trash" variant="secondary"

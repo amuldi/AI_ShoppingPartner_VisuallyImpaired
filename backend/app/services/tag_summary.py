@@ -28,7 +28,8 @@ def summarize_tag(tag: TagInfo) -> list[str]:
     if tag.price and tag.price.amount_krw:
         s = f"가격 {_won(tag.price.amount_krw)}"
         if tag.price.original_krw and tag.price.original_krw > tag.price.amount_krw:
-            s += f", 원래 {_won(tag.price.original_krw)}에서 할인"
+            pct = round((1 - tag.price.amount_krw / tag.price.original_krw) * 100)
+            s = f"정가 {_won(tag.price.original_krw)}에서 {pct}퍼센트 할인된 {_won(tag.price.amount_krw)}"
         lines.append(s)
 
     if tag.size and (tag.size.label or tag.size.body):
@@ -46,6 +47,14 @@ def summarize_tag(tag: TagInfo) -> list[str]:
 
     if tag.color:
         lines.append(f"색상 표기 {tag.color}")
+    if tag.other_price_tags:
+        lines.append("가격택이 여러 장 겹쳐 보여요. 위에서 읽은 건 맨 앞 택이에요.")
+        for o in tag.other_price_tags:
+            bits = [x for x in [o.position, f"사이즈 {o.size_label}" if o.size_label else None,
+                                f"가격 {_won(o.amount_krw)}" if o.amount_krw else None] if x]
+            if bits:
+                lines.append("다른 택: " + ", ".join(bits))
+        lines.append("정확하게 확인하려면 택을 한 장씩 따로 찍어 주세요.")
 
     for part in tag.composition:
         fibers = ", ".join(

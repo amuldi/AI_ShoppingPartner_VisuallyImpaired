@@ -3,7 +3,7 @@
 점수는 여기서 만들지 않는다. 등급 → 점수 변환과 가중치 계산은 scoring.py(코드)가 한다.
 """
 from app.schemas import Criterion, CriterionGrade, GarmentType, Grade, QualityJudgment, TagInfo
-from app.services.knowledge import retrieve
+from app.services.knowledge import _fiber_hit, load_chunks, retrieve
 from app.services.llm_router import generate_structured
 
 CRITERION_KO = {
@@ -76,11 +76,42 @@ def all_fibers(tag: TagInfo) -> list[str]:
     return seen
 
 
+MAIN_PARTS = ("겉감", "본체")
+JUDGE_PARTS = MAIN_PARTS + ("충전재",)
+
+
+def main_fibers(tag: TagInfo) -> list[str]:
+    """내구성·착용감 판정 기준 섬유 (겉감/본체, 부위 표기가 없으면 첫 부위)"""
+    parts = [p for p in tag.composition if p.part.startswith(MAIN_PARTS)] or tag.composition[:1]
+    return list(dict.fromkeys(f.fiber for p in parts for f in p.fibers))
+
+
+def judged_fibers(tag: TagInfo) -> list[str]:
+    """기준표 검색에 쓸 섬유: 겉감·본체·충전재. 안감·배색·주머니감에만 있는 섬유는 판정 근거가 아니므로 뺀다."""
+    parts = [p for p in tag.composition if p.part.startswith(JUDGE_PARTS)] or tag.composition[:1]
+    return list(dict.fromkeys(f.fiber for p in parts for f in p.fibers))
+
+
 def _describe(tag: TagInfo, garment: GarmentType) -> str:
     lines = [f"옷 종류: {garment.value} (용도 적합성은 '{FITNESS_FOCUS[garment]}' 기준)"]
     for part in tag.composition:
         fibers = ", ".join(f"{f.fiber} {f.percent:g}%" if f.percent is not None else f.fiber for f in part.fibers)
         lines.append(f"소재 - {part.part}: {fibers}")
+    # 작은 로컬 모델이 안감·충전재 섬유를 겉감 장점으로 잘못 쓰는 일이 있어(실측), 판정 기준 부위를 코드가 미리 정리해 준다.
+    def fibers_of(prefixes: tuple[str, ...]) -> str:
+        picked = [p for p in tag.composition if p.part.startswith(prefixes)]
+        return "; ".join(
+            ", ".join(f"{f.fiber} {f.percent:g}%" if f.percent is not None else f.fiber for f in p.fibers) for p in picked
+        )
+    main = fibers_of(("겉감", "본체")) or (
+        ", ".join(f"{f.fiber}" for f in tag.composition[0].fibers) if tag.composition else ""
+    )
+    lines.append(f"▶ 내구성·착용감 판정 기준(겉감): {main or '정보 없음'}")
+    if garment == GarmentType.padding:
+        lines.append(f"▶ 보온(용도 적합성) 판정 기준(충전재): {fibers_of(('충전재',)) or '정보 없음'}")
+    others = [p.part for p in tag.composition if not p.part.startswith(("겉감", "본체", "충전재"))]
+    if others:
+        lines.append(f"▶ {', '.join(others)}의 섬유는 참고만 하고 내구성·착용감의 근거로 쓰지 않는다.")
     lines.append("세탁 표시: " + (", ".join(c.instruction for c in tag.care) if tag.care else "없음"))
     if tag.warnings:
         lines.append("주의 문구: " + ", ".join(tag.warnings))
@@ -95,17 +126,22 @@ def judge_quality(tag: TagInfo, garment: GarmentType | None = None, model: str |
         return {"available": False, "garment_type": garment.value, "reason": "택에 소재 정보가 없습니다.",
                 "grades": [], "retrieval": None, "meta": None}
 
-    docs, retrieval = retrieve(fibers, garment.value)
+    docs, retrieval = retrieve(judged_fibers(tag) or fibers, garment.value)
     doc_text = "\n\n".join(f"[{d.id}] {d.title}\n{d.text}" for d in docs)
     contents = [f"[옷 정보]\n{_describe(tag, garment)}\n\n[기준 문서]\n{doc_text}\n\n위 옷의 네 항목을 판정해."]
     judgment, meta = generate_structured("quality_judge", SYSTEM_PROMPT, contents, QualityJudgment, model=model)
 
     # 후처리: 항목 누락·중복 정리, 검색되지 않은 문서 id 제거(근거 위조 방지)
     valid_ids = {d.id for d in docs}
+    # 내구성·착용감은 겉감 섬유 문서(또는 옷 종류·일반 규칙 문서)만 근거로 인정한다.
+    main = set(main_fibers(tag))
+    chunk_fibers = {c.id: c.fibers for c in load_chunks()}
+    main_ok = {i for i in valid_ids if not chunk_fibers.get(i) or _fiber_hit(chunk_fibers[i], main)}
     by_crit: dict[Criterion, CriterionGrade] = {}
     for g in judgment.grades:
         if g.criterion not in by_crit:
-            g.evidence = [e for e in g.evidence if e in valid_ids]
+            allowed = main_ok if g.criterion in (Criterion.durability, Criterion.comfort) else valid_ids
+            g.evidence = [e for e in g.evidence if e in allowed]
             if g.grade != Grade.unknown and not g.evidence:
                 g.grade = Grade.unknown  # 근거 없는 판정은 쓰지 않는다
             by_crit[g.criterion] = g

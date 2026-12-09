@@ -1,0 +1,2286 @@
+{
+ "synthetic/comp_01.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    80.0
+   ],
+   [
+    "본체",
+    "나일론",
+    20.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/combo_01.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "easy",
+  "brand": "URBAN MILL",
+  "product_code": "MM661-44",
+  "price_krw": null,
+  "size_label": "90",
+  "composition": [
+   [
+    "본체",
+    "울",
+    50.0
+   ],
+   [
+    "본체",
+    "아크릴",
+    50.0
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "synthetic/price_01.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "KELA",
+  "product_code": "UT7W59PT510",
+  "price_krw": 299000,
+  "size_label": "100(L)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/combo_02.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "medium",
+  "brand": "SOLEIL",
+  "product_code": "MM181-71",
+  "price_krw": null,
+  "size_label": "105(XL)",
+  "composition": [
+   [
+    "본체",
+    "울",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/care_01.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    100.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/price_02.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "SOLEIL",
+  "product_code": "SL1K28TS520",
+  "price_krw": 149000,
+  "size_label": "FREE",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/combo_03.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "medium",
+  "brand": "BASIC LAB",
+  "product_code": "MM247-90",
+  "price_krw": null,
+  "size_label": "XL",
+  "composition": [
+   [
+    "본체",
+    "울",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/care_02.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/care_03.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    60.0
+   ],
+   [
+    "본체",
+    "폴리에스터",
+    40.0
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "synthetic/comp_02.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/comp_03.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ],
+   [
+    "충전재",
+    "거위솜털",
+    90.0
+   ],
+   [
+    "충전재",
+    "거위깃털",
+    10.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/price_03.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "사계절",
+  "product_code": "CP6F95SH926",
+  "price_krw": 129000,
+  "size_label": "32",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_04.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/price_04.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "hard",
+  "brand": "SOLEIL",
+  "product_code": "MM5A48JK870",
+  "price_krw": 19900,
+  "size_label": "XXL",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_05.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "아크릴",
+    70.0
+   ],
+   [
+    "본체",
+    "나일론",
+    30.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/care_04.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "나일론",
+    100.0
+   ]
+  ],
+  "country_of_origin": "방글라데시"
+ },
+ "synthetic/size_01.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "S",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/care_05.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "나일론",
+    100.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/combo_04.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "medium",
+  "brand": "GRAYWELL",
+  "product_code": "NF734-64",
+  "price_krw": null,
+  "size_label": "95(M)",
+  "composition": [
+   [
+    "본체",
+    "면",
+    98.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    2.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/price_05.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "하루결",
+  "product_code": "CP6B74PT724",
+  "price_krw": 24900,
+  "size_label": "XXL",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_06.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ],
+   [
+    "충전재",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/comp_07.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    50.0
+   ],
+   [
+    "본체",
+    "아크릴",
+    50.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/size_02.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "easy",
+  "brand": "사계절",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "32",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/combo_05.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "medium",
+  "brand": "숲길",
+  "product_code": "LK815-87",
+  "price_krw": null,
+  "size_label": "32",
+  "composition": [
+   [
+    "본체",
+    "면",
+    95.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    5.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/size_03.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "34",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/care_06.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    95.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    5.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/price_06.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "NORDIC FIT",
+  "product_code": "MM7F39TS255",
+  "price_krw": 59000,
+  "size_label": "90",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_08.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "레이온",
+    70.0
+   ],
+   [
+    "본체",
+    "나일론",
+    30.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/care_07.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    50.0
+   ],
+   [
+    "본체",
+    "아크릴",
+    50.0
+   ]
+  ],
+  "country_of_origin": "방글라데시"
+ },
+ "synthetic/care_08.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/care_09.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    100.0
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "synthetic/comp_09.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    80.0
+   ],
+   [
+    "본체",
+    "나일론",
+    20.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/comp_10.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "울",
+    70.0
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    30.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/size_04.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "medium",
+  "brand": "하루결",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "XL",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_11.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "synthetic/care_10.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/care_11.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "울",
+    70.0
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    30.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "synthetic/size_05.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "hard",
+  "brand": "URBAN MILL",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "34",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_12.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100.0
+   ],
+   [
+    "안감",
+    "나일론",
+    100.0
+   ],
+   [
+    "충전재",
+    "오리솜털",
+    80.0
+   ],
+   [
+    "충전재",
+    "오리깃털",
+    20.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/size_06.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "90",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_07.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "숲길",
+  "product_code": "MM5F82JK623",
+  "price_krw": 29900,
+  "size_label": "100(L)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_08.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "하루결",
+  "product_code": "LK4F77JK935",
+  "price_krw": 99000,
+  "size_label": "95(M)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/care_12.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "나일론",
+    100.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/combo_06.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "hard",
+  "brand": "HANDEL",
+  "product_code": "MM548-55",
+  "price_krw": null,
+  "size_label": "XL",
+  "composition": [
+   [
+    "본체",
+    "울",
+    80.0
+   ],
+   [
+    "본체",
+    "나일론",
+    20.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/comp_13.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    65.0
+   ],
+   [
+    "본체",
+    "레이온",
+    30.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    5.0
+   ]
+  ],
+  "country_of_origin": "방글라데시"
+ },
+ "synthetic/price_09.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "BLUE ORCA",
+  "product_code": "MM7F40TS151",
+  "price_krw": 39900,
+  "size_label": "S",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/size_07.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "easy",
+  "brand": "달빛공방",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "28",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_14.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    60.0
+   ],
+   [
+    "본체",
+    "폴리에스터",
+    40.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/price_10.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "GRAYWELL",
+  "product_code": "SL9A13KN676",
+  "price_krw": 79000,
+  "size_label": "95",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/size_08.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "medium",
+  "brand": "ALPEN",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "FREE",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_15.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    98.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    2.0
+   ]
+  ],
+  "country_of_origin": "방글라데시"
+ },
+ "synthetic/price_11.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "달빛공방",
+  "product_code": "HG1A80JK301",
+  "price_krw": 19900,
+  "size_label": "XL",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/care_13.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "울",
+    70.0
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    30.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "방글라데시"
+ },
+ "synthetic/comp_16.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    96.0
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    4.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/comp_17.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ],
+   [
+    "충전재",
+    "거위솜털",
+    90.0
+   ],
+   [
+    "충전재",
+    "거위깃털",
+    10.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/comp_18.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    50.0
+   ],
+   [
+    "본체",
+    "아크릴",
+    50.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/price_12.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "BASIC LAB",
+  "product_code": "NF2W31JK204",
+  "price_krw": 69900,
+  "size_label": "95",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/care_14.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "나일론",
+    100.0
+   ]
+  ],
+  "country_of_origin": "방글라데시"
+ },
+ "synthetic/comp_19.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "레이온",
+    70.0
+   ],
+   [
+    "본체",
+    "나일론",
+    30.0
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "synthetic/price_13.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "ALPEN",
+  "product_code": "UT8A21PT851",
+  "price_krw": 89000,
+  "size_label": "34",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/care_15.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    95.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    5.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/size_09.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "105",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_14.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "hard",
+  "brand": "PINEWOOD",
+  "product_code": "HG3B54TS263",
+  "price_krw": 49000,
+  "size_label": "FREE",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_15.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "BLUE ORCA",
+  "product_code": "NF9A52KN178",
+  "price_krw": 189000,
+  "size_label": "32",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_20.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    95.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    5.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/size_10.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "34",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/size_11.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "easy",
+  "brand": "HANDEL",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "28",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_21.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "면",
+    100.0
+   ],
+   [
+    "안감",
+    "면",
+    100.0
+   ]
+  ],
+  "country_of_origin": "방글라데시"
+ },
+ "synthetic/combo_07.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "hard",
+  "brand": "마루",
+  "product_code": "NF975-99",
+  "price_krw": null,
+  "size_label": "105",
+  "composition": [
+   [
+    "본체",
+    "아크릴",
+    70.0
+   ],
+   [
+    "본체",
+    "나일론",
+    30.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/price_16.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "hard",
+  "brand": "URBAN MILL",
+  "product_code": "MM7K15JK699",
+  "price_krw": 34900,
+  "size_label": "105(XL)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_22.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100.0
+   ],
+   [
+    "안감",
+    "나일론",
+    100.0
+   ],
+   [
+    "충전재",
+    "오리솜털",
+    80.0
+   ],
+   [
+    "충전재",
+    "오리깃털",
+    20.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/price_17.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "hard",
+  "brand": "NORDIC FIT",
+  "product_code": "CP3F64TS143",
+  "price_krw": 229000,
+  "size_label": "105",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_18.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "오르다",
+  "product_code": "SL1K56TS393",
+  "price_krw": 259000,
+  "size_label": "95(M)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/size_12.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "easy",
+  "brand": "모아니",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "110",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_19.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "hard",
+  "brand": "숲길",
+  "product_code": "CP5B91SH707",
+  "price_krw": 229000,
+  "size_label": "XXL",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_20.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "hard",
+  "brand": "NORDIC FIT",
+  "product_code": "UT2F59JK479",
+  "price_krw": 149000,
+  "size_label": "105(XL)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_23.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    50.0
+   ],
+   [
+    "본체",
+    "아크릴",
+    50.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/comp_24.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "아크릴",
+    70.0
+   ],
+   [
+    "본체",
+    "나일론",
+    30.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/price_21.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "VELLA",
+  "product_code": "MM7C98PT796",
+  "price_krw": 19900,
+  "size_label": "S",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_22.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "BLUE ORCA",
+  "product_code": "LK8K34TS902",
+  "price_krw": 299000,
+  "size_label": "S",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_23.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "MOREN",
+  "product_code": "SL1C36KN405",
+  "price_krw": 69900,
+  "size_label": "30",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/size_13.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "medium",
+  "brand": "ALPEN",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "FREE",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/combo_08.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "hard",
+  "brand": "HANDEL",
+  "product_code": "SL715-15",
+  "price_krw": null,
+  "size_label": "XXL",
+  "composition": [
+   [
+    "본체",
+    "면",
+    60.0
+   ],
+   [
+    "본체",
+    "폴리에스터",
+    40.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/combo_09.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "hard",
+  "brand": "HANDEL",
+  "product_code": "SL801-88",
+  "price_krw": null,
+  "size_label": "100(L)",
+  "composition": [
+   [
+    "본체",
+    "면",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/comp_25.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/price_24.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "달빛공방",
+  "product_code": "NF6W18JK393",
+  "price_krw": 189000,
+  "size_label": "105",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/combo_10.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "hard",
+  "brand": "하루결",
+  "product_code": "SL739-15",
+  "price_krw": null,
+  "size_label": "L",
+  "composition": [
+   [
+    "본체",
+    "울",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/care_16.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "면",
+    100.0
+   ],
+   [
+    "안감",
+    "면",
+    100.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/combo_11.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "easy",
+  "brand": "SOLEIL",
+  "product_code": "SL280-93",
+  "price_krw": null,
+  "size_label": "28",
+  "composition": [
+   [
+    "본체",
+    "레이온",
+    70.0
+   ],
+   [
+    "본체",
+    "나일론",
+    30.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/price_25.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "easy",
+  "brand": "온결",
+  "product_code": "CP4C20TS774",
+  "price_krw": 99000,
+  "size_label": "34",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_26.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/price_26.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "hard",
+  "brand": "온결",
+  "product_code": "HG5A49KN123",
+  "price_krw": 89000,
+  "size_label": "28",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/comp_27.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100.0
+   ],
+   [
+    "안감",
+    "나일론",
+    100.0
+   ],
+   [
+    "충전재",
+    "오리솜털",
+    80.0
+   ],
+   [
+    "충전재",
+    "오리깃털",
+    20.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/comp_28.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ],
+   [
+    "충전재",
+    "거위솜털",
+    90.0
+   ],
+   [
+    "충전재",
+    "거위깃털",
+    10.0
+   ]
+  ],
+  "country_of_origin": "방글라데시"
+ },
+ "synthetic/size_14.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "90",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/size_15.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "95(M)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/combo_12.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "easy",
+  "brand": "URBAN MILL",
+  "product_code": "LK880-21",
+  "price_krw": null,
+  "size_label": "S",
+  "composition": [
+   [
+    "본체",
+    "면",
+    98.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    2.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/price_27.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "ALPEN",
+  "product_code": "CP5F83JK256",
+  "price_krw": 259000,
+  "size_label": "105",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/size_16.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "30",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/care_17.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    100.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/comp_29.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    60.0
+   ],
+   [
+    "본체",
+    "폴리에스터",
+    40.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/combo_13.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "hard",
+  "brand": "MIRO",
+  "product_code": "LK487-36",
+  "price_krw": null,
+  "size_label": "XL",
+  "composition": [
+   [
+    "본체",
+    "면",
+    60.0
+   ],
+   [
+    "본체",
+    "폴리에스터",
+    40.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/price_28.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "오르다",
+  "product_code": "UT1B27PT645",
+  "price_krw": 149000,
+  "size_label": "34",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_29.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "마루",
+  "product_code": "HG5A29SH875",
+  "price_krw": 69900,
+  "size_label": "95(M)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_30.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "HANDEL",
+  "product_code": "LK8F47KN323",
+  "price_krw": 99000,
+  "size_label": "90",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_31.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "hard",
+  "brand": "PINEWOOD",
+  "product_code": "UT2C41JK244",
+  "price_krw": 19900,
+  "size_label": "95(M)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_32.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "URBAN MILL",
+  "product_code": "SL2C57PT486",
+  "price_krw": 24900,
+  "size_label": "L",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/care_18.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "울",
+    70.0
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    30.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/care_19.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    98.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    2.0
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "synthetic/price_33.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "TOWNE",
+  "product_code": "CP5B10KN601",
+  "price_krw": 59000,
+  "size_label": "XXL",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/combo_14.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "hard",
+  "brand": "PINEWOOD",
+  "product_code": "LK674-36",
+  "price_krw": null,
+  "size_label": "S",
+  "composition": [
+   [
+    "본체",
+    "레이온",
+    70.0
+   ],
+   [
+    "본체",
+    "나일론",
+    30.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/care_20.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100.0
+   ],
+   [
+    "안감",
+    "나일론",
+    100.0
+   ],
+   [
+    "충전재",
+    "오리솜털",
+    80.0
+   ],
+   [
+    "충전재",
+    "오리깃털",
+    20.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/price_34.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "VELLA",
+  "product_code": "HG4C69JK457",
+  "price_krw": 259000,
+  "size_label": "L",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/combo_15.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "medium",
+  "brand": "MOREN",
+  "product_code": "NF374-61",
+  "price_krw": null,
+  "size_label": "95(M)",
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    65.0
+   ],
+   [
+    "본체",
+    "레이온",
+    30.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    5.0
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "synthetic/price_35.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "LUNO",
+  "product_code": "NF7C80SH950",
+  "price_krw": 189000,
+  "size_label": "XXL",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/care_21.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/care_22.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    65.0
+   ],
+   [
+    "본체",
+    "레이온",
+    30.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    5.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/comp_30.jpg": {
+  "verified": true,
+  "kind": "comp",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ]
+  ],
+  "country_of_origin": "방글라데시"
+ },
+ "synthetic/care_23.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "easy",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    95.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    5.0
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "synthetic/size_17.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "FREE",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/combo_16.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "hard",
+  "brand": "PINEWOOD",
+  "product_code": "MM806-67",
+  "price_krw": null,
+  "size_label": "100",
+  "composition": [
+   [
+    "본체",
+    "나일론",
+    100.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/size_18.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "30",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/price_36.jpg": {
+  "verified": true,
+  "kind": "price",
+  "level": "medium",
+  "brand": "MOREN",
+  "product_code": "SL5C82PT710",
+  "price_krw": 259000,
+  "size_label": "105(XL)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/care_24.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    98.0
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    2.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/size_19.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "hard",
+  "brand": "KELA",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "34",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "synthetic/combo_17.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "medium",
+  "brand": "하루결",
+  "product_code": "LK996-88",
+  "price_krw": null,
+  "size_label": "110",
+  "composition": [
+   [
+    "본체",
+    "면",
+    60.0
+   ],
+   [
+    "본체",
+    "폴리에스터",
+    40.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/combo_18.jpg": {
+  "verified": true,
+  "kind": "combo",
+  "level": "hard",
+  "brand": "숲길",
+  "product_code": "MM674-47",
+  "price_krw": null,
+  "size_label": "110",
+  "composition": [
+   [
+    "본체",
+    "울",
+    80.0
+   ],
+   [
+    "본체",
+    "나일론",
+    20.0
+   ]
+  ],
+  "country_of_origin": "인도네시아"
+ },
+ "synthetic/care_25.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "medium",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    50.0
+   ],
+   [
+    "본체",
+    "아크릴",
+    50.0
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "synthetic/care_26.jpg": {
+  "verified": true,
+  "kind": "care",
+  "level": "hard",
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100.0
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100.0
+   ],
+   [
+    "충전재",
+    "거위솜털",
+    90.0
+   ],
+   [
+    "충전재",
+    "거위깃털",
+    10.0
+   ]
+  ],
+  "country_of_origin": "캄보디아"
+ },
+ "synthetic/size_20.jpg": {
+  "verified": true,
+  "kind": "size",
+  "level": "easy",
+  "brand": "GRAYWELL",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "32",
+  "composition": [],
+  "country_of_origin": null
+ }
+}

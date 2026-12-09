@@ -1,0 +1,129 @@
+{
+ "summary": {
+  "model": "qwen3.5:4b",
+  "tool_accuracy": 1.0,
+  "hit": 10,
+  "n": 10,
+  "avg_latency_s": 7.09
+ },
+ "cases": [
+  {
+   "message": "나 키 175에 몸무게 70이고 츄리닝이나 부드럽고 편한 옷 좋아해. 기억해 줘.",
+   "expected": "manage_user_profile",
+   "got": [
+    "manage_user_profile"
+   ],
+   "ok": true,
+   "latency_s": 11.9,
+   "reply": "",
+   "model": "qwen3.5:4b",
+   "error": null
+  },
+  {
+   "message": "요즘 유행하는 옷 뭐야?",
+   "expected": "search_fashion_trends",
+   "got": [
+    "search_fashion_trends"
+   ],
+   "ok": true,
+   "latency_s": 7.68,
+   "reply": "",
+   "model": "qwen3.5:4b",
+   "error": null
+  },
+  {
+   "message": "나 무신사 매장이야. 내 체형에 맞는 요즘 잘 팔리는 옷 찾아줘.",
+   "expected": "search_fashion_trends",
+   "got": [
+    "search_fashion_trends"
+   ],
+   "ok": true,
+   "latency_s": 9.85,
+   "reply": "",
+   "model": "qwen3.5:4b",
+   "error": null
+  },
+  {
+   "message": "노스페이스 매장인데 경량패딩이 25만 원이래. 온라인에서 사면 얼마야?",
+   "expected": "lookup_online_price",
+   "got": [
+    "lookup_online_price"
+   ],
+   "ok": true,
+   "latency_s": 6.52,
+   "reply": "",
+   "model": "qwen3.5:4b",
+   "error": null
+  },
+  {
+   "message": "울이랑 폴리에스터 중에 보풀이 덜 생기는 건 뭐야?",
+   "expected": "search_fiber_knowledge",
+   "got": [
+    "search_fiber_knowledge"
+   ],
+   "ok": true,
+   "latency_s": 6.24,
+   "reply": "",
+   "model": "qwen3.5:4b",
+   "error": null
+  },
+  {
+   "message": "지금까지 본 옷 중에 예산 안에 있는 것만 알려 줘.",
+   "expected": "list_seen_garments",
+   "got": [
+    "list_seen_garments"
+   ],
+   "ok": true,
+   "latency_s": 5.57,
+   "reply": "",
+   "model": "qwen3.5:4b",
+   "error": null
+  },
+  {
+   "message": "1번이랑 2번 옷 비교해 줘.",
+   "expected": "compare_garments",
+   "got": [
+    "compare_garments"
+   ],
+   "ok": true,
+   "latency_s": 6.41,
+   "reply": "",
+   "model": "qwen3.5:4b",
+   "error": null
+  },
+  {
+   "message": "예산을 30만 원으로 바꾸면 점수가 어떻게 돼?",
+   "expected": "recalculate_with_prefs",
+   "got": [
+    "recalculate_with_prefs"
+   ],
+   "ok": true,
+   "latency_s": 6.19,
+   "reply": "",
+   "model": "qwen3.5:4b",
+   "error": null
+  },
+  {
+   "message": "무신사 스탠다드 스웨트 팬츠 성분이 뭐야?",
+   "expected": "search_product_materials",
+   "got": [
+    "search_product_materials"
+   ],
+   "ok": true,
+   "latency_s": 6.16,
+   "reply": "",
+   "model": "qwen3.5:4b",
+   "error": null
+  },
+  {
+   "message": "고마워, 덕분에 쇼핑 잘했어!",
+   "expected": null,
+   "got": [],
+   "ok": true,
+   "latency_s": 4.42,
+   "reply": "아, 너무 고마워요! 오늘 쇼핑에서 좋은 옷들을 발견해 주셔서 정말 기쁩니다. \n\n혹시 다음 쇼핑에서도 도움이 필요하시면 언제든 말씀해 주세요. 함께 찾아볼게요!",
+   "model": "qwen3.5:4b",
+   "error": null
+  }
+ ]
+}

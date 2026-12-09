@@ -3,7 +3,7 @@
 사용법 (backend 폴더에서):
   .venv/bin/python -m scripts.run_extract                      # 전체 (이미 성공한 것은 건너뜀, --redo로 다시)
   .venv/bin/python -m scripts.run_extract --only ko_08 ko_22   # 일부
-  .venv/bin/python -m scripts.run_extract --model gemini-2.5-pro
+  .venv/bin/python -m scripts.run_extract --model qwen3-vl:8b
 """
 import argparse
 import json

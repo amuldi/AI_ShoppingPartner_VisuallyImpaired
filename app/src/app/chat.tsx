@@ -9,9 +9,11 @@ import { Screen } from '@/components/Screen';
 import { Touchable } from '@/components/Touchable';
 import { clearChatSession, sendChat } from '@/lib/api';
 import { useExploreTarget } from '@/lib/explore';
-import { say, stopSpeech } from '@/lib/speech';
+import { guardReply } from '@/lib/guard';
+import { playCue, say, stopSpeech } from '@/lib/speech';
 import { useStore } from '@/lib/store';
 import { font, radius, useTheme } from '@/lib/theme';
+import { addLog } from '@/lib/voiceLog';
 
 const QUICK_QUESTIONS = [
   '예산 안에 제일 좋은 옷은?',
@@ -48,7 +50,11 @@ function createWebSpeechRecognition(): WebSpeechRec | null {
 
 export default function ChatScreen() {
   const c = useTheme();
-  const { prefs, history, current, chatSessionId, chatMessages, addChatMessage, clearChatMessages } = useStore();
+  const {
+    prefs, profile, setProfile, styleSignals, addStyleSignal,
+    pendingProfileUpdate, setPendingProfileUpdate,
+    history, current, chatSessionId, chatMessages, addChatMessage, clearChatMessages,
+  } = useStore();
   const [draft, setDraft] = useState('');
   const [busy, setBusy] = useState(false);
   const [listening, setListening] = useState(false);
@@ -79,15 +85,37 @@ export default function ChatScreen() {
         current_tag: current?.tag ?? null,
         current_evaluation: current?.evaluation ?? null,
         history,
+        user_profile: profile,
+        style_signals: styleSignals,
+        pending_profile_update: pendingProfileUpdate,
       });
+      if (res.profile_update?.action === 'saved' && res.profile_update.profile) {
+        setProfile(res.profile_update.profile);
+        setPendingProfileUpdate(null);
+      } else if (res.profile_update?.action === 'propose' && res.profile_update.profile) {
+        setPendingProfileUpdate(res.profile_update.profile);
+      } else if (res.profile_update?.action === 'dismissed') {
+        setPendingProfileUpdate(null);
+      }
+      if (res.detected_style) {
+        addStyleSignal({ query: text, style: res.detected_style, at: Date.now() });
+      }
+      const guarded = guardReply(
+        res.speech.length ? res.speech : [res.reply],
+        current?.tag ?? null,
+        history,
+        res.tools_used,
+      );
+      const replyText = guarded.join(' ');
       addChatMessage({
         id: `a-${Date.now()}`,
         role: 'assistant',
-        text: res.reply,
-        speech: res.speech,
+        text: replyText,
+        speech: guarded,
         tools_used: res.tools_used,
       });
-      say(res.speech.length ? res.speech : [res.reply]);
+      say(guarded);
+      addLog({ id: Date.now(), kind: 'talk', audio: null, reply: guarded }).catch(() => {});
     } catch (e) {
       const msg = e instanceof Error && e.name !== 'AbortError' ? e.message : '응답이 너무 늦습니다.';
       setError(msg);
@@ -99,23 +127,28 @@ export default function ChatScreen() {
 
   function toggleVoice() {
     if (listening) {
+      playCue('end');
       recRef.current?.stop();
       setListening(false);
       return;
     }
     const rec = createWebSpeechRecognition();
     if (!rec) {
-      say(['키보드의 마이크 버튼으로 말씀하거나 질문을 입력해 주세요']);
+      say(['키보드의 마이크 버튼으로 말씀하거나 아래 입력칸에 글로 물어보세요']);
       inputRef.current?.focus();
       return;
     }
     stopSpeech();
+    playCue('start');
     recRef.current = rec;
     setListening(true);
     rec.onresult = (e) => {
       const transcript = e.results?.[0]?.[0]?.transcript?.trim();
       setListening(false);
-      if (transcript) ask(transcript);
+      if (transcript) {
+        playCue('end');
+        ask(transcript);
+      }
     };
     rec.onerror = () => {
       setListening(false);

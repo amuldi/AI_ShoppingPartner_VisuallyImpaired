@@ -1,0 +1,119 @@
+{
+ "commons/commons_02.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_04.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_05.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_06.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_07.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_08.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_09.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_11.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_12.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_13.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_14.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_15.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_17.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "commons/commons_18.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "demo/price_8seconds.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "demo/price_northface.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_01.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_02.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_03.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_04.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_05.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_06.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_07.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_08.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_09.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_10.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_11.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_12.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_13.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_14.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_15.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_16.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_17.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_18.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_19.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_20.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_21.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_22.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ },
+ "web_ko/ko_23.jpg": {
+  "error": "qwen3-vl:8b 구조화 출력이 1200 토큰에서 잘렸습니다 (반복 루프)"
+ }
+}

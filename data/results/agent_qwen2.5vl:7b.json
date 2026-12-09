@@ -1,0 +1,111 @@
+{
+ "summary": {
+  "model": "qwen2.5vl:7b",
+  "tool_accuracy": 0.0,
+  "hit": 0,
+  "n": 10,
+  "avg_latency_s": 0.12
+ },
+ "cases": [
+  {
+   "message": "나 키 175에 몸무게 70이고 츄리닝이나 부드럽고 편한 옷 좋아해. 기억해 줘.",
+   "expected": "manage_user_profile",
+   "got": [],
+   "ok": false,
+   "latency_s": 0.12,
+   "reply": "",
+   "model": "qwen2.5vl:7b",
+   "error": "OllamaError: Ollama 400: {\"error\":\"registry.ollama.ai/library/qwen2.5vl:7b does not support tools\"}"
+  },
+  {
+   "message": "요즘 유행하는 옷 뭐야?",
+   "expected": "search_fashion_trends",
+   "got": [],
+   "ok": false,
+   "latency_s": 0.19,
+   "reply": "",
+   "model": "qwen2.5vl:7b",
+   "error": "OllamaError: Ollama 400: {\"error\":\"registry.ollama.ai/library/qwen2.5vl:7b does not support tools\"}"
+  },
+  {
+   "message": "나 무신사 매장이야. 내 체형에 맞는 요즘 잘 팔리는 옷 찾아줘.",
+   "expected": "search_fashion_trends",
+   "got": [],
+   "ok": false,
+   "latency_s": 0.09,
+   "reply": "",
+   "model": "qwen2.5vl:7b",
+   "error": "OllamaError: Ollama 400: {\"error\":\"registry.ollama.ai/library/qwen2.5vl:7b does not support tools\"}"
+  },
+  {
+   "message": "노스페이스 매장인데 경량패딩이 25만 원이래. 온라인에서 사면 얼마야?",
+   "expected": "lookup_online_price",
+   "got": [],
+   "ok": false,
+   "latency_s": 0.11,
+   "reply": "",
+   "model": "qwen2.5vl:7b",
+   "error": "OllamaError: Ollama 400: {\"error\":\"registry.ollama.ai/library/qwen2.5vl:7b does not support tools\"}"
+  },
+  {
+   "message": "울이랑 폴리에스터 중에 보풀이 덜 생기는 건 뭐야?",
+   "expected": "search_fiber_knowledge",
+   "got": [],
+   "ok": false,
+   "latency_s": 0.1,
+   "reply": "",
+   "model": "qwen2.5vl:7b",
+   "error": "OllamaError: Ollama 400: {\"error\":\"registry.ollama.ai/library/qwen2.5vl:7b does not support tools\"}"
+  },
+  {
+   "message": "지금까지 본 옷 중에 예산 안에 있는 것만 알려 줘.",
+   "expected": "list_seen_garments",
+   "got": [],
+   "ok": false,
+   "latency_s": 0.1,
+   "reply": "",
+   "model": "qwen2.5vl:7b",
+   "error": "OllamaError: Ollama 400: {\"error\":\"registry.ollama.ai/library/qwen2.5vl:7b does not support tools\"}"
+  },
+  {
+   "message": "1번이랑 2번 옷 비교해 줘.",
+   "expected": "compare_garments",
+   "got": [],
+   "ok": false,
+   "latency_s": 0.16,
+   "reply": "",
+   "model": "qwen2.5vl:7b",
+   "error": "OllamaError: Ollama 400: {\"error\":\"registry.ollama.ai/library/qwen2.5vl:7b does not support tools\"}"
+  },
+  {
+   "message": "예산을 30만 원으로 바꾸면 점수가 어떻게 돼?",
+   "expected": "recalculate_with_prefs",
+   "got": [],
+   "ok": false,
+   "latency_s": 0.1,
+   "reply": "",
+   "model": "qwen2.5vl:7b",
+   "error": "OllamaError: Ollama 400: {\"error\":\"registry.ollama.ai/library/qwen2.5vl:7b does not support tools\"}"
+  },
+  {
+   "message": "무신사 스탠다드 스웨트 팬츠 성분이 뭐야?",
+   "expected": "search_product_materials",
+   "got": [],
+   "ok": false,
+   "latency_s": 0.1,
+   "reply": "",
+   "model": "qwen2.5vl:7b",
+   "error": "OllamaError: Ollama 400: {\"error\":\"registry.ollama.ai/library/qwen2.5vl:7b does not support tools\"}"
+  },
+  {
+   "message": "고마워, 덕분에 쇼핑 잘했어!",
+   "expected": null,
+   "got": [],
+   "ok": false,
+   "latency_s": 0.1,
+   "reply": "",
+   "model": "qwen2.5vl:7b",
+   "error": "OllamaError: Ollama 400: {\"error\":\"registry.ollama.ai/library/qwen2.5vl:7b does not support tools\"}"
+  }
+ ]
+}

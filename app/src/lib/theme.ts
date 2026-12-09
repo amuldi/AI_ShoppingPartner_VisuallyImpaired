@@ -66,6 +66,7 @@ const dark: Palette = {
   ...highContrast,
   surface: '#1C1C1E', surfaceAlt: '#111113', sub: '#C7C7CC', primary: '#16D873', hero: '#1C1C1E', onHero: '#FFFFFF', heroSub: '#C7C7CC',
   accent: '#16D873', border: '#7C7C80', toggle: '#16D873', line: '#3A3A3C', mark: '#16D873',
+  nav: { bg: '#111113', fg: '#C7C7CC', activeBg: 'transparent', activeFg: '#16D873', border: '#3A3A3C' },
 };
 
 export const font = {

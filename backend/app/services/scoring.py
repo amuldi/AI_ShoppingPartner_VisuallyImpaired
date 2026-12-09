@@ -48,7 +48,8 @@ def size_match(tag: TagInfo, my_sizes: list[str]) -> bool | None:
 
 def evaluate(tag: TagInfo, prefs: Prefs, quality: dict, price: dict) -> dict:
     store = tag.price.amount_krw if tag.price else None
-    lowest = price["lowest"]["price_krw"] if price.get("lowest") else None
+    # 가격 점수는 같은 품번 정확 일치(status=='ok')일 때만 계산하고, 유사 시세(similar)는 음성 비교 참고용으로만 안내한다
+    lowest = price["lowest"]["price_krw"] if price.get("status") == "ok" and price.get("lowest") else None
     bm = brand_match(tag.brand, prefs.preferred_brands)
 
     parts = {
@@ -66,9 +67,16 @@ def evaluate(tag: TagInfo, prefs: Prefs, quality: dict, price: dict) -> dict:
     def add(text: str, source: str, kind: str = "info"):
         lines.append({"text": text, "source": source, "kind": kind})
 
-    # 1) 총점
+    # 1) 총점 (가격택만 찍었을 때는 가격·할인·온라인 비교를 먼저 안내하고, 소재 라벨은 보완 안내)
     if total is None:
-        add("소재 정보가 없어 추천 점수를 내지 않았습니다. 소재와 세탁 표시가 있는 라벨을 찍어 주세요.", "calc", "headline")
+        if store:
+            if tag.price and tag.price.original_krw and tag.price.original_krw > store:
+                pct = round((1 - store / tag.price.original_krw) * 100)
+                add(f"매장 할인가 {_won(store)}, 정가 대비 {pct}퍼센트 할인 중입니다.", "tag", "headline")
+            else:
+                add(f"가격택 확인 완료, 매장 가격은 {_won(store)}입니다.", "tag", "headline")
+        else:
+            add("소재 정보가 없어 추천 점수를 내지 않았습니다. 소재와 세탁 표시가 있는 라벨을 찍어 주세요.", "calc", "headline")
     else:
         names = {"quality": "품질", "price": "가격", "brand": "브랜드"}
         detail = ", ".join(f"{names[k]} {v}" for k, v in used.items())
@@ -94,11 +102,11 @@ def evaluate(tag: TagInfo, prefs: Prefs, quality: dict, price: dict) -> dict:
     if bm:
         add(f"선호 브랜드 {tag.brand}입니다.", "calc", "pro")
 
-    # 4) 온라인 최저가
+    # 4) 온라인 최저가 / 유사 상품 시세 비교
     st = price.get("status")
     if st == "ok":
         lo = price["lowest"]
-        s = f"온라인 최저가 {_won(lo['price_krw'])}, {lo['mall']}."
+        s = f"같은 품번 온라인 최저가 {_won(lo['price_krw'])}, {lo['mall']}."
         if store:
             diff = store - lo["price_krw"]
             if diff > 0:
@@ -108,6 +116,27 @@ def evaluate(tag: TagInfo, prefs: Prefs, quality: dict, price: dict) -> dict:
             else:
                 s += " 매장 가격과 같습니다."
         add(s, "search", "con" if store and store > lo["price_krw"] else "info")
+    elif st == "similar":
+        pr = price.get("price_range")
+        lo = price.get("lowest")
+        if pr and lo:
+            lo_p, hi_p = pr["min_krw"], pr["max_krw"]
+            s = (
+                f"같은 품번은 온라인에서 찾지 못했지만, 비슷한 상품은 온라인에서 {_won(lo_p)}부터 {_won(hi_p)}대에 형성되어 있습니다."
+                if lo_p != hi_p
+                else f"같은 품번은 없지만 비슷한 상품이 온라인에서 {_won(lo_p)} 정도입니다."
+            )
+            if store:
+                diff = store - lo_p
+                if diff > 10_000:
+                    s += f" 매장가({_won(store)})보다 온라인 최저 시세가 약 {_won(diff)} 더 저렴한 편입니다."
+                elif diff < -10_000:
+                    s += f" 지금 매장가({_won(store)})가 온라인 시세보다 유리합니다."
+                else:
+                    s += " 매장 가격과 온라인 시세가 비슷한 수준입니다."
+            add(s, "search", "info")
+        else:
+            add("같은 품번의 온라인 상품은 찾지 못했습니다.", "search")
     elif st == "not_found":
         add("같은 품번의 온라인 상품을 찾지 못했습니다.", "search")
     elif st == "no_code":

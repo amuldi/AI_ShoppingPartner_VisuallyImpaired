@@ -1,0 +1,30 @@
+{
+ "model": "qwen3.5:4b",
+ "images": 130,
+ "scored": 130,
+ "failed": 0,
+ "field_accuracy": {
+  "brand": 0.792,
+  "product_code": 0.977,
+  "price_krw": 1.0,
+  "size_label": 0.985,
+  "composition": 0.854,
+  "country_of_origin": 0.985
+ },
+ "overall": 0.932,
+ "all_fields_correct": "86/130",
+ "by_kind": {
+  "care": 0.955,
+  "combo": 0.907,
+  "comp": 0.967,
+  "price": 0.907,
+  "size": 0.917
+ },
+ "by_level": {
+  "easy": 0.932,
+  "hard": 0.921,
+  "medium": 0.943
+ },
+ "latency_mean_s": 14.2,
+ "latency_median_s": 13.8
+}

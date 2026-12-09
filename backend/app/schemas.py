@@ -52,6 +52,15 @@ class PriceInfo(BaseModel):
     raw_text: Optional[str] = Field(None, description="가격 표기 원문")
 
 
+class OtherPriceTag(BaseModel):
+    """한 사진에 가격택이 여러 장 겹쳐 보일 때, 본문으로 읽은 택 말고 나머지 택. 한 택 안의 값끼리만 적는다."""
+    position: Optional[str] = Field(None, description="사진에서의 위치 (왼쪽/오른쪽/위/아래)")
+    size_label: Optional[str] = Field(None, description="그 택에 적힌 사이즈 호칭")
+    amount_krw: Optional[int] = Field(None, description="그 택의 현재 판매가(원)")
+    original_krw: Optional[int] = Field(None, description="그 택의 정가(원). 없으면 null")
+    product_code: Optional[str] = Field(None, description="그 택의 품번")
+
+
 class CareInstruction(BaseModel):
     category: str = Field(description="wash/bleach/dry/iron/dryclean/other 중 하나")
     instruction: str = Field(description="쉬운 한국어 설명 (예: '30도 이하 물세탁', '표백제 사용 금지', '드라이클리닝 가능')")
@@ -71,6 +80,7 @@ class TagInfo(BaseModel):
     warnings: list[str] = Field(default_factory=list, description="취급 주의 문구 중 구매 판단에 중요한 것만 짧게 (예: '단독 세탁', '물빠짐 주의')")
     country_of_origin: Optional[str] = Field(None, description="제조국")
     manufacture_date: Optional[str] = Field(None, description="제조연월 (예: '2023-07')")
+    other_price_tags: list[OtherPriceTag] = Field(default_factory=list, description="가격택이 2장 이상 겹쳐 보일 때 본문(맨 앞·왼쪽 택) 외의 택들. 한 장이면 빈 목록", max_length=3)
     uncertain_fields: list[str] = Field(default_factory=list, description="일부만 보이거나 확신이 낮은 필드 이름")
 
 
@@ -136,7 +146,30 @@ class EvaluateRequest(BaseModel):
     search_price: bool = True
 
 
-# ───────────────────────── 대화형 쇼핑 에이전트 (ReAct + 메모리) ─────────────────────────
+# ───────────────────────── 대화형 쇼핑 에이전트 (ReAct + 메모리 + 취향 프로필) ─────────────────────────
+
+class UserProfile(BaseModel):
+    onboarded: bool = False
+    height_cm: Optional[int] = None
+    weight_kg: Optional[int] = None
+    body_type: Optional[str] = None
+    preferred_styles: list[str] = Field(default_factory=list)
+    preferred_fabrics: list[str] = Field(default_factory=list)
+    avoid_notes: list[str] = Field(default_factory=list)
+    summary: Optional[str] = None
+
+
+class StyleSignal(BaseModel):
+    query: str
+    style: str
+    at: Optional[int] = None
+
+
+class ProfileUpdateProposal(BaseModel):
+    action: str  # "saved" | "propose" | "dismissed"
+    profile: Optional[UserProfile] = None
+    reason: Optional[str] = None
+
 
 class ChatRequest(BaseModel):
     session_id: str = Field(..., min_length=1, max_length=64)
@@ -145,6 +178,9 @@ class ChatRequest(BaseModel):
     current_tag: Optional[TagInfo] = None
     current_evaluation: Optional[dict] = None
     history: list[dict] = Field(default_factory=list, description="앱에 저장된 '본 옷' 목록")
+    user_profile: Optional[UserProfile] = None
+    style_signals: list[StyleSignal] = Field(default_factory=list, description="최근 사용자가 찾은 스타일 기록")
+    pending_profile_update: Optional[UserProfile] = None
 
 
 class ToolTrace(BaseModel):
@@ -157,5 +193,7 @@ class ChatResponse(BaseModel):
     reply: str
     speech: list[str]
     tools_used: list[ToolTrace] = Field(default_factory=list)
+    profile_update: Optional[ProfileUpdateProposal] = None
+    detected_style: Optional[str] = None
     model: str
     latency_s: float
