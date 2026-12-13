@@ -1,0 +1,30 @@
+{
+ "model": "gemini-3.8-flash",
+ "images": 130,
+ "scored": 130,
+ "failed": 0,
+ "field_accuracy": {
+  "brand": 0.969,
+  "product_code": 0.992,
+  "price_krw": 1.0,
+  "size_label": 1.0,
+  "composition": 1.0,
+  "country_of_origin": 1.0
+ },
+ "overall": 0.994,
+ "all_fields_correct": "125/130",
+ "by_kind": {
+  "care": 1.0,
+  "combo": 0.981,
+  "comp": 1.0,
+  "price": 0.995,
+  "size": 0.983
+ },
+ "by_level": {
+  "easy": 0.996,
+  "hard": 0.988,
+  "medium": 0.996
+ },
+ "latency_mean_s": 27.3,
+ "latency_median_s": 25.5
+}

@@ -1,0 +1,6466 @@
+{
+ "synthetic/care_01.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 4.53,
+   "input_tokens": 1890,
+   "output_tokens": 333
+  }
+ },
+ "synthetic/care_02.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30도 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 6.31,
+   "input_tokens": 1890,
+   "output_tokens": 388
+  }
+ },
+ "synthetic/care_04.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "방글라데시",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 139.54,
+   "input_tokens": 1890,
+   "output_tokens": 330
+  }
+ },
+ "synthetic/care_06.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 95.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 5.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 2.4,
+   "input_tokens": 1890,
+   "output_tokens": 378
+  }
+ },
+ "synthetic/care_05.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 5.5,
+   "input_tokens": 1890,
+   "output_tokens": 337
+  }
+ },
+ "synthetic/care_07.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 50.0
+      },
+      {
+       "fiber": "아크릴",
+       "percent": 50.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "방글라데시",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 2.89,
+   "input_tokens": 1890,
+   "output_tokens": 359
+  }
+ },
+ "synthetic/care_09.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "한국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 6.53,
+   "input_tokens": 1890,
+   "output_tokens": 332
+  }
+ },
+ "synthetic/care_03.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 60.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 40.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30℃ 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "한국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.7-flash",
+   "latency_s": 20.61,
+   "input_tokens": 1890,
+   "output_tokens": 348
+  }
+ },
+ "synthetic/care_10.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30도 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 2.76,
+   "input_tokens": 1890,
+   "output_tokens": 335
+  }
+ },
+ "synthetic/care_11.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 70.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 30.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30도 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "한국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 3.15,
+   "input_tokens": 1890,
+   "output_tokens": 425
+  }
+ },
+ "synthetic/care_12.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 2.13,
+   "input_tokens": 1890,
+   "output_tokens": 337
+  }
+ },
+ "synthetic/care_13.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 70.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 30.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30도 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "저온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "방글라데시",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 7.05,
+   "input_tokens": 1890,
+   "output_tokens": 429
+  }
+ },
+ "synthetic/care_14.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30도 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "방글라데시",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 6.29,
+   "input_tokens": 1890,
+   "output_tokens": 358
+  }
+ },
+ "synthetic/care_08.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.7-flash",
+   "latency_s": 22.96,
+   "input_tokens": 1890,
+   "output_tokens": 178
+  }
+ },
+ "synthetic/care_15.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 95.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 5.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30도 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 4.84,
+   "input_tokens": 1890,
+   "output_tokens": 377
+  }
+ },
+ "synthetic/care_17.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label",
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30도 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 3.08,
+   "input_tokens": 1890,
+   "output_tokens": 355
+  }
+ },
+ "synthetic/care_19.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 98.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 2.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30도 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 4.55,
+   "input_tokens": 1890,
+   "output_tokens": 378
+  }
+ },
+ "synthetic/care_16.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 11.3,
+   "input_tokens": 1890,
+   "output_tokens": 402
+  }
+ },
+ "synthetic/care_18.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 70.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 30.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 7.54,
+   "input_tokens": 1890,
+   "output_tokens": 408
+  }
+ },
+ "synthetic/care_21.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "낮은 온도 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 4.26,
+   "input_tokens": 1890,
+   "output_tokens": 405
+  }
+ },
+ "synthetic/care_22.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 65.0
+      },
+      {
+       "fiber": "레이온",
+       "percent": 30.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 5.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 4.51,
+   "input_tokens": 1890,
+   "output_tokens": 403
+  }
+ },
+ "synthetic/care_23.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 95.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 5.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "한국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 5.14,
+   "input_tokens": 1890,
+   "output_tokens": 375
+  }
+ },
+ "synthetic/care_24.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 98.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 2.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 5.06,
+   "input_tokens": 1890,
+   "output_tokens": 378
+  }
+ },
+ "synthetic/care_26.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "거위솜털",
+       "percent": 90.0
+      },
+      {
+       "fiber": "거위깃털",
+       "percent": 10.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30도 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 132.28,
+   "input_tokens": 1890,
+   "output_tokens": 483
+  }
+ },
+ "synthetic/care_25.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 50.0
+      },
+      {
+       "fiber": "아크릴",
+       "percent": 50.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 4.08,
+   "input_tokens": 1890,
+   "output_tokens": 375
+  }
+ },
+ "synthetic/care_20.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "오리솜털",
+       "percent": 80.0
+      },
+      {
+       "fiber": "오리깃털",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 30도 이하"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "중온 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 4.2,
+   "input_tokens": 1890,
+   "output_tokens": 462
+  }
+ },
+ "synthetic/combo_02.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label",
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": "SOLEIL",
+   "product_name": null,
+   "product_code": "MM181-71",
+   "color": null,
+   "size": {
+    "label": "105(XL)",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "회전식 건조 가능"
+    },
+    {
+     "category": "iron",
+     "instruction": "낮은 온도에서 다림질"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 3.56,
+   "input_tokens": 1890,
+   "output_tokens": 373
+  }
+ },
+ "synthetic/combo_01.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "size_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "URBAN MILL",
+   "product_name": null,
+   "product_code": "MM661-44",
+   "color": null,
+   "size": {
+    "label": "90",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 50.0
+      },
+      {
+       "fiber": "아크릴",
+       "percent": 50.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "회전식 건조 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "한국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 123.44,
+   "input_tokens": 1890,
+   "output_tokens": 396
+  }
+ },
+ "synthetic/combo_04.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "GRAYWELL",
+   "product_code": "NF734-64",
+   "color": null,
+   "size": {
+    "label": "95(M)",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 98.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 2.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "회전식 건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.02,
+   "input_tokens": 1890,
+   "output_tokens": 396
+  }
+ },
+ "synthetic/combo_03.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "composition_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "BASIC LAB",
+   "product_name": null,
+   "product_code": "MM247-90",
+   "color": null,
+   "size": {
+    "label": "XL",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "회전식 건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.11,
+   "input_tokens": 1890,
+   "output_tokens": 375
+  }
+ },
+ "synthetic/combo_05.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label",
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": "숲길",
+   "product_name": null,
+   "product_code": "LK815-87",
+   "color": null,
+   "size": {
+    "label": "32",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 95.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 5.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "회전식 건조기 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.4,
+   "input_tokens": 1890,
+   "output_tokens": 391
+  }
+ },
+ "synthetic/combo_06.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label",
+    "size_label",
+    "other"
+   ],
+   "readability": "good",
+   "brand": "HANDEL",
+   "product_name": null,
+   "product_code": "MM548-55",
+   "color": null,
+   "size": {
+    "label": "XL",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 80.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 금지"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.89,
+   "input_tokens": 1890,
+   "output_tokens": 391
+  }
+ },
+ "synthetic/combo_08.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "composition_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "HANDEL",
+   "product_name": null,
+   "product_code": "SL715-15",
+   "color": null,
+   "size": {
+    "label": "XXL",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 60.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 40.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "물세탁 가능"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 51.99,
+   "input_tokens": 1890,
+   "output_tokens": 394
+  }
+ },
+ "synthetic/combo_07.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "size_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": "마루",
+   "product_name": null,
+   "product_code": "NF975-99",
+   "color": null,
+   "size": {
+    "label": "105",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "아크릴",
+       "percent": 70.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 30.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.2,
+   "input_tokens": 1890,
+   "output_tokens": 366
+  }
+ },
+ "synthetic/combo_10.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label",
+    "size_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "하루결",
+   "product_name": null,
+   "product_code": "SL739-15",
+   "color": null,
+   "size": {
+    "label": "L",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "회전식 건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 50.8,
+   "input_tokens": 1890,
+   "output_tokens": 375
+  }
+ },
+ "synthetic/combo_09.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "size_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "HANDEL",
+   "product_name": null,
+   "product_code": "SL801-88",
+   "color": null,
+   "size": {
+    "label": "100(L)",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 건조 불가"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.5,
+   "input_tokens": 1890,
+   "output_tokens": 376
+  }
+ },
+ "synthetic/combo_11.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "composition_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "SOLEIL",
+   "product_name": null,
+   "product_code": "SL280-93",
+   "color": null,
+   "size": {
+    "label": "28",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "레이온",
+       "percent": 70.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 30.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "회전식 건조 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 50.21,
+   "input_tokens": 1890,
+   "output_tokens": 397
+  }
+ },
+ "synthetic/combo_13.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "size_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": "MIRO",
+   "product_name": null,
+   "product_code": "LK487-36",
+   "color": null,
+   "size": {
+    "label": "XL",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 60.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 40.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 51.47,
+   "input_tokens": 1890,
+   "output_tokens": 388
+  }
+ },
+ "synthetic/combo_12.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "composition_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "URBAN MILL",
+   "product_name": null,
+   "product_code": "LK880-21",
+   "color": null,
+   "size": {
+    "label": "S",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 98.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 2.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "회전식 건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 52.08,
+   "input_tokens": 1890,
+   "output_tokens": 401
+  }
+ },
+ "synthetic/combo_14.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "size_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "PINEWOOD",
+   "product_name": null,
+   "product_code": "LK674-36",
+   "color": null,
+   "size": {
+    "label": "S",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "레이온",
+       "percent": 70.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 30.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "회전식 건조 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.89,
+   "input_tokens": 1890,
+   "output_tokens": 399
+  }
+ },
+ "synthetic/combo_17.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label",
+    "size_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "하루결",
+   "product_name": null,
+   "product_code": "LK996-88",
+   "color": null,
+   "size": {
+    "label": "110",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 60.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 40.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 4.15,
+   "input_tokens": 1890,
+   "output_tokens": 396
+  }
+ },
+ "synthetic/combo_16.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "PINEWOOD",
+   "product_name": null,
+   "product_code": "MM806-67",
+   "color": null,
+   "size": {
+    "label": "100",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "염소계 표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "기계 건조 가능"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 8.5,
+   "input_tokens": 1890,
+   "output_tokens": 373
+  }
+ },
+ "synthetic/combo_15.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "size_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "MOREN",
+   "product_name": null,
+   "product_code": "NF374-61",
+   "color": null,
+   "size": {
+    "label": "95(M)",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 65.0
+      },
+      {
+       "fiber": "레이온",
+       "percent": 30.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 5.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "한국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 9.57,
+   "input_tokens": 1890,
+   "output_tokens": 422
+  }
+ },
+ "synthetic/combo_18.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "size_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "숲길",
+   "product_code": "MM674-47",
+   "color": null,
+   "size": {
+    "label": "110",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 80.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "뉘어서 건조"
+    },
+    {
+     "category": "iron",
+     "instruction": "다림질 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 4.32,
+   "input_tokens": 1890,
+   "output_tokens": 389
+  }
+ },
+ "synthetic/comp_01.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "데님 팬츠",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 80.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 2.85,
+   "input_tokens": 1890,
+   "output_tokens": 213
+  }
+ },
+ "synthetic/comp_02.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 2.2,
+   "input_tokens": 1890,
+   "output_tokens": 190
+  }
+ },
+ "synthetic/comp_04.jpg": {
+  "tag": {
+   "label_types": [
+    "other"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "슬랙스 팬츠",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "취급 시 주의사항은 케어라벨 참조"
+   ],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 3.07,
+   "input_tokens": 1890,
+   "output_tokens": 208
+  }
+ },
+ "synthetic/comp_06.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "플리스 자켓",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "취급 시 주의사항은 케어라벨 참조"
+   ],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.19,
+   "input_tokens": 1890,
+   "output_tokens": 312
+  }
+ },
+ "synthetic/comp_05.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "아크릴",
+       "percent": 70.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 30.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "중국",
+   "manufacture_date": "2023-02",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 50.71,
+   "input_tokens": 1890,
+   "output_tokens": 218
+  }
+ },
+ "synthetic/comp_03.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "경량 패딩 자켓",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "거위솜털",
+       "percent": 90.0
+      },
+      {
+       "fiber": "거위깃털",
+       "percent": 10.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "중국",
+   "manufacture_date": "2022.09",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 2.87,
+   "input_tokens": 1890,
+   "output_tokens": 327
+  }
+ },
+ "synthetic/comp_08.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "울 블렌드 코트",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "레이온",
+       "percent": 70.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 30.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "취급 시 주의사항은 케어라벨 참조"
+   ],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 5.01,
+   "input_tokens": 1890,
+   "output_tokens": 236
+  }
+ },
+ "synthetic/comp_07.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "울 블렌드 코트",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 50.0
+      },
+      {
+       "fiber": "아크릴",
+       "percent": 50.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": "2022-03",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 5.84,
+   "input_tokens": 1890,
+   "output_tokens": 224
+  }
+ },
+ "synthetic/comp_10.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 70.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 30.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": "2022-01",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 3.33,
+   "input_tokens": 1890,
+   "output_tokens": 268
+  }
+ },
+ "synthetic/comp_09.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "기모 티셔츠",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 80.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": "2023-01",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 4.25,
+   "input_tokens": 1890,
+   "output_tokens": 223
+  }
+ },
+ "synthetic/comp_11.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "윈드 브레이커",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "취급 시 주의사항은 케어라벨 참조"
+   ],
+   "country_of_origin": "한국",
+   "manufacture_date": "2025-09",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 5.51,
+   "input_tokens": 1890,
+   "output_tokens": 267
+  }
+ },
+ "synthetic/comp_13.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "플리스 자켓",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 65.0
+      },
+      {
+       "fiber": "레이온",
+       "percent": 30.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 5.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "취급 시 주의사항은 케어라벨 참조"
+   ],
+   "country_of_origin": "방글라데시",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 3.5,
+   "input_tokens": 1890,
+   "output_tokens": 260
+  }
+ },
+ "synthetic/comp_15.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "윈드 브레이커",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 98.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 2.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "방글라데시",
+   "manufacture_date": "2024-04",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 2.54,
+   "input_tokens": 1890,
+   "output_tokens": 225
+  }
+ },
+ "synthetic/comp_14.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "슬랙스 팬츠",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 60.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 40.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "중국",
+   "manufacture_date": "2022-05",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 3.99,
+   "input_tokens": 1890,
+   "output_tokens": 221
+  }
+ },
+ "synthetic/comp_16.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "린넨 셔츠",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 96.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 4.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 2.08,
+   "input_tokens": 1890,
+   "output_tokens": 268
+  }
+ },
+ "synthetic/comp_18.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "니트 가디건",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 50.0
+      },
+      {
+       "fiber": "아크릴",
+       "percent": 50.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 51.16,
+   "input_tokens": 1890,
+   "output_tokens": 214
+  }
+ },
+ "synthetic/comp_19.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "슬랙스 팬츠",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "레이온",
+       "percent": 70.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 30.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "한국",
+   "manufacture_date": "2024.11",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 27.07,
+   "input_tokens": 1890,
+   "output_tokens": 221
+  }
+ },
+ "synthetic/comp_17.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "카고 팬츠",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "거위솜털",
+       "percent": 90.0
+      },
+      {
+       "fiber": "거위깃털",
+       "percent": 10.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "취급 시 주의사항은 케어라벨 참조"
+   ],
+   "country_of_origin": "중국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.22,
+   "input_tokens": 1890,
+   "output_tokens": 336
+  }
+ },
+ "synthetic/comp_12.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "울 블렌드 코트",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "오리솜털",
+       "percent": 80.0
+      },
+      {
+       "fiber": "오리깃털",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 51.27,
+   "input_tokens": 1890,
+   "output_tokens": 321
+  }
+ },
+ "synthetic/comp_20.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "트렌치 코트",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 95.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 5.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": "2022-12",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.64,
+   "input_tokens": 1890,
+   "output_tokens": 223
+  }
+ },
+ "synthetic/comp_21.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "방글라데시",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 24.9,
+   "input_tokens": 1890,
+   "output_tokens": 238
+  }
+ },
+ "synthetic/comp_23.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 50.0
+      },
+      {
+       "fiber": "아크릴",
+       "percent": 50.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.45,
+   "input_tokens": 1890,
+   "output_tokens": 211
+  }
+ },
+ "synthetic/comp_24.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "오버핏 맨투맨",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "아크릴",
+       "percent": 70.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 30.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": "2023-05",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 50.24,
+   "input_tokens": 1890,
+   "output_tokens": 220
+  }
+ },
+ "synthetic/comp_25.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "와이드 코튼 팬츠",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": "2022-10",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 50.64,
+   "input_tokens": 1890,
+   "output_tokens": 202
+  }
+ },
+ "synthetic/comp_26.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": "2024-11",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.95,
+   "input_tokens": 1890,
+   "output_tokens": 246
+  }
+ },
+ "synthetic/comp_22.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "오리솜털",
+       "percent": 80.0
+      },
+      {
+       "fiber": "오리깃털",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": "2022-08",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 52.08,
+   "input_tokens": 1890,
+   "output_tokens": 323
+  }
+ },
+ "synthetic/comp_29.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "린넨 셔츠",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 60.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 40.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "캄보디아",
+   "manufacture_date": "2025.07",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 24.05,
+   "input_tokens": 1890,
+   "output_tokens": 223
+  }
+ },
+ "synthetic/comp_30.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "플리스 자켓",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "방글라데시",
+   "manufacture_date": "2022.12",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 24.86,
+   "input_tokens": 1890,
+   "output_tokens": 252
+  }
+ },
+ "synthetic/comp_27.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "오리솜털",
+       "percent": 80.0
+      },
+      {
+       "fiber": "오리깃털",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "인도네시아",
+   "manufacture_date": "2022.03",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 27.04,
+   "input_tokens": 1890,
+   "output_tokens": 323
+  }
+ },
+ "synthetic/price_01.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "KELA",
+   "product_name": "슬랙스 팬츠",
+   "product_code": "UT7W59PT510",
+   "color": "아이보리",
+   "size": {
+    "label": "100(L)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 299000,
+    "original_krw": null,
+    "raw_text": "₩299,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.32,
+   "input_tokens": 1890,
+   "output_tokens": 217
+  }
+ },
+ "synthetic/comp_28.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "라운드 니트",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "거위솜털",
+       "percent": 90.0
+      },
+      {
+       "fiber": "거위깃털",
+       "percent": 10.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "취급 시 주의사항은 케어라벨 참조"
+   ],
+   "country_of_origin": "방글라데시",
+   "manufacture_date": "2025-06",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 76.4,
+   "input_tokens": 1890,
+   "output_tokens": 346
+  }
+ },
+ "synthetic/price_03.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "사계절",
+   "product_name": "슬랙스 팬츠",
+   "product_code": "CP6F95SH926",
+   "color": "블랙",
+   "size": {
+    "label": "32",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 129000,
+    "original_krw": null,
+    "raw_text": "₩129,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.08,
+   "input_tokens": 1890,
+   "output_tokens": 214
+  }
+ },
+ "synthetic/price_02.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "SOLEIL",
+   "product_name": "기모 티셔츠",
+   "product_code": "SL1K28TS520",
+   "color": "아이보리",
+   "size": {
+    "label": "FREE",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 149000,
+    "original_krw": null,
+    "raw_text": "149,000원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 50.88,
+   "input_tokens": 1890,
+   "output_tokens": 213
+  }
+ },
+ "synthetic/price_04.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "SOLEIL",
+   "product_name": "오버핏 맨투맨",
+   "product_code": "MM5A48JK870",
+   "color": "아이보리",
+   "size": {
+    "label": "XXL",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 19900,
+    "original_krw": null,
+    "raw_text": "₩19,900"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.12,
+   "input_tokens": 1890,
+   "output_tokens": 213
+  }
+ },
+ "synthetic/price_05.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "하루결",
+   "product_name": "데님 팬츠",
+   "product_code": "CP6B74PT724",
+   "color": "IVORY",
+   "size": {
+    "label": "XXL",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 24900,
+    "original_krw": 34900,
+    "raw_text": "₩34,900 24,900원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.41,
+   "input_tokens": 1890,
+   "output_tokens": 223
+  }
+ },
+ "synthetic/price_06.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "NORDIC FIT",
+   "product_name": "울 블렌드 코트",
+   "product_code": "MM7F39TS255",
+   "color": "BEIGE",
+   "size": {
+    "label": "90",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 59000,
+    "original_krw": null,
+    "raw_text": "₩59,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.59,
+   "input_tokens": 1890,
+   "output_tokens": 214
+  }
+ },
+ "synthetic/price_07.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "숲길",
+   "product_name": "카고 팬츠",
+   "product_code": "MM5F82JK623",
+   "color": "아이보리",
+   "size": {
+    "label": "100(L)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 29900,
+    "original_krw": null,
+    "raw_text": "29,900원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.95,
+   "input_tokens": 1890,
+   "output_tokens": 214
+  }
+ },
+ "synthetic/price_09.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "BLUE ORCA",
+   "product_name": "니트 가디건",
+   "product_code": "MM7F40TS151",
+   "color": "아이보리",
+   "size": {
+    "label": "S",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 39900,
+    "original_krw": null,
+    "raw_text": "39,900원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.65,
+   "input_tokens": 1890,
+   "output_tokens": 213
+  }
+ },
+ "synthetic/price_10.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "GRAYWELL",
+   "product_name": "기모 티셔츠",
+   "product_code": "SL9A13KN676",
+   "color": "블랙",
+   "size": {
+    "label": "95",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 79000,
+    "original_krw": null,
+    "raw_text": "KRW 79,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.92,
+   "input_tokens": 1890,
+   "output_tokens": 213
+  }
+ },
+ "synthetic/price_11.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "달빛공방",
+   "product_name": "후드 집업",
+   "product_code": "HG1A80JK301",
+   "color": "네이비",
+   "size": {
+    "label": "XL",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 19900,
+    "original_krw": 31800,
+    "raw_text": "₩31,800 19,900원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.23,
+   "input_tokens": 1890,
+   "output_tokens": 225
+  }
+ },
+ "synthetic/price_12.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "BASIC LAB",
+   "product_name": "후드 집업",
+   "product_code": "NF2W31JK204",
+   "color": "GRAY",
+   "size": {
+    "label": "95",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 69900,
+    "original_krw": null,
+    "raw_text": "KRW 69,900"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 24.95,
+   "input_tokens": 1890,
+   "output_tokens": 211
+  }
+ },
+ "synthetic/price_08.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "하루결",
+   "product_name": "경량 패딩 자켓",
+   "product_code": "LK4F77JK935",
+   "color": "카키",
+   "size": {
+    "label": "95(M)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 99000,
+    "original_krw": 123800,
+    "raw_text": "₩123,800 99,000원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 77.48,
+   "input_tokens": 1890,
+   "output_tokens": 223
+  }
+ },
+ "synthetic/price_14.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "PINEWOOD",
+   "product_name": "트렌치 코트",
+   "product_code": "HG385475263",
+   "color": "아이보리",
+   "size": {
+    "label": "FREE",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 49000,
+    "original_krw": null,
+    "raw_text": "KRW 49,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.59,
+   "input_tokens": 1890,
+   "output_tokens": 215
+  }
+ },
+ "synthetic/price_15.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "BLUE ORCA",
+   "product_name": "윈드 브레이커",
+   "product_code": "NF9A52KN178",
+   "color": "NAVY",
+   "size": {
+    "label": "32",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 189000,
+    "original_krw": 378000,
+    "raw_text": "378,000 189,000원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.77,
+   "input_tokens": 1890,
+   "output_tokens": 228
+  }
+ },
+ "synthetic/price_13.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "ALPEN",
+   "product_name": "기모 티셔츠",
+   "product_code": "UT8A21PT851",
+   "color": "NAVY",
+   "size": {
+    "label": "34",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 89000,
+    "original_krw": null,
+    "raw_text": "₩89,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 50.89,
+   "input_tokens": 1890,
+   "output_tokens": 211
+  }
+ },
+ "synthetic/price_16.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "URBAN MILL",
+   "product_name": "옥스퍼드 셔츠",
+   "product_code": "MM7K15JK699",
+   "color": "CHARCOAL",
+   "size": {
+    "label": "105(XL)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 34900,
+    "original_krw": 55800,
+    "raw_text": "W55,800 34,900원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.26,
+   "input_tokens": 1890,
+   "output_tokens": 231
+  }
+ },
+ "synthetic/price_17.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "NORDIC FIT",
+   "product_name": "플리스 자켓",
+   "product_code": "CP3F64TS143",
+   "color": "네이비",
+   "size": {
+    "label": "105",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 229000,
+    "original_krw": null,
+    "raw_text": "229,000원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 24.99,
+   "input_tokens": 1890,
+   "output_tokens": 216
+  }
+ },
+ "synthetic/price_18.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "오르다",
+   "product_name": "경량 패딩 자켓",
+   "product_code": "SL1K56TS393",
+   "color": "BLACK",
+   "size": {
+    "label": "95(M)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 259000,
+    "original_krw": 362600,
+    "raw_text": "₩362,600 259,000원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.38,
+   "input_tokens": 1890,
+   "output_tokens": 231
+  }
+ },
+ "synthetic/price_19.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "숲길",
+   "product_name": "플리스 자켓",
+   "product_code": "CP5B91SH707",
+   "color": "카키",
+   "size": {
+    "label": "XXL",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 229000,
+    "original_krw": null,
+    "raw_text": "₩229,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.91,
+   "input_tokens": 1890,
+   "output_tokens": 213
+  }
+ },
+ "synthetic/price_20.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "NORDIC FIT",
+   "product_name": "울 블렌드 코트",
+   "product_code": "UT2F59JK479",
+   "color": "BLACK",
+   "size": {
+    "label": "105(XL)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 149000,
+    "original_krw": null,
+    "raw_text": "₩149,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 24.93,
+   "input_tokens": 1890,
+   "output_tokens": 218
+  }
+ },
+ "synthetic/price_21.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "VELLA",
+   "product_name": "울 블렌드 코트",
+   "product_code": "MM7C98PT796",
+   "color": "BLACK",
+   "size": {
+    "label": "S",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 19900,
+    "original_krw": 27900,
+    "raw_text": "₩27,900 19,900원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.36,
+   "input_tokens": 1890,
+   "output_tokens": 217
+  }
+ },
+ "synthetic/price_22.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "BLUE ORCA",
+   "product_name": "데님 팬츠",
+   "product_code": "LK8K34TS902",
+   "color": "블랙",
+   "size": {
+    "label": "S",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 299000,
+    "original_krw": 598000,
+    "raw_text": "598,000 299,000원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.76,
+   "input_tokens": 1890,
+   "output_tokens": 226
+  }
+ },
+ "synthetic/price_25.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "온결",
+   "product_name": "와이드 코튼 팬츠",
+   "product_code": "CP4C20TS774",
+   "color": "아이보리",
+   "size": {
+    "label": "34",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 99000,
+    "original_krw": 138600,
+    "raw_text": "₩138,600 99,000원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.03,
+   "input_tokens": 1890,
+   "output_tokens": 228
+  }
+ },
+ "synthetic/price_24.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "달빛공방",
+   "product_name": "린넨 셔츠",
+   "product_code": "NF6W18JK393",
+   "color": "GRAY",
+   "size": {
+    "label": "105",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 189000,
+    "original_krw": null,
+    "raw_text": "KRW 189,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 51.16,
+   "input_tokens": 1890,
+   "output_tokens": 217
+  }
+ },
+ "synthetic/price_26.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "온결",
+   "product_name": "데님 팬츠",
+   "product_code": "HG5A49KN123",
+   "color": "IVORY",
+   "size": {
+    "label": "28",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 89000,
+    "original_krw": null,
+    "raw_text": "89,000원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.69,
+   "input_tokens": 1890,
+   "output_tokens": 210
+  }
+ },
+ "synthetic/price_23.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "MOREN",
+   "product_name": "오버핏 맨투맨",
+   "product_code": "SL1C36KN405",
+   "color": "BLACK",
+   "size": {
+    "label": "30",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 69900,
+    "original_krw": null,
+    "raw_text": "₩69,900"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 77.33,
+   "input_tokens": 1890,
+   "output_tokens": 196
+  }
+ },
+ "synthetic/price_28.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "오르다",
+   "product_name": "윈드 브레이커",
+   "product_code": "UT1B27PT645",
+   "color": "카키",
+   "size": {
+    "label": "34",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 149000,
+    "original_krw": null,
+    "raw_text": "KRW 149,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 30.97,
+   "input_tokens": 1890,
+   "output_tokens": 216
+  }
+ },
+ "synthetic/price_29.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "마루",
+   "product_name": "경량 패딩 자켓",
+   "product_code": "HG5A29SH875",
+   "color": "KHAKI",
+   "size": {
+    "label": "95 (M)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 69900,
+    "original_krw": null,
+    "raw_text": "KRW 69,900"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 50.99,
+   "input_tokens": 1890,
+   "output_tokens": 216
+  }
+ },
+ "synthetic/price_27.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "ALPEN",
+   "product_name": "트렌치 코트",
+   "product_code": "CP5F83JK256",
+   "color": "IVORY",
+   "size": {
+    "label": "105",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 259000,
+    "original_krw": 518000,
+    "raw_text": "259,000원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.1-flash-lite",
+   "latency_s": 77.74,
+   "input_tokens": 1890,
+   "output_tokens": 214
+  }
+ },
+ "synthetic/price_30.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "HANDEL",
+   "product_name": "데님 팬츠",
+   "product_code": "LK8F47KN323",
+   "color": "BLACK",
+   "size": {
+    "label": "90",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 99000,
+    "original_krw": null,
+    "raw_text": "KRW 99,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 46.75,
+   "input_tokens": 1890,
+   "output_tokens": 211
+  }
+ },
+ "synthetic/price_31.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "PINEWOOD",
+   "product_name": "플리스 자켓",
+   "product_code": "UT2C41JK244",
+   "color": "CHARCOAL",
+   "size": {
+    "label": "95(M)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 19900,
+    "original_krw": 24900,
+    "raw_text": "₩24,900 19,900원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 27.34,
+   "input_tokens": 1890,
+   "output_tokens": 227
+  }
+ },
+ "synthetic/price_32.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "URBAN MILL",
+   "product_name": "슬랙스 팬츠",
+   "product_code": "SL2C57PT486",
+   "color": "GRAY",
+   "size": {
+    "label": "L",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 24900,
+    "original_krw": 39800,
+    "raw_text": "39,800 24,900원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 27.03,
+   "input_tokens": 1890,
+   "output_tokens": 222
+  }
+ },
+ "synthetic/price_33.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "TOWNE",
+   "product_name": "울 블렌드 코트",
+   "product_code": "CP5B10KN601",
+   "color": "BLACK",
+   "size": {
+    "label": "XXL",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 59000,
+    "original_krw": 118000,
+    "raw_text": "₩118,000 59,000원"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.82,
+   "input_tokens": 1890,
+   "output_tokens": 227
+  }
+ },
+ "synthetic/price_34.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "VELLA",
+   "product_name": "오버핏 맨투맨",
+   "product_code": "HG4C69JK457",
+   "color": "아이보리",
+   "size": {
+    "label": "L",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 259000,
+    "original_krw": null,
+    "raw_text": "₩259,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 24.86,
+   "input_tokens": 1890,
+   "output_tokens": 214
+  }
+ },
+ "synthetic/price_36.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "MOREN",
+   "product_name": "후드 집업",
+   "product_code": "SL5C82PT710",
+   "color": "베이지",
+   "size": {
+    "label": "105(XL)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 259000,
+    "original_krw": null,
+    "raw_text": "259,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 24.77,
+   "input_tokens": 1890,
+   "output_tokens": 214
+  }
+ },
+ "synthetic/size_01.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "S",
+    "body": null
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.89,
+   "input_tokens": 1890,
+   "output_tokens": 143
+  }
+ },
+ "synthetic/price_35.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag"
+   ],
+   "readability": "good",
+   "brand": "LUNO",
+   "product_name": "데님 팬츠",
+   "product_code": "NF7C80SH950",
+   "color": "네이비",
+   "size": {
+    "label": "XXL",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 189000,
+    "original_krw": null,
+    "raw_text": "189,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 49.59,
+   "input_tokens": 1890,
+   "output_tokens": 213
+  }
+ },
+ "synthetic/size_02.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "32",
+    "body": null
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.44,
+   "input_tokens": 1890,
+   "output_tokens": 144
+  }
+ },
+ "synthetic/size_03.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "34",
+    "body": {
+     "chest_cm": 108.0,
+     "waist_cm": 72.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.05,
+   "input_tokens": 1890,
+   "output_tokens": 195
+  }
+ },
+ "synthetic/size_04.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "하루결",
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "XL",
+    "body": null
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.2,
+   "input_tokens": 1890,
+   "output_tokens": 158
+  }
+ },
+ "synthetic/size_05.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": "URBAN MILL",
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "34",
+    "body": null
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.65,
+   "input_tokens": 1890,
+   "output_tokens": 153
+  }
+ },
+ "synthetic/size_06.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "90",
+    "body": null
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.38,
+   "input_tokens": 1890,
+   "output_tokens": 150
+  }
+ },
+ "synthetic/size_07.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "달빛공방",
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "28",
+    "body": null
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.51,
+   "input_tokens": 1890,
+   "output_tokens": 161
+  }
+ },
+ "synthetic/size_08.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": "ALPEN",
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "FREE",
+    "body": {
+     "chest_cm": 98.0,
+     "waist_cm": 84.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.55,
+   "input_tokens": 1890,
+   "output_tokens": 195
+  }
+ },
+ "synthetic/size_09.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "105",
+    "body": {
+     "chest_cm": 98.0,
+     "waist_cm": 88.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 32.43,
+   "input_tokens": 1890,
+   "output_tokens": 195
+  }
+ },
+ "synthetic/size_10.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "34",
+    "body": {
+     "chest_cm": 108.0,
+     "waist_cm": 84.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.47,
+   "input_tokens": 1890,
+   "output_tokens": 195
+  }
+ },
+ "synthetic/size_13.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "ALPEN",
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "FREE",
+    "body": null
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.14,
+   "input_tokens": 1890,
+   "output_tokens": 158
+  }
+ },
+ "synthetic/size_11.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": "HANDEL",
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "28",
+    "body": {
+     "chest_cm": 104.0,
+     "waist_cm": 88.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 51.0,
+   "input_tokens": 1890,
+   "output_tokens": 196
+  }
+ },
+ "synthetic/size_12.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": "모아니",
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "110",
+    "body": {
+     "chest_cm": 94.0,
+     "waist_cm": 84.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 45.43,
+   "input_tokens": 1890,
+   "output_tokens": 197
+  }
+ },
+ "synthetic/size_14.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "90",
+    "body": {
+     "chest_cm": 98.0,
+     "waist_cm": 92.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.8,
+   "input_tokens": 1890,
+   "output_tokens": 193
+  }
+ },
+ "synthetic/size_16.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "30",
+    "body": {
+     "chest_cm": 100.0,
+     "waist_cm": 88.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.76,
+   "input_tokens": 1890,
+   "output_tokens": 188
+  }
+ },
+ "synthetic/size_15.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "95(M)",
+    "body": null
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 50.86,
+   "input_tokens": 1890,
+   "output_tokens": 152
+  }
+ },
+ "synthetic/size_18.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "30",
+    "body": {
+     "chest_cm": 86.0,
+     "waist_cm": 80.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 25.36,
+   "input_tokens": 1890,
+   "output_tokens": 193
+  }
+ },
+ "synthetic/size_17.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "FREE",
+    "body": {
+     "chest_cm": 86.0,
+     "waist_cm": 88.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 51.56,
+   "input_tokens": 1890,
+   "output_tokens": 192
+  }
+ },
+ "synthetic/size_19.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "34",
+    "body": {
+     "chest_cm": 108.0,
+     "waist_cm": 80.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 26.26,
+   "input_tokens": 1890,
+   "output_tokens": 195
+  }
+ },
+ "synthetic/size_20.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": "GRAYWELL",
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "32",
+    "body": null
+   },
+   "price": null,
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "gemini",
+   "model": "gemini-3.5-flash-lite",
+   "latency_s": 27.54,
+   "input_tokens": 1890,
+   "output_tokens": 152
+  }
+ }
+}

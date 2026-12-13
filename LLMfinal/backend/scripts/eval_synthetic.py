@@ -1,6 +1,6 @@
 """합성 택 130장 판독 + 채점 (정답은 이미지를 그릴 때 쓴 값).
 
-사용 (backend 폴더에서, 엘리스 터널이 켜진 상태):
+사용 (backend 폴더에서, .env에 GEMINI_API_KEY가 있는 상태):
   .venv/bin/python -m scripts.eval_synthetic                 # 판독(이어서 하기) + 채점
   .venv/bin/python -m scripts.eval_synthetic --score-only    # 저장된 판독 결과만 다시 채점
   .venv/bin/python -m scripts.eval_synthetic --limit 10      # 앞 10장만 시험
@@ -9,8 +9,10 @@
 import argparse
 import json
 import statistics
+import threading
 import time
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 
 from app.config import ROOT_DIR, TASK_MODELS
 from app.services.tag_extractor import extract_tag
@@ -25,6 +27,7 @@ def main():
     ap.add_argument("--model", default=TASK_MODELS["tag_extract"])
     ap.add_argument("--score-only", action="store_true")
     ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--workers", type=int, default=1, help="동시에 판독할 사진 수")
     args = ap.parse_args()
 
     labels = json.loads((SYN / "labels.json").read_text())
@@ -33,18 +36,24 @@ def main():
     results = json.loads(out_path.read_text()) if out_path.exists() else {}
 
     if not args.score_only:
-        for i, key in enumerate(keys, 1):
-            if "tag" in results.get(key, {}):
-                continue
+        lock = threading.Lock()
+        todo = [(i, key) for i, key in enumerate(keys, 1) if "tag" not in results.get(key, {})]
+
+        def work(item):
+            i, key = item
             img = SYN / "tags" / key.split("/")[1]
             try:
-                info, meta = extract_tag(img.read_bytes(), model=args.model, fallback=False)
-                results[key] = {"tag": info.model_dump(mode="json"), "meta": meta}
-                print(f"[{i}/{len(keys)}] OK   {key}  {meta['latency_s']}s", flush=True)
+                info, meta = extract_tag(img.read_bytes(), model=args.model)  # Gemini는 과부하 시 다음 모델로 넘어감
+                res, msg = {"tag": info.model_dump(mode="json"), "meta": meta}, f"[{i}/{len(keys)}] OK   {key}  {meta['latency_s']}s  {meta['model']}"
             except Exception as e:  # 한 장이 실패해도 계속한다
-                results[key] = {"error": str(e)[:300]}
-                print(f"[{i}/{len(keys)}] FAIL {key}  {str(e)[:120]}", flush=True)
-            out_path.write_text(json.dumps(results, ensure_ascii=False, indent=1))
+                res, msg = {"error": str(e)[:300]}, f"[{i}/{len(keys)}] FAIL {key}  {str(e)[:120]}"
+            with lock:
+                results[key] = res
+                print(msg, flush=True)
+                out_path.write_text(json.dumps(results, ensure_ascii=False, indent=1))
+
+        with ThreadPoolExecutor(max_workers=args.workers) as ex:
+            list(ex.map(work, todo))
 
     # ── 채점 ──
     n = 0

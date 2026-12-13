@@ -10,7 +10,7 @@
 ![Expo](https://img.shields.io/badge/Expo-SDK%2058-000020?logo=expo&logoColor=fff)
 ![React Native](https://img.shields.io/badge/React%20Native-0.88-61DAFB?logo=react&logoColor=111)
 ![FastAPI](https://img.shields.io/badge/FastAPI-Python-009688?logo=fastapi&logoColor=fff)
-![Qwen](https://img.shields.io/badge/Qwen3.5--4B-로컬%20VLM%20%C2%B7%20RAG%20%C2%B7%20Agent-615CED)
+![Gemini](https://img.shields.io/badge/Gemini-VLM%20%C2%B7%20RAG%20%C2%B7%20Agent-4285F4?logo=googlegemini&logoColor=fff)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6.0-3178C6?logo=typescript&logoColor=fff)
 
 <br>
@@ -118,17 +118,24 @@
 
 한 질문에 최대 4단계, 세션마다 최근 메시지 12개를 기억합니다.
 
-### 4. 로컬 Qwen 모델 (엘리스 GPU)
+### 4. 모델: Gemini로 확정 (Qwen 비교 포함)
 
-외부 상용 LLM API를 쓰지 않습니다. 택 판독·품질 판정·대화·임베딩을 모두 엘리스 클라우드 GPU 인스턴스(`~/workdir`)의 Ollama에서 돌립니다.
-Qwen 4종을 같은 조건으로 비교해 `qwen3.5:4b` 하나로 통일했습니다. 자세한 수치는 [`data/results/model_comparison.md`](data/results/model_comparison.md)에 있습니다.
+처음에는 Gemini API로 만들었고, 상용 API 없이 되는지 보려고 엘리스 GPU에서 로컬 Qwen 4종을 같은 조건으로 비교했습니다.
+정확도(37장 기준 Gemini 92% · Qwen3.5-4B 82%)와 재현성(API 키만 있으면 다시 돌릴 수 있음)을 보고 **최종 모델을 Gemini로 정했습니다.**
+택 판독·품질 판정·대화·임베딩 모두 Gemini(`gemini-3.8-flash`, 임베딩 `gemini-embedding-001`)를 쓰고, 과부하나 한도 초과 때는 `3.7 → 3.6 → 3.5 → 3.5 Flash-Lite → 3.1 Flash-Lite`로 넘어갑니다.
+Qwen 경로는 코드에 남겨 두어 환경변수로 다시 돌릴 수 있습니다. 자세한 수치는 [`data/results/model_comparison.md`](data/results/model_comparison.md)에 있습니다.
 
-| 모델 | 택 판독 (37장) | 대화 도구 선택 |
-| --- | --- | --- |
-| **qwen3.5:4b** (채택) | 81% · 13.9초 | **10/10 · 3.4초** |
-| qwen3.5:9b | 84% · 13.1초 | 2/10 (생각 모드 켜면 9/10 · 11초) |
-| qwen3-vl:8b | 반복 출력으로 실패 | 5/10 · 19초 |
-| qwen2.5vl:7b | 30% · 21.1초 | 도구 호출 미지원 |
+| 모델 | 택 판독 (처음 37장) | 합성 택 130장 | 대화 도구 선택 |
+| --- | --- | --- | --- |
+| **Gemini** (채택) | **92%** | **99.4%** | 9/10 |
+| Qwen3.5-4B (로컬) | 82% | 93.2% (보정 전) | 10/10 |
+| Qwen3.5-9B | 85% | — | 2/10 (생각 모드 9/10) |
+| Qwen3-VL-8B | 반복 출력으로 실패 | — | 5/10 |
+| Qwen2.5-VL-7B | 32% | — | 도구 호출 미지원 |
+
+같은 37장·같은 채점 규칙으로 다시 센 값입니다. 정답 초안이 예전 Gemini 판독에서 시작해, 그때 쓴 Gemini 3.8 Flash는 이 37장에서 100%였습니다(유리한 비교).
+
+> AI 답변의 오류를 완전히 막지는 못합니다. 시험 중 가격 정보가 없는 옷을 "예산 안"이라고 답한 사례가 있었고, 앱의 차단은 일부 표현만 잡습니다.
 
 ### 5. 설정과 다시 듣기
 
@@ -147,7 +154,7 @@ Qwen 4종을 같은 조건으로 비교해 `qwen3.5:4b` 하나로 통일했습�
 | --- | --- |
 | 앱 | Expo SDK 58 · React Native · expo-router · TypeScript |
 | 서버 | FastAPI · Pydantic · Uvicorn |
-| 모델 | Qwen3.5-4B (택 인식 · 품질 판정 · 에이전트) · `qwen3-embedding:0.6b` — 엘리스 A100 MIG 10GB의 Ollama |
+| 모델 | Google Gemini (택 인식 · 품질 판정 · 에이전트, 기본 `gemini-3.8-flash` + 대체 모델) · `gemini-embedding-001` (기준표 검색). 선택: 로컬 Qwen3.5-4B (Ollama) |
 | 선택 연동 | 네이버 쇼핑 검색 API · OpenAI TTS |
 | 저장 | AsyncStorage · IndexedDB(음성 녹음) |
 
@@ -176,7 +183,7 @@ flowchart TB
         SM[("세션 메모리")]
     end
     subgraph EXT["외부"]
-        GM["엘리스 GPU · Ollama<br>Qwen3.5-4B · Embedding<br>(SSH 터널)"]
+        GM["Google Gemini API<br>Flash · Embedding"]
         NV["네이버 쇼핑<br>(키 필요)"]
         TT["OpenAI TTS<br>(키 필요)"]
     end
@@ -210,7 +217,7 @@ flowchart TB
 | [`naver_shop`](backend/app/services/naver_shop.py) | 품번 일치 최저가 검색 |
 | [`scoring`](backend/app/services/scoring.py) | 점수와 출처가 붙은 안내 문장 |
 | [`agent`](backend/app/services/agent.py) | 도구 호출 반복과 대화 메모리 |
-| [`llm_router`](backend/app/services/llm_router.py) · [`llm`](backend/app/services/llm.py) · [`qwen`](backend/app/services/qwen.py) | 작업별 모델 배정, 재시도, Ollama 형식 변환·JSON 스키마 강제 |
+| [`llm_router`](backend/app/services/llm_router.py) · [`llm`](backend/app/services/llm.py) · [`gemini`](backend/app/services/gemini.py) · [`qwen`](backend/app/services/qwen.py) | 작업별 모델 배정, 재시도와 대체 모델, JSON 스키마 강제. 모델 이름이 `gemini-`로 시작하면 Gemini, 아니면 Ollama(Qwen) |
 | [`cache`](backend/app/services/cache.py) | 성공 결과 저장과 재사용 |
 | [`tts`](backend/app/services/tts.py) | 서버 음성 합성 |
 
@@ -224,7 +231,7 @@ sequenceDiagram
     actor U as 사용자
     participant A as 앱
     participant S as 서버
-    participant M as Qwen (엘리스)
+    participant M as Gemini
     U->>A: 화면 톡 (촬영)
     A->>S: POST /api/tags/extract (사진)
     S->>M: 사진 + 판독 규칙 + 스키마
@@ -252,7 +259,7 @@ sequenceDiagram
     actor U as 사용자
     participant A as 앱
     participant S as 서버 에이전트
-    participant M as Qwen (엘리스)
+    participant M as Gemini
     U->>A: 꾹 누르고 말하기
     A->>A: 녹음 + 브라우저 음성 인식
     A->>S: POST /api/chat (인식한 글, 현재 택, 본 옷, 설정)
@@ -291,14 +298,16 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    R[요청] --> C{엘리스 Qwen 호출<br>제한 60초}
+    R[요청] --> C{Gemini 호출<br>제한 30초}
     C -->|성공| OK[결과]
-    C -->|연결 끊김 · 시간 초과| RE[한 번 재시도]
-    RE -->|실패| ER[20초간 바로 실패 응답<br>+ 음성 안내]
+    C -->|429 · 503 · 504 · 시간 초과| RE[같은 모델 한 번 재시도]
+    RE -->|실패| NX[다음 Gemini 모델<br>3.8 → 3.7 → 3.6 → 3.5 → lite]
+    NX -->|모두 실패| ER[음성 안내]
     ER -.->|저장된 결과가 있으면| CA[결과 캐시]
 ```
 
-구조화 출력(택 판독·품질 판정)은 Ollama의 JSON 스키마 문법 제약으로 강제합니다. 작은 모델의 반복 출력을 막으려고
+구조화 출력(택 판독·품질 판정)은 Gemini의 `response_schema`(Qwen이면 Ollama의 JSON 스키마 문법 제약)로 강제합니다. 과부하로 실패한 모델은 5~60분 동안 건너뛰고, 실제로 응답한 모델 이름을 결과 `meta.model`에 남깁니다.
+ 작은 모델(Qwen)의 반복 출력을 막으려고
 모든 필드를 required(null 허용)로 바꾸고, 목록 길이와 출력 토큰(1,200)에 상한을 둡니다.
 
 ## 데이터 구조
@@ -355,29 +364,35 @@ flowchart LR
 
 ## 평가 결과
 
+모든 수치는 이 저장소의 데이터로 다시 구할 수 있습니다 (`backend/scripts/run_extract.py` → `eval_extract.py`, `eval_synthetic.py`).
+
 | 지표 | 결과 | 조건 |
 | --- | --- | --- |
-| 처리 | **37 / 37** | 택 사진 |
-| 인식 정확도 | **99.5%** (221 / 222) | 37장 × 6항목 |
-| 인식 응답 시간 | 중앙값 **7.6초** | 여러 모델 혼합, 대화 시간 제외 |
+| 처리 | **130 / 130** | 실제 택 사진 (한국어 택 112 · 해외 라벨 18) |
+| 인식 정확도 | **92%** (6항목 평균) | 130장 × 6항목, Gemini |
+| 합성 택 인식 | **99.4%** (125/130장 전부 일치) | 합성 택 130장, 정답은 그릴 때 쓴 값 |
+| 대화 도구 선택 | 9 / 10 | 질문 10개, 첫 단계 도구 |
+| 종합 점검 | 통과 | 채팅 12 · 택 3장 · 평가 · 옷 분석 2 · 음성 5, 채팅 평균 2.9초 |
+| 인식 응답 시간 | 중앙값 **5.6초** | 호출 속도 조절·대체 모델 전환 포함 |
 
 - 6항목: 브랜드 · 품번 · 가격 · 사이즈 · 혼용률 · 제조국
-- 정답은 모델 판독 초안을 **한 사람이** 사진과 대조해 만들었으므로 초안의 영향을 받았을 수 있습니다.
-- 틀린 1건은 지워진 겉감의 섬유명을 추측한 경우입니다.
+- 사진 130장을 판독한 모델은 `gemini-3.5-flash-lite` 66장, `gemini-3.1-flash-lite` 52장, Flash 계열 12장입니다. 측정한 날 Flash가 과부하와 무료 한도 초과로 막혀 Flash-Lite가 대신 답했습니다.
+- 정답은 처음 37장을 사람이 사진과 대조해 만들었고, 늘린 93장은 **Claude가 사진을 보고 적은 것**입니다. 모델과 어긋난 항목은 사진과 다시 대조해 정답이 틀린 7건을 고쳤으므로 모델에 약간 유리할 수 있습니다.
+- 브랜드는 글자 그대로 비교해 `콜롬비아`처럼 한글로 옮긴 표기는 틀린 것으로 셉니다.
 - 이 수치는 **택 읽기** 정확도입니다. 품질 판정의 정확도는 정답 데이터가 없어 측정하지 못했습니다.
 
 ### 항목별 결과
 
-| 항목 | 일치 | 정답에 값이 있는 사진 |
+| 항목 | 일치 | 비고 |
 | --- | --- | --- |
-| 브랜드 | 37 / 37 | 11 |
-| 품번 | 37 / 37 | 13 |
-| 가격 | 37 / 37 | **2** |
-| 사이즈 | 37 / 37 | 15 |
-| 혼용률 | 36 / 37 | 26 |
-| 제조국 | 37 / 37 | 16 |
+| 브랜드 | 105 / 130 (81%) | 정답이 null인데 지어낸 경우도 오답 |
+| 품번 | 114 / 130 (88%) | 바코드·인증번호를 품번으로 읽은 경우가 대부분의 오답 |
+| 가격 | 130 / 130 (100%) | 가격택은 3장뿐, 나머지는 가격 없음 |
+| 사이즈 | 120 / 130 (92%) | |
+| 혼용률 | 119 / 130 (92%) | 충전재 동물 종류(거위·오리) 혼동이 남음 |
+| 제조국 | 129 / 130 (99%) | |
 
-값이 없는 항목을 비워 둔 것도 일치로 셉니다. 특히 가격은 표본이 2장뿐이라 정확하다고 단정할 수 없습니다.
+값이 없는 항목을 비워 둔 것도 일치로 셉니다. 특히 가격은 값이 있는 사진이 적어 정확하다고 단정할 수 없습니다.
 
 ### 품질 판정 일관성
 
@@ -391,31 +406,24 @@ flowchart LR
 | 긴 대기 중 아무 소리가 없음 | 주기적인 음성 안내와 취소 |
 | 컴퓨터에서 카메라 대신 파일 창이 열림 | 웹캠 촬영 화면 |
 | 가격이 없는데 "예산 안"이라고 답함 | 앱 답변 가드와 서버 규칙 보강 (완전 차단은 아님) |
-| 엘리스 서버 연결 끊김 | SSH 터널 자동 재연결, 결과 캐시 |
+| Gemini Flash 과부하(503)·시간 초과(504) | 다음 모델로 자동 전환, 실패 모델 잠시 건너뜀, 결과 캐시 |
 
 ## 실행 방법
 
-**준비물**: Python, Node.js 22, 엘리스 GPU 인스턴스 SSH 키(`~/.ssh/elice_key`)
+**준비물**: Python 3.13, Node.js 22, Gemini API 키 ([Google AI Studio](https://aistudio.google.com/apikey)에서 발급)
 
 ```bash
 git clone https://github.com/amuldi/AI_ShoppingPartner_VisuallyImpaired.git
 cd AI_ShoppingPartner_VisuallyImpaired/LLMfinal      # 모든 코드·데이터는 LLMfinal 폴더 안에 있습니다
-cp .env.example .env                                  # 이 파일은 커밋하지 마세요
+cp .env.example .env                                  # GEMINI_API_KEY 를 채웁니다. 이 파일은 커밋하지 마세요
 ```
 
-`.env`의 키는 모두 선택입니다 (택 판독·대화에는 LLM API 키가 필요 없고, 상품 검색용 `NAVER_*`, `SERPAPI_KEY`만 있습니다).
-Ollama가 있는 GPU 서버가 있으면 아래 0번 단계의 `ELICE_HOST`·`ELICE_PORT`를 본인 서버 값으로 바꿔 쓰고, 이미 Ollama가 도는 PC라면 `MOTI_OLLAMA_URL=http://127.0.0.1:11434`로 직접 연결하면 됩니다.
-모델은 `ollama pull qwen3.5:4b`, `ollama pull qwen3-embedding:0.6b` 두 개입니다.
+`.env`에는 `GEMINI_API_KEY`가 필요합니다. 상품 검색용 `SERPAPI_KEY`(또는 `NAVER_*`)는 선택입니다.
+GPU 서버 없이 키 하나로 전체 기능이 동작합니다.
 
-**0. 엘리스 Qwen 서버 연결** (새 터미널, 켜 둔 채로)
-
-```bash
-ELICE_HOST=<터널 호스트> ELICE_PORT=<포트> bash backend/scripts/elice_tunnel.sh
-# 엘리스 ~/workdir 의 Ollama가 꺼져 있으면 먼저 켜고, 맥 127.0.0.1:11435 → 엘리스 Ollama로 터널을 연다(끊기면 자동 재연결)
-```
-
-엘리스 인스턴스 쪽 구성(이미 설치됨): `~/workdir/ollama`(Ollama 바이너리), `~/workdir/models`(qwen3.5:4b 등),
-`~/workdir/start_ollama.sh`(서버 시작), `~/workdir/logs`. 모델을 바꾸려면 `MOTI_LOCAL_MODEL=qwen3.5:9b`처럼 환경변수를 준다.
+**(선택) 로컬 Qwen으로 바꿔 쓰기**: 처음에 시도했던 방식입니다. Ollama에 `qwen3.5:4b`, `qwen3-embedding:0.6b`를 받고
+`MOTI_MODEL_TAG_EXTRACT=qwen3.5:4b MOTI_MODEL_QUALITY_JUDGE=qwen3.5:4b MOTI_MODEL_CHAT_AGENT=qwen3.5:4b MOTI_EMBED_MODEL=qwen3-embedding:0.6b`처럼 환경변수를 줍니다.
+원격 GPU는 `ELICE_HOST=<호스트> ELICE_PORT=<포트> bash backend/scripts/elice_tunnel.sh`로 연결합니다(127.0.0.1:11435).
 
 **1. 서버**
 
@@ -424,7 +432,7 @@ cd backend
 python -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/uvicorn app.main:app --host 0.0.0.0 --port 8010
-curl -s localhost:8010/health   # local_llm.ok 가 true인지 확인
+curl -s localhost:8010/health   # available 의 모델이 모두 true인지 확인
 ```
 
 **2. 앱** (새 터미널)
@@ -444,7 +452,7 @@ npx expo start --web     # 휴대폰은 npx expo start 후 Expo Go로 QR 스캔
 휴대폰 브라우저는 HTTPS가 아니면 카메라·마이크를 막으므로, Cloudflare 임시 터널로 주소를 만든다(`brew install cloudflared`, 계정 불필요).
 
 ```bash
-bash backend/scripts/phone_demo.sh          # 엘리스 연결 → 웹 빌드 → 서버 → 임시 주소 + QR코드
+bash backend/scripts/phone_demo.sh          # 키 확인 → 웹 빌드 → 서버 → 임시 주소 + QR코드
 bash backend/scripts/phone_demo.sh --build  # 앱 코드를 고친 뒤 웹 빌드를 다시 만들 때
 ```
 
@@ -489,10 +497,8 @@ cd app && npx expo lint && npx tsc --noEmit
 ├── backend/                FastAPI 서버
 │   ├── app/services/       택 인식 · RAG · 채점 · 에이전트 · 라우터 · 캐시
 │   └── scripts/            일괄 인식 · 평가
-├── data/                   실제 택 사진 130장 · 합성 택 130장 · 정답 · 기준표 · 평가 결과
-├── docs/assets/            화면 이미지
-├── report/                 최종 보고서 (docx · pdf), 계획서
-└── presentation/           발표 자료 (pptx · pdf), 발표 대본
+├── data/                   공개 라벨 사진 · 기준표 · 정답 · 평가 결과
+└── docs/assets/            화면 이미지
 ```
 
 ## 한계와 다음 계획
@@ -502,21 +508,20 @@ cd app && npx expo lint && npx tsc --noEmit
 | 실제 저시력 사용자 평가 없음 | 사용자 평가 |
 | 휴대폰 화면 낭독기 시험 안 함 | VoiceOver · TalkBack 점검 |
 | 음성 인식·녹음은 웹 중심 | 휴대폰 음성 인식 |
-| 1인 검증, 정답 초안이 Gemini 판독에서 출발 | 교차 검증 |
+| 1인 검증 (정답 일부는 Claude가 사진을 보고 작성) | 사람 교차 검증 |
 | AI 답변 오류 가능 | 서버 검증 규칙 강화 |
 | 네이버 최저가·OpenAI TTS는 코드만 있고 키 미연결 | 연동 검증 |
 
 > [!NOTE]
-> 사진은 분석을 위해 엘리스 클라우드 GPU 인스턴스(학교 계정)로만 전송되며 외부 LLM API로는 보내지 않습니다. 브라우저 음성 인식은 음성이 외부 서버에서 처리될 수 있습니다.
+> 사진과 질문은 분석을 위해 Google Gemini API로 전송됩니다. 실제 서비스에는 동의 절차와 보관 정책이 필요합니다. 브라우저 음성 인식은 음성이 외부 서버에서 처리될 수 있습니다.
 
 ## 데이터 출처
 
-| 자료 | 장수 | 비고 |
+| 자료 | 장수 | 공개 여부 |
 | --- | ---: | --- |
-| Wikimedia Commons 라벨 사진 | 18 | 작성자·라이선스는 [`sources.json`](data/tags/commons/sources.json) |
-| 웹에서 모은 한국어 택·케어라벨 | 112 | 원작자 저작권. 수업 제출·평가용으로만 포함, 출처 URL은 [`sources.json`](data/tags/web_ko/sources.json) |
-| 웹 의류(마네킹) 사진 | 4 | 위와 같음 |
-| 합성 택 (코드로 생성, 정답 포함) | 130 | [`data/synthetic/`](data/synthetic) |
+| Wikimedia Commons 라벨 사진 | 18 | 포함. 작성자와 라이선스는 [`sources.json`](data/tags/commons/sources.json) |
+| 웹에서 모은 한국어 택 사진 | 112 | 포함. 저작권이 있는 사진이며 **수업 제출·평가용**입니다. 출처 주소는 [`sources.json`](data/tags/web_ko/sources.json) |
+| 데모 가격택·옷 사진 | 2 + 옷 사진 | 포함 |
+| 합성 택 (코드로 생성) | 130 | 포함. `backend/scripts/gen_synthetic_tags.py`로 다시 만들 수 있음 |
 
-실제 택 사진 130장 전부와 정답이 저장소에 들어 있어 판독·평가를 그대로 다시 돌릴 수 있습니다. 자세한 내용은 [`data/README.md`](data/README.md)를 참고하세요.
-정답 중 93장은 사람이 아닌 AI(Claude)가 사진을 보고 적은 것이라 교차 검증이 필요합니다.
+실제 택 130장과 정답(`data/labels/tags.json`), 합성 택 130장, 측정 결과 원본(`data/results/`)이 모두 들어 있어 평가를 다시 돌릴 수 있습니다. 자세한 내용은 [`data/README.md`](data/README.md)를 참고하세요.

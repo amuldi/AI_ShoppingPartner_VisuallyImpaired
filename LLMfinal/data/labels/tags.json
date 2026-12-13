@@ -867,7 +867,7 @@
  },
  "web_ko/ko_31.jpg": {
   "verified": true,
-  "brand": null,
+  "brand": "JUUN.J",
   "product_code": null,
   "price_krw": null,
   "size_label": "036",
@@ -889,7 +889,8 @@
    ]
   ],
   "country_of_origin": null,
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "adjudicated": true
  },
  "web_ko/ko_32.jpg": {
   "verified": true,
@@ -925,7 +926,7 @@
  "web_ko/ko_33.jpg": {
   "verified": true,
   "brand": "유니클로",
-  "product_code": null,
+  "product_code": "341-455403(31-14)",
   "price_krw": null,
   "size_label": "L",
   "composition": [
@@ -951,7 +952,8 @@
    ]
   ],
   "country_of_origin": "중국",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "adjudicated": true
  },
  "web_ko/ko_34.jpg": {
   "verified": true,
@@ -1023,7 +1025,7 @@
  "web_ko/ko_37.jpg": {
   "verified": true,
   "brand": null,
-  "product_code": null,
+  "product_code": "15121886",
   "price_krw": null,
   "size_label": null,
   "composition": [
@@ -1039,7 +1041,8 @@
    ]
   ],
   "country_of_origin": "베트남",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "adjudicated": true
  },
  "web_ko/ko_38.jpg": {
   "verified": true,
@@ -1965,7 +1968,7 @@
  "web_ko/ko_74.jpg": {
   "verified": true,
   "brand": null,
-  "product_code": null,
+  "product_code": "DMMQ3YA51MLON60",
   "price_krw": null,
   "size_label": "86",
   "composition": [
@@ -1986,7 +1989,8 @@
    ]
   ],
   "country_of_origin": null,
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "adjudicated": true
  },
  "web_ko/ko_75.jpg": {
   "verified": true,
@@ -2149,7 +2153,7 @@
   "brand": null,
   "product_code": null,
   "price_krw": null,
-  "size_label": "80-155",
+  "size_label": "80-155 (0)",
   "composition": [
    [
     "겉감",
@@ -2173,7 +2177,8 @@
    ]
   ],
   "country_of_origin": "몰도바",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "adjudicated": true
  },
  "web_ko/ko_82.jpg": {
   "verified": true,
@@ -2348,7 +2353,7 @@
   "brand": null,
   "product_code": null,
   "price_krw": null,
-  "size_label": "FREE",
+  "size_label": "FREE(1)",
   "composition": [
    [
     "본체",
@@ -2357,7 +2362,8 @@
    ]
   ],
   "country_of_origin": null,
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "adjudicated": true
  },
  "web_ko/ko_91.jpg": {
   "verified": true,
@@ -2970,9 +2976,9 @@
  "web_ko/ko_109.jpg": {
   "verified": true,
   "brand": null,
-  "product_code": null,
+  "product_code": "LWP2950",
   "price_krw": null,
-  "size_label": null,
+  "size_label": "95",
   "composition": [
    [
     "몸판",
@@ -2991,7 +2997,8 @@
    ]
   ],
   "country_of_origin": "중국",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "adjudicated": true
  },
  "web_ko/ko_110.jpg": {
   "verified": true,

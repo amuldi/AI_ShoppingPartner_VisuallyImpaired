@@ -12,16 +12,23 @@ trap cleanup INT TERM
 
 command -v cloudflared >/dev/null || { echo "cloudflared가 없습니다: brew install cloudflared"; exit 1; }
 
-# 1) 엘리스 GPU(Qwen) 연결
-if ! curl -sf --max-time 5 http://127.0.0.1:11435/api/version >/dev/null; then
-  echo "[1/4] 엘리스 GPU 터널 연결 중..."
-  bash "$ROOT/backend/scripts/elice_tunnel.sh" > "$LOG/elice_tunnel.log" 2>&1 &
-  PIDS+=($!)
-  for _ in $(seq 1 20); do curl -sf --max-time 3 http://127.0.0.1:11435/api/version >/dev/null && break; sleep 1; done
+# 1) 모델 연결: 기본은 Gemini API라 연결할 것이 없다. 로컬 Qwen(MOTI_MODEL_*)을 쓸 때만 엘리스 터널을 연다.
+USE_LOCAL=$(cd "$ROOT/backend" && .venv/bin/python -c "from app.config import TASK_MODELS as T; print(int(any(not m.startswith('gemini') for m in T.values())))")
+if [ "$USE_LOCAL" = "1" ]; then
+  if ! curl -sf --max-time 5 http://127.0.0.1:11435/api/version >/dev/null; then
+    echo "[1/4] 엘리스 GPU 터널 연결 중..."
+    bash "$ROOT/backend/scripts/elice_tunnel.sh" > "$LOG/elice_tunnel.log" 2>&1 &
+    PIDS+=($!)
+    for _ in $(seq 1 20); do curl -sf --max-time 3 http://127.0.0.1:11435/api/version >/dev/null && break; sleep 1; done
+  fi
+  curl -sf --max-time 5 http://127.0.0.1:11435/api/version >/dev/null \
+    && echo "[1/4] 엘리스 GPU 연결 OK" \
+    || { echo "[1/4] 엘리스 GPU에 연결할 수 없습니다. ($LOG/elice_tunnel.log)"; cleanup; }
+else
+  grep -q '^GEMINI_API_KEY=.\+' "$ROOT/.env" 2>/dev/null \
+    && echo "[1/4] Gemini API 키 확인 OK" \
+    || { echo "[1/4] $ROOT/.env 에 GEMINI_API_KEY가 없습니다 (.env.example 참고)"; cleanup; }
 fi
-curl -sf --max-time 5 http://127.0.0.1:11435/api/version >/dev/null \
-  && echo "[1/4] 엘리스 GPU 연결 OK" \
-  || { echo "[1/4] 엘리스 GPU에 연결할 수 없습니다. 엘리스 인스턴스가 켜져 있는지 확인하세요. ($LOG/elice_tunnel.log)"; cleanup; }
 
 # 2) 웹 빌드
 if [ "${1:-}" = "--build" ] || [ ! -f "$ROOT/app/dist/index.html" ]; then
@@ -43,8 +50,8 @@ else
   curl -sf http://127.0.0.1:8010/health >/dev/null && echo "[3/4] 서버 시작 OK" || { echo "서버 시작 실패: $LOG/server.log"; cleanup; }
 fi
 
-# 첫 요청은 모델을 GPU에 올리느라 오래 걸리므로 미리 한 번 깨운다.
-curl -s --max-time 120 http://127.0.0.1:11435/api/generate -d '{"model":"qwen3.5:4b","prompt":"hi","stream":false,"think":false,"options":{"num_predict":1}}' >/dev/null &
+# 로컬 Qwen이면 첫 요청이 모델을 GPU에 올리느라 오래 걸리므로 미리 한 번 깨운다.
+[ "$USE_LOCAL" = "1" ] && curl -s --max-time 120 http://127.0.0.1:11435/api/generate -d '{"model":"qwen3.5:4b","prompt":"hi","stream":false,"think":false,"options":{"num_predict":1}}' >/dev/null &
 
 # 4) 임시 HTTPS 주소
 echo "[4/4] 임시 HTTPS 주소 만드는 중..."

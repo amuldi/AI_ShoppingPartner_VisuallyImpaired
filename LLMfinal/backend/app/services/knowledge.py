@@ -1,6 +1,6 @@
 """기준표 검색 (RAG의 Retrieval).
 
-하이브리드 검색: 메타데이터 일치(택의 섬유·옷 종류) 가산점 + Qwen3-Embedding(엘리스 Ollama) 코사인 유사도.
+하이브리드 검색: 메타데이터 일치(택의 섬유·옷 종류) 가산점 + 임베딩(기본 gemini-embedding-001) 코사인 유사도.
 문서 임베딩은 한 번 계산해 data/knowledge/index_<모델>.json에 캐시한다(문서 내용이 바뀌면 다시 계산).
 임베딩 호출이 실패하면 메타데이터 일치만으로 고른다.
 """
@@ -12,6 +12,7 @@ from dataclasses import dataclass
 from functools import lru_cache
 
 from app.config import DATA_DIR, EMBED_MODEL
+from app.services import gemini
 from app.services.qwen import embed_local
 
 KB_PATH = DATA_DIR / "knowledge" / "criteria.json"
@@ -46,6 +47,8 @@ def _digest(c: Chunk) -> str:
 
 
 def _embed(texts: list[str], task_type: str) -> list[list[float]]:
+    if EMBED_MODEL.startswith("gemini"):
+        return gemini.embed(texts, EMBED_MODEL, task_type)
     return embed_local(texts, EMBED_MODEL, is_query=task_type == "RETRIEVAL_QUERY")
 
 

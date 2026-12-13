@@ -8,25 +8,32 @@ DATA_DIR = ROOT_DIR / "data"
 load_dotenv(ROOT_DIR / ".env")
 
 
-# 로컬 Qwen 모델 (엘리스 GPU 인스턴스 ~/workdir 의 Ollama). 맥에서는 SSH 터널로 접속한다:
-#   backend/scripts/elice_tunnel.sh  →  127.0.0.1:11435 → 엘리스 127.0.0.1:11434
-# 외부 상용 LLM API는 쓰지 않는다. 택 판독·품질 판정·대화·임베딩 모두 엘리스의 로컬 Qwen.
+# 기본 모델은 Google Gemini (API). 키는 루트 .env 의 GEMINI_API_KEY.
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+# 택 읽기·품질 판정·대화 모두 같은 Flash 모델. 과부하(503)·시간 초과(504)·한도 초과(429) 때는 아래 순서로 대체한다.
+GEMINI_MODEL = os.environ.get("MOTI_GEMINI_MODEL", "gemini-3.8-flash")
+FALLBACK_MODELS = [
+    "gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash",
+    "gemini-3.5-flash-lite", "gemini-3.1-flash-lite",
+]
+TAG_MODEL = os.environ.get("MOTI_TAG_MODEL", GEMINI_MODEL)
+
+# (선택) 로컬 Qwen 모델 — 처음에 시도했던 방식. MOTI_MODEL_* 를 qwen3.5:4b 처럼 주면 Ollama(엘리스 GPU)로 간다.
+# 비교 결과는 data/results/model_comparison.md. 맥에서는 backend/scripts/elice_tunnel.sh 로 접속한다.
 OLLAMA_BASE_URL = os.environ.get("MOTI_OLLAMA_URL", "http://127.0.0.1:11435")
 OLLAMA_NUM_CTX = int(os.environ.get("MOTI_OLLAMA_NUM_CTX", "8192"))
 OLLAMA_TIMEOUT_S = float(os.environ.get("MOTI_OLLAMA_TIMEOUT_S", "60"))
-LOCAL_MODEL = os.environ.get("MOTI_LOCAL_MODEL", "qwen3.5:4b")  # 4개 Qwen 비교 결과 (data/results/model_comparison.md)
-TAG_MODEL = os.environ.get("MOTI_TAG_MODEL", LOCAL_MODEL)
 
 # 작업 → 모델 배정 (모델 라우터). 환경변수 MOTI_MODEL_<작업 이름 대문자>로 바꿀 수 있다.
 TASK_MODELS = {
     "tag_extract": TAG_MODEL,  # 택 사진 판독 (VLM)
-    "quality_judge": LOCAL_MODEL,  # 기준표 근거 품질 등급 (RAG)
-    "chat_agent": LOCAL_MODEL,  # 대화형 쇼핑 에이전트 (ReAct 도구 호출)
+    "quality_judge": GEMINI_MODEL,  # 기준표 근거 품질 등급 (RAG)
+    "chat_agent": GEMINI_MODEL,  # 대화형 쇼핑 에이전트 (함수 호출)
 }
 TASK_MODELS = {task: os.environ.get(f"MOTI_MODEL_{task.upper()}", m) for task, m in TASK_MODELS.items()}
 
-# 기준표 검색용 임베딩 모델
-EMBED_MODEL = os.environ.get("MOTI_EMBED_MODEL", "qwen3-embedding:0.6b")
+# 기준표 검색용 임베딩 모델 (qwen3-embedding:0.6b 처럼 주면 Ollama 사용)
+EMBED_MODEL = os.environ.get("MOTI_EMBED_MODEL", "gemini-embedding-001")
 
 # 네이버 쇼핑 검색 API (developers.naver.com 에서 발급, 루트 .env에 입력)
 NAVER_CLIENT_ID = os.environ.get("NAVER_CLIENT_ID", "")

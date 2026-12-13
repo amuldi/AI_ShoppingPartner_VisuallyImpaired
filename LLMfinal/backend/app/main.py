@@ -62,7 +62,7 @@ async def cached_call(live, get, put, ok=lambda v: True, should_cache=lambda v: 
 
 @app.get("/health")
 def health():
-    return {"ok": True, "models": TASK_MODELS, "available": model_status(), "local_llm": local_status(),
+    return {"ok": True, "models": TASK_MODELS, "available": model_status(), "local_llm": local_status() if any(not v.startswith("gemini") for v in TASK_MODELS.values()) else None,
             "price_search": price_search_available(),
             "cache_mode": cache.MODE, "tts": tts.available()}
 
