@@ -1,0 +1,127 @@
+{
+ "summary": {
+  "model": "gemini-3.8-flash",
+  "tool_accuracy": 0.9,
+  "hit": 9,
+  "n": 10,
+  "avg_latency_s": 1.38
+ },
+ "cases": [
+  {
+   "message": "나 키 175에 몸무게 70이고 츄리닝이나 부드럽고 편한 옷 좋아해. 기억해 줘.",
+   "expected": "manage_user_profile",
+   "got": [
+    "manage_user_profile"
+   ],
+   "ok": true,
+   "latency_s": 2.5,
+   "reply": "",
+   "model": "gemini-3.5-flash-lite",
+   "error": null
+  },
+  {
+   "message": "요즘 유행하는 옷 뭐야?",
+   "expected": "search_fashion_trends",
+   "got": [],
+   "ok": false,
+   "latency_s": 0.8,
+   "reply": "새로운 트렌드로는 편안하면서도 스타일리시한 와이드 스웨트 팬츠와 부드러운 플리스 후드티가 아주 인기예요. 체형에 구애받지 않고 편하게 입을 수 있어서 요즘 매장마다 잘 팔리고 있어요.",
+   "model": "gemini-3.5-flash-lite",
+   "error": null
+  },
+  {
+   "message": "나 무신사 매장이야. 내 체형에 맞는 요즘 잘 팔리는 옷 찾아줘.",
+   "expected": "search_fashion_trends",
+   "got": [
+    "search_fashion_trends"
+   ],
+   "ok": true,
+   "latency_s": 0.69,
+   "reply": "",
+   "model": "gemini-3.5-flash-lite",
+   "error": null
+  },
+  {
+   "message": "노스페이스 매장인데 경량패딩이 25만 원이래. 온라인에서 사면 얼마야?",
+   "expected": "lookup_online_price",
+   "got": [
+    "lookup_online_price"
+   ],
+   "ok": true,
+   "latency_s": 2.09,
+   "reply": "",
+   "model": "gemini-3.1-flash-lite",
+   "error": null
+  },
+  {
+   "message": "울이랑 폴리에스터 중에 보풀이 덜 생기는 건 뭐야?",
+   "expected": "search_fiber_knowledge",
+   "got": [
+    "search_fiber_knowledge"
+   ],
+   "ok": true,
+   "latency_s": 2.24,
+   "reply": "",
+   "model": "gemini-3.1-flash-lite",
+   "error": null
+  },
+  {
+   "message": "지금까지 본 옷 중에 예산 안에 있는 것만 알려 줘.",
+   "expected": "list_seen_garments",
+   "got": [
+    "list_seen_garments"
+   ],
+   "ok": true,
+   "latency_s": 1.11,
+   "reply": "",
+   "model": "gemini-3.1-flash-lite",
+   "error": null
+  },
+  {
+   "message": "1번이랑 2번 옷 비교해 줘.",
+   "expected": "compare_garments",
+   "got": [
+    "compare_garments"
+   ],
+   "ok": true,
+   "latency_s": 1.16,
+   "reply": "",
+   "model": "gemini-3.1-flash-lite",
+   "error": null
+  },
+  {
+   "message": "예산을 30만 원으로 바꾸면 점수가 어떻게 돼?",
+   "expected": "recalculate_with_prefs",
+   "got": [
+    "recalculate_with_prefs"
+   ],
+   "ok": true,
+   "latency_s": 0.95,
+   "reply": "",
+   "model": "gemini-3.1-flash-lite",
+   "error": null
+  },
+  {
+   "message": "무신사 스탠다드 스웨트 팬츠 성분이 뭐야?",
+   "expected": "search_product_materials",
+   "got": [
+    "search_product_materials"
+   ],
+   "ok": true,
+   "latency_s": 0.84,
+   "reply": "",
+   "model": "gemini-3.1-flash-lite",
+   "error": null
+  },
+  {
+   "message": "고마워, 덕분에 쇼핑 잘했어!",
+   "expected": null,
+   "got": [],
+   "ok": true,
+   "latency_s": 1.41,
+   "reply": "천만에요, 쇼핑이 즐거우셨다니 저도 정말 기뻐요. 다음에 또 옷 고르실 때 언제든 편하게 찾아주세요. 항상 여기서 기다리고 있을게요.",
+   "model": "gemini-3.1-flash-lite",
+   "error": null
+  }
+ ]
+}

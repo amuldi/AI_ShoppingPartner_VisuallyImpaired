@@ -406,7 +406,10 @@
     10
    ]
   ],
-  "country_of_origin": "베트남"
+  "country_of_origin": "베트남",
+  "brand_ko": [
+   "콜롬비아"
+  ]
  },
  "web_ko/ko_03.jpg": {
   "verified": true,
@@ -480,7 +483,10 @@
   "price_krw": null,
   "size_label": "L",
   "composition": [],
-  "country_of_origin": "대한민국"
+  "country_of_origin": "대한민국",
+  "brand_ko": [
+   "지고트"
+  ]
  },
  "web_ko/ko_12.jpg": {
   "verified": true,
@@ -730,7 +736,10 @@
    ]
   ],
   "country_of_origin": "베트남",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "brand_ko": [
+   "후아유"
+  ]
  },
  "web_ko/ko_26.jpg": {
   "verified": true,
@@ -1091,7 +1100,10 @@
    ]
   ],
   "country_of_origin": "베트남",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "brand_ko": [
+   "안다르"
+  ]
  },
  "web_ko/ko_40.jpg": {
   "verified": true,
@@ -1199,7 +1211,7 @@
  },
  "web_ko/ko_44.jpg": {
   "verified": true,
-  "brand": null,
+  "brand": "applerind",
   "product_code": "WA21-MT402",
   "price_krw": null,
   "size_label": "90",
@@ -1226,7 +1238,11 @@
    ]
   ],
   "country_of_origin": "베트남",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "review2": "2026-12-13 상단 상표 일부(…plerind)와 같은 계열 ko_41 기준으로 브랜드 기입",
+  "brand_ko": [
+   "에플라인드"
+  ]
  },
  "web_ko/ko_45.jpg": {
   "verified": true,
@@ -1450,7 +1466,10 @@
    ]
   ],
   "country_of_origin": "베트남",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "brand_ko": [
+   "콜롬비아"
+  ]
  },
  "web_ko/ko_54.jpg": {
   "verified": true,
@@ -1486,7 +1505,10 @@
    ]
   ],
   "country_of_origin": "베트남",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "brand_ko": [
+   "클리브랜드 골프"
+  ]
  },
  "web_ko/ko_55.jpg": {
   "verified": true,
@@ -1622,7 +1644,10 @@
    ]
   ],
   "country_of_origin": "인도",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "brand_ko": [
+   "AMERICAN EAGLE OUTFITTERS"
+  ]
  },
  "web_ko/ko_61.jpg": {
   "verified": true,
@@ -1749,7 +1774,10 @@
    ]
   ],
   "country_of_origin": "한국",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "brand_ko": [
+   "24 : BRIT KIM'"
+  ]
  },
  "web_ko/ko_67.jpg": {
   "verified": true,
@@ -2500,7 +2528,10 @@
    ]
   ],
   "country_of_origin": "베트남",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "brand_ko": [
+   "노스페이스"
+  ]
  },
  "web_ko/ko_96.jpg": {
   "verified": true,

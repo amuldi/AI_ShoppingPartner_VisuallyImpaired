@@ -29,3 +29,9 @@ python scripts/eval_extract.py                         # 정답과 비교
 python scripts/gen_synthetic_tags.py                   # 합성 택 130장 생성 (선택)
 python scripts/eval_synthetic.py                       # 합성 택 평가
 ```
+
+## 정답 파일의 보조 키 (`labels/tags.json`)
+
+- `<필드>_alt`: 같은 라벨에 사이즈 표기가 둘 이상일 때 인정할 다른 표기 (예: `size_label_alt`)
+- `brand_ko`: 브랜드를 한글로 옮긴 표기·정식 이름·문장부호 차이. 엄격 채점(헤드라인 93%)에는 쓰지 않고, 보조 지표(브랜드 88%, 평균 94.6%)에만 쓴다.
+- `adjudicated` / `review2`: 모델과 어긋나 사진을 다시 보고 정답을 고친 항목과 그 메모. 정답 오류는 모두 14건 수정.

@@ -2,25 +2,117 @@
  "summary": {
   "model": "gemini-3.8-flash",
   "repeat": 3,
-  "items": 5,
-  "consistency": 0.6,
+  "items": 10,
+  "models_used": [
+   "gemini-3.5-flash-lite"
+  ],
+  "consistency": 0.85,
   "accuracy": null,
   "labeled_criteria": 0,
-  "mean_latency_s": null,
-  "models_used": [
-   "gemini-3.5-flash-lite",
-   "gemini-3.6-flash"
-  ]
+  "mean_latency_s": 1.23
  },
  "results": {
-  "web_ko/ko_18.jpg": {
-   "garment_type": "패딩",
-   "model": "gemini-3.6-flash",
+  "web_ko/ko_03.jpg": {
+   "garment_type": "기타",
+   "model": "gemini-3.5-flash-lite",
    "runs": [
     {
-     "durability": "fair",
+     "durability": "good",
+     "care": "good",
+     "comfort": "good",
+     "fitness": "fair"
+    },
+    {
+     "durability": "good",
+     "care": "good",
+     "comfort": "good",
+     "fitness": "unknown"
+    },
+    {
+     "durability": "good",
+     "care": "good",
+     "comfort": "good",
+     "fitness": "fair"
+    }
+   ],
+   "consistent": {
+    "durability": true,
+    "care": true,
+    "comfort": true,
+    "fitness": false
+   },
+   "correct": {}
+  },
+  "web_ko/ko_103.jpg": {
+   "garment_type": "패딩",
+   "model": "gemini-3.5-flash-lite",
+   "runs": [
+    {
+     "durability": "good",
      "care": "unknown",
      "comfort": "good",
+     "fitness": "good"
+    },
+    {
+     "durability": "good",
+     "care": "unknown",
+     "comfort": "fair",
+     "fitness": "good"
+    },
+    {
+     "durability": "good",
+     "care": "unknown",
+     "comfort": "fair",
+     "fitness": "good"
+    }
+   ],
+   "consistent": {
+    "durability": true,
+    "care": true,
+    "comfort": false,
+    "fitness": true
+   },
+   "correct": {}
+  },
+  "web_ko/ko_12.jpg": {
+   "garment_type": "기타",
+   "model": "gemini-3.5-flash-lite",
+   "runs": [
+    {
+     "durability": "good",
+     "care": "unknown",
+     "comfort": "fair",
+     "fitness": "unknown"
+    },
+    {
+     "durability": "good",
+     "care": "unknown",
+     "comfort": "fair",
+     "fitness": "unknown"
+    },
+    {
+     "durability": "good",
+     "care": "unknown",
+     "comfort": "fair",
+     "fitness": "unknown"
+    }
+   ],
+   "consistent": {
+    "durability": true,
+    "care": true,
+    "comfort": true,
+    "fitness": true
+   },
+   "correct": {}
+  },
+  "web_ko/ko_18.jpg": {
+   "garment_type": "패딩",
+   "model": "gemini-3.5-flash-lite",
+   "runs": [
+    {
+     "durability": "good",
+     "care": "unknown",
+     "comfort": "fair",
      "fitness": "good"
     },
     {
@@ -37,9 +129,9 @@
     }
    ],
    "consistent": {
-    "durability": false,
+    "durability": true,
     "care": true,
-    "comfort": true,
+    "comfort": false,
     "fitness": true
    },
    "correct": {}
@@ -75,93 +167,155 @@
    },
    "correct": {}
   },
-  "commons/commons_09.jpg": {
+  "web_ko/ko_26.jpg": {
    "garment_type": "기타",
    "model": "gemini-3.5-flash-lite",
    "runs": [
     {
-     "durability": "poor",
-     "care": "fair",
-     "comfort": "good",
-     "fitness": "fair"
-    },
-    {
-     "durability": "poor",
+     "durability": "fair",
      "care": "good",
      "comfort": "good",
      "fitness": "good"
     },
     {
-     "durability": "poor",
-     "care": "fair",
+     "durability": "good",
+     "care": "good",
+     "comfort": "good",
+     "fitness": "good"
+    },
+    {
+     "durability": "fair",
+     "care": "good",
      "comfort": "good",
      "fitness": "good"
     }
    ],
    "consistent": {
-    "durability": true,
-    "care": false,
+    "durability": false,
+    "care": true,
     "comfort": true,
-    "fitness": false
+    "fitness": true
    },
    "correct": {}
   },
-  "commons/commons_13.jpg": {
+  "web_ko/ko_30.jpg": {
    "garment_type": "기타",
    "model": "gemini-3.5-flash-lite",
    "runs": [
     {
      "durability": "fair",
      "care": "poor",
-     "comfort": "unknown",
-     "fitness": "good"
+     "comfort": "good",
+     "fitness": "fair"
     },
     {
-     "durability": "good",
-     "care": "fair",
+     "durability": "poor",
+     "care": "poor",
      "comfort": "good",
-     "fitness": "good"
+     "fitness": "fair"
     },
     {
-     "durability": "good",
-     "care": "fair",
+     "durability": "poor",
+     "care": "poor",
      "comfort": "good",
-     "fitness": "good"
+     "fitness": "fair"
     }
    ],
    "consistent": {
     "durability": false,
-    "care": false,
-    "comfort": false,
+    "care": true,
+    "comfort": true,
     "fitness": true
    },
    "correct": {}
   },
-  "web_ko/ko_09.jpg": {
-   "garment_type": "셔츠",
+  "web_ko/ko_52.jpg": {
+   "garment_type": "기타",
+   "model": "gemini-3.5-flash-lite",
+   "runs": [
+    {
+     "durability": "good",
+     "care": "good",
+     "comfort": "fair",
+     "fitness": "unknown"
+    },
+    {
+     "durability": "good",
+     "care": "good",
+     "comfort": "fair",
+     "fitness": "unknown"
+    },
+    {
+     "durability": "good",
+     "care": "good",
+     "comfort": "fair",
+     "fitness": "unknown"
+    }
+   ],
+   "consistent": {
+    "durability": true,
+    "care": true,
+    "comfort": true,
+    "fitness": true
+   },
+   "correct": {}
+  },
+  "web_ko/ko_70.jpg": {
+   "garment_type": "코트",
    "model": "gemini-3.5-flash-lite",
    "runs": [
     {
      "durability": "good",
      "care": "unknown",
-     "comfort": "good",
-     "fitness": "fair"
-    },
-    {
-     "durability": "fair",
-     "care": "unknown",
-     "comfort": "good",
-     "fitness": "fair"
+     "comfort": "unknown",
+     "fitness": "good"
     },
     {
      "durability": "good",
      "care": "unknown",
-     "comfort": "good",
-     "fitness": "fair"
+     "comfort": "unknown",
+     "fitness": "good"
+    },
+    {
+     "durability": "good",
+     "care": "unknown",
+     "comfort": "unknown",
+     "fitness": "good"
     }
    ],
    "consistent": {
-    "durability": false,
+    "durability": true,
+    "care": true,
+    "comfort": true,
+    "fitness": true
+   },
+   "correct": {}
+  },
+  "web_ko/ko_95.jpg": {
+   "garment_type": "기타",
+   "model": "gemini-3.5-flash-lite",
+   "runs": [
+    {
+     "durability": "good",
+     "care": "fair",
+     "comfort": "good",
+     "fitness": "unknown"
+    },
+    {
+     "durability": "good",
+     "care": "fair",
+     "comfort": "good",
+     "fitness": "unknown"
+    },
+    {
+     "durability": "good",
+     "care": "fair",
+     "comfort": "good",
+     "fitness": "unknown"
+    }
+   ],
+   "consistent": {
+    "durability": true,
     "care": true,
     "comfort": true,
     "fitness": true

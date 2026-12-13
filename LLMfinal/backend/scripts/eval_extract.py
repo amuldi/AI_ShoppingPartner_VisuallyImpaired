@@ -93,6 +93,7 @@ def main():
         labels = {k: v for k, v in labels.items() if (args.subset == "new93") == ("labeled_by" in v)}
     hit = {f: 0 for f in FIELDS}
     n = 0
+    lenient_brand = 0  # 한글로 옮겨 적은 표기·정식 이름·문장부호 차이를 허용한 보조 지표(brand_ko)
     grp: dict[str, list[int]] = {}  # 응답 모델 종류 → [택 수, 맞은 항목 수]
     for key, gold in labels.items():
         pred = extracted.get(key, {}).get("tag")
@@ -107,6 +108,8 @@ def main():
             ok = norm(f, p[f]) == norm(f, gold.get(f)) or (p[f] is not None and norm(f, p[f]) in alts)
             hit[f] += ok
             g[1] += ok
+            if f == "brand":
+                lenient_brand += ok or (p[f] is not None and norm(f, p[f]) in [norm(f, a) for a in gold.get("brand_ko", [])])
             if not ok:
                 print(f"  ✗ {key} {f}: 예측={p[f]!r} 정답={gold.get(f)!r}")
     print(f"\n채점한 택 {n}장")
@@ -114,6 +117,8 @@ def main():
         print(f"  {f:18} {hit[f]}/{n} = {hit[f] / n:.0%}" if n else f"  {f}: -")
     if n:
         print(f"  {'전체(필드 평균)':16} {sum(hit.values()) / (n * len(FIELDS)):.0%}")
+    if n:
+        print(f"  (보조) 브랜드 표기 허용     {lenient_brand}/{n} = {lenient_brand / n:.0%}  ← 한글 표기(콜롬비아 등)를 정답으로 인정")
     if args.by_model:
         for name, (cnt, ok_) in sorted(grp.items()):
             print(f"  [{name}] 택 {cnt}장, 항목 일치 {ok_}/{cnt * len(FIELDS)} = {ok_ / (cnt * len(FIELDS)):.1%}")
