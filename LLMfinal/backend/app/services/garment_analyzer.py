@@ -12,7 +12,7 @@ from typing import Any
 from google.genai import types
 from PIL import Image, ImageOps
 
-from app.services.tone import clean_llm_text, to_haeyo
+from app.services.tone import clean_llm_text, has_meta_leak, to_haeyo
 from app.config import TASK_MODELS
 from app.services.llm import generate
 
@@ -75,7 +75,10 @@ def analyze_garment(
         thinking_config=types.ThinkingConfig(thinking_level=types.ThinkingLevel.LOW),
     )
     resp, used_model = generate(contents, config, model)
-    reply = clean_llm_text(re.sub(r"[*#`]+", "", resp.text or "").strip()) or "옷을 잘 알아보지 못했어요. 밝은 곳에서 다시 보여 주세요."
+    reply = clean_llm_text(re.sub(r"[*#`]+", "", resp.text or "").strip())
+    if has_meta_leak(reply):  # 내부 점검 문구가 섞인 답은 읽어 주지 않는다
+        reply = ""
+    reply = reply or "옷을 잘 알아보지 못했어요. 밝은 곳에서 다시 보여 주세요."
     return {
         "reply": reply,
         "speech": _to_speech(reply),

@@ -25,6 +25,12 @@ _next_slot = 0.0
 _slot_lock = threading.Lock()
 RATE_RETRIES = int(os.environ.get("MOTI_GEMINI_RATE_RETRIES", "2"))  # 분당 한도(429)는 알려 준 시간만큼 기다렸다가 같은 모델로 다시 시도
 
+# 사용자가 기다리는 요청(대화·택 판독)이 분당 한도 때문에 오래 멈추지 않도록, 429 대기는 이 시간까지만 하고 넘으면 바로 다른 모델로 간다.
+# 평가 스크립트처럼 오래 걸려도 되는 작업은 MOTI_GEMINI_MAX_WAIT_S=65 로 올린다.
+MAX_WAIT_S = float(os.environ.get("MOTI_GEMINI_MAX_WAIT_S", "6"))
+# 한 번의 요청에 쓸 수 있는 전체 시간(모든 대체 모델 합계). 넘으면 더 시도하지 않고 오류를 낸다. 0이면 제한 없음.
+BUDGET_S = float(os.environ.get("MOTI_GEMINI_BUDGET_S", "45"))
+
 _down_until: dict[str, float] = {}
 _lock = threading.Lock()
 
@@ -96,7 +102,10 @@ def generate_with_fallback(
     if fallback:  # 최근 실패한 모델은 뒤로 미룬다 (모두 실패 상태면 원래 순서대로)
         chain = [m for m in chain if not _is_down(m)] + [m for m in chain if _is_down(m)]
     last: Exception | None = None
+    deadline = time.monotonic() + BUDGET_S if BUDGET_S > 0 else float("inf")
     for m in chain:
+        if last is not None and time.monotonic() > deadline:
+            break  # 예산 초과: 사용자를 더 기다리게 하지 않는다
         attempt = 0
         rate_waits = 0
         while attempt <= retries:
@@ -110,9 +119,10 @@ def generate_with_fallback(
                 last = e
                 if e.code not in NEXT_MODEL:
                     raise
-                if e.code == 429 and "PerDay" not in str(e) and rate_waits < RATE_RETRIES:
+                if e.code == 429 and "PerDay" not in str(e) and rate_waits < RATE_RETRIES and _retry_after(e) <= MAX_WAIT_S \
+                        and time.monotonic() + _retry_after(e) < deadline:
                     rate_waits += 1
-                    time.sleep(_retry_after(e))  # 분당 한도: 기다렸다가 같은 모델로
+                    time.sleep(_retry_after(e))  # 짧게 기다리면 풀리는 한도만 같은 모델로 다시, 길면 다음 모델로
                     continue
                 if e.code in QUICK_RETRY and attempt < retries and "PerDay" not in str(e):
                     attempt += 1

@@ -52,7 +52,7 @@ def norm(field: str, v):
     if field == "composition":  # 부위 이름·섬유 별칭 차이는 무시하고 섬유·혼용률로 비교
         single = {p: sum(1 for q, _, _ in v if q == p) == 1 for p, _, _ in v}  # 섬유가 하나뿐인 부위는 %가 없어도 100%
         return sorted(
-            (_part(p), FIBER_SYN.get(f, f), float(pc) if pc is not None else (100.0 if single[p] else None))
+            (_part(p), FIBER_SYN.get(re.sub(r"\s+", "", f), re.sub(r"\s+", "", f)), float(pc) if pc is not None else (100.0 if single[p] else None))
             for p, f, pc in v
         )
     if field == "size_label" and isinstance(v, str):  # 단위(cm·호)·물결표·앞의 0은 같은 사이즈로 본다
@@ -73,6 +73,7 @@ def main():
     ap.add_argument("--extract", default=f"extract_{TASK_MODELS['tag_extract']}.json")
     ap.add_argument("--subset", choices=["all", "original37", "new93"], default="all",
                     help="original37: 처음 사람이 대조한 37장, new93: 나중에 늘린 93장(labeled_by=assistant)")
+    ap.add_argument("--by-model", action="store_true", help="실제로 응답한 모델 종류(Flash / Flash-Lite)별 정확도도 출력")
     ap.add_argument("--init", action="store_true", help="판독 결과로 정답 초안 만들기 (기존 항목은 유지)")
     args = ap.parse_args()
     extracted = json.loads((DATA_DIR / "results" / args.extract).read_text())
@@ -92,15 +93,20 @@ def main():
         labels = {k: v for k, v in labels.items() if (args.subset == "new93") == ("labeled_by" in v)}
     hit = {f: 0 for f in FIELDS}
     n = 0
+    grp: dict[str, list[int]] = {}  # 응답 모델 종류 → [택 수, 맞은 항목 수]
     for key, gold in labels.items():
         pred = extracted.get(key, {}).get("tag")
         if not pred:
             continue
         n += 1
         p = flatten(pred)
+        g = grp.setdefault("Flash-Lite" if "lite" in str(extracted[key].get("meta", {}).get("model", "")) else "Flash", [0, 0])
+        g[0] += 1
         for f in FIELDS:
-            ok = norm(f, p[f]) == norm(f, gold.get(f))
+            alts = [norm(f, a) for a in gold.get(f + "_alt", [])]  # 라벨에 같은 뜻의 표기가 둘 이상 있는 경우(예: 사이즈 '3' / '88-92-165')
+            ok = norm(f, p[f]) == norm(f, gold.get(f)) or (p[f] is not None and norm(f, p[f]) in alts)
             hit[f] += ok
+            g[1] += ok
             if not ok:
                 print(f"  ✗ {key} {f}: 예측={p[f]!r} 정답={gold.get(f)!r}")
     print(f"\n채점한 택 {n}장")
@@ -108,6 +114,9 @@ def main():
         print(f"  {f:18} {hit[f]}/{n} = {hit[f] / n:.0%}" if n else f"  {f}: -")
     if n:
         print(f"  {'전체(필드 평균)':16} {sum(hit.values()) / (n * len(FIELDS)):.0%}")
+    if args.by_model:
+        for name, (cnt, ok_) in sorted(grp.items()):
+            print(f"  [{name}] 택 {cnt}장, 항목 일치 {ok_}/{cnt * len(FIELDS)} = {ok_ / (cnt * len(FIELDS)):.1%}")
 
 
 if __name__ == "__main__":

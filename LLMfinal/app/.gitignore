@@ -5,7 +5,7 @@ node_modules/
 
 # Expo
 .expo/
-dist/
+# dist/ 는 제출물에 포함한다 (서버만 켜도 화면이 열리도록)
 web-build/
 expo-env.d.ts
 

@@ -550,11 +550,6 @@
   "size_label": "200 X 230",
   "composition": [
    [
-    "겉감",
-    "",
-    100
-   ],
-   [
     "충전재",
     "거위깃털",
     10
@@ -565,7 +560,8 @@
     90
    ]
   ],
-  "country_of_origin": "한국"
+  "country_of_origin": "한국",
+  "review2": "2026-12-13 사진 재대조로 정답 수정"
  },
  "web_ko/ko_15.jpg": {
   "verified": true,
@@ -590,7 +586,12 @@
     2
    ]
   ],
-  "country_of_origin": "중국"
+  "country_of_origin": "중국",
+  "size_label_alt": [
+   "M / 30",
+   "M"
+  ],
+  "review2": "2026-12-13 사진 재대조: 라벨에 사이즈 표기가 둘 이상"
  },
  "web_ko/ko_16.jpg": {
   "verified": true,
@@ -630,11 +631,12 @@
    ],
    [
     "충전재",
-    "오리깃털",
+    "거위깃털",
     20
    ]
   ],
-  "country_of_origin": null
+  "country_of_origin": null,
+  "review2": "2026-12-13 사진 재대조로 정답 수정"
  },
  "web_ko/ko_04.jpg": {
   "verified": true,
@@ -1505,7 +1507,11 @@
    ]
   ],
   "country_of_origin": "베트남",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "size_label_alt": [
+   "130(8)"
+  ],
+  "review2": "2026-12-13 사진 재대조: 라벨에 사이즈 표기가 둘 이상"
  },
  "web_ko/ko_56.jpg": {
   "verified": true,
@@ -1542,7 +1548,7 @@
  "web_ko/ko_58.jpg": {
   "verified": true,
   "brand": null,
-  "product_code": null,
+  "product_code": "588174",
   "price_krw": null,
   "size_label": null,
   "composition": [
@@ -1563,7 +1569,8 @@
    ]
   ],
   "country_of_origin": "베트남",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "review2": "2026-12-13 사진 재대조로 정답 수정"
  },
  "web_ko/ko_59.jpg": {
   "verified": true,
@@ -1694,7 +1701,7 @@
  "web_ko/ko_65.jpg": {
   "verified": true,
   "brand": null,
-  "product_code": null,
+  "product_code": "JPC-2026-035W-N056-L",
   "price_krw": null,
   "size_label": null,
   "composition": [
@@ -1725,7 +1732,8 @@
    ]
   ],
   "country_of_origin": "한국",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "review2": "2026-12-13 사진 재대조로 정답 수정"
  },
  "web_ko/ko_66.jpg": {
   "verified": true,
@@ -2094,7 +2102,11 @@
    ]
   ],
   "country_of_origin": null,
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "size_label_alt": [
+   "3"
+  ],
+  "review2": "2026-12-13 사진 재대조: 라벨에 사이즈 표기가 둘 이상"
  },
  "web_ko/ko_79.jpg": {
   "verified": true,
@@ -2199,7 +2211,7 @@
  "web_ko/ko_83.jpg": {
   "verified": true,
   "brand": null,
-  "product_code": null,
+  "product_code": "81400532",
   "price_krw": null,
   "size_label": null,
   "composition": [
@@ -2215,7 +2227,8 @@
    ]
   ],
   "country_of_origin": "중국",
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "review2": "2026-12-13 사진 재대조로 정답 수정"
  },
  "web_ko/ko_84.jpg": {
   "verified": true,
@@ -2314,7 +2327,11 @@
    ]
   ],
   "country_of_origin": null,
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "size_label_alt": [
+   "38S"
+  ],
+  "review2": "2026-12-13 사진 재대조: 라벨에 사이즈 표기가 둘 이상"
  },
  "web_ko/ko_88.jpg": {
   "verified": true,
@@ -3119,7 +3136,7 @@
   "brand": "Filson",
   "product_code": null,
   "price_krw": null,
-  "size_label": null,
+  "size_label": "40",
   "composition": [
    [
     "본체",
@@ -3128,7 +3145,8 @@
    ]
   ],
   "country_of_origin": null,
-  "labeled_by": "assistant"
+  "labeled_by": "assistant",
+  "review2": "2026-12-13 사진 재대조로 정답 수정"
  },
  "commons/commons_21.jpg": {
   "verified": true,
