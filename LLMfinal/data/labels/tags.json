@@ -1,0 +1,3158 @@
+{
+ "commons/commons_02.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "commons/commons_04.jpg": {
+  "verified": true,
+  "brand": "SHETLAND",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "56",
+  "composition": [
+   [
+    "본체",
+    "울",
+    100
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "commons/commons_05.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    99
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    1
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "commons/commons_06.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "HG - 52",
+  "price_krw": null,
+  "size_label": null,
+  "composition": [],
+  "country_of_origin": null
+ },
+ "commons/commons_07.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "레이온",
+    100
+   ]
+  ],
+  "country_of_origin": "일본"
+ },
+ "commons/commons_08.jpg": {
+  "verified": true,
+  "brand": "ELS CATARRES",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "XL",
+  "composition": [],
+  "country_of_origin": "카탈루냐 (스페인)"
+ },
+ "commons/commons_09.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    45
+   ],
+   [
+    "본체",
+    "아크릴",
+    55
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "commons/commons_11.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "855370-2271",
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "실크",
+    100
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "commons/commons_12.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "commons/commons_13.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "나일론",
+    14
+   ],
+   [
+    "본체",
+    "울",
+    86
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "commons/commons_14.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "19028",
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    60
+   ],
+   [
+    "본체",
+    "폴리에스터",
+    40
+   ]
+  ],
+  "country_of_origin": "말레이시아"
+ },
+ "commons/commons_15.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": "인도"
+ },
+ "commons/commons_17.jpg": {
+  "verified": true,
+  "brand": "VISENT",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    80
+   ],
+   [
+    "본체",
+    "폴리에스터",
+    20
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "commons/commons_18.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [],
+  "country_of_origin": "베트남"
+ },
+ "web_ko/ko_01.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": 20000,
+  "size_label": null,
+  "composition": [],
+  "country_of_origin": null
+ },
+ "web_ko/ko_02.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "MMANP005-WC",
+  "price_krw": null,
+  "size_label": "30",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    100
+   ],
+   [
+    "주머니감",
+    "면",
+    20
+   ],
+   [
+    "주머니감",
+    "폴리에스터",
+    80
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "web_ko/ko_05.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "90(S)",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "속감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감1",
+    "나일론",
+    100
+   ],
+   [
+    "안감2",
+    "폴리에스터",
+    100
+   ],
+   [
+    "충전재1",
+    "오리깃털",
+    20
+   ],
+   [
+    "충전재1",
+    "오리솜털",
+    80
+   ],
+   [
+    "충전재2",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "web_ko/ko_06.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [],
+  "country_of_origin": "한국"
+ },
+ "web_ko/ko_08.jpg": {
+  "verified": true,
+  "brand": "VACCI",
+  "product_code": "VD1N2CS255N0",
+  "price_krw": null,
+  "size_label": "100",
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "web_ko/ko_09.jpg": {
+  "verified": true,
+  "brand": "SELECTED",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "web_ko/ko_18.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "울",
+    80
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    20
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "충전재",
+    "오리깃털",
+    20
+   ],
+   [
+    "충전재",
+    "오리솜털",
+    80
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "web_ko/ko_22.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "SJPSSMF3171",
+  "price_krw": 476000,
+  "size_label": "95",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "web_ko/ko_23.jpg": {
+  "verified": true,
+  "brand": "Columbia",
+  "product_code": "CY4-WE0866-010-100(L)",
+  "price_krw": null,
+  "size_label": "100(L)",
+  "composition": [
+   [
+    "겉감1",
+    "나일론",
+    100
+   ],
+   [
+    "안감1",
+    "나일론",
+    100
+   ],
+   [
+    "충전재1",
+    "거위솜털",
+    90
+   ],
+   [
+    "충전재2",
+    "거위깃털",
+    10
+   ]
+  ],
+  "country_of_origin": "베트남"
+ },
+ "web_ko/ko_03.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "TA1-SK001 NO 1",
+  "price_krw": null,
+  "size_label": "88-98-165",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    95
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    5
+   ],
+   [
+    "안감",
+    "울",
+    7
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    93
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "web_ko/ko_07.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "SE2SM21LS315SWH",
+  "price_krw": null,
+  "size_label": "100",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    84
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    16
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "web_ko/ko_10.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "web_ko/ko_11.jpg": {
+  "verified": true,
+  "brand": "JJ JIGOTT",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "L",
+  "composition": [],
+  "country_of_origin": "대한민국"
+ },
+ "web_ko/ko_12.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "85-92",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    79
+   ],
+   [
+    "겉감",
+    "면",
+    18
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    3
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "web_ko/ko_13.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "U7121TFT51",
+  "price_krw": null,
+  "size_label": "110(2XL)",
+  "composition": [
+   [
+    "겉감1",
+    "나일론",
+    77
+   ],
+   [
+    "겉감1",
+    "폴리우레탄",
+    23
+   ],
+   [
+    "겉감2",
+    "폴리에스터",
+    97
+   ],
+   [
+    "겉감2",
+    "폴리우레탄",
+    3
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "web_ko/ko_14.jpg": {
+  "verified": true,
+  "brand": "PRAUDEN",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "200 X 230",
+  "composition": [
+   [
+    "겉감",
+    "",
+    100
+   ],
+   [
+    "충전재",
+    "거위깃털",
+    10
+   ],
+   [
+    "충전재",
+    "거위솜털",
+    90
+   ]
+  ],
+  "country_of_origin": "한국"
+ },
+ "web_ko/ko_15.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "PJTZ5BEK081",
+  "price_krw": null,
+  "size_label": "30",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    76
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    22
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    2
+   ]
+  ],
+  "country_of_origin": "중국"
+ },
+ "web_ko/ko_16.jpg": {
+  "verified": true,
+  "brand": "RESPIRO",
+  "product_code": "FRW 21834W",
+  "price_krw": null,
+  "size_label": "76(구29)",
+  "composition": [],
+  "country_of_origin": null
+ },
+ "web_ko/ko_21.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "WHJDE4V37U-00",
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "주머니감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "충전재",
+    "거위솜털",
+    80
+   ],
+   [
+    "충전재",
+    "오리깃털",
+    20
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "web_ko/ko_04.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [],
+  "country_of_origin": null
+ },
+ "web_ko/ko_17.jpg": {
+  "verified": true,
+  "brand": "LABEL ARCHIVE",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [],
+  "country_of_origin": "KOREA"
+ },
+ "web_ko/ko_19.jpg": {
+  "verified": true,
+  "brand": "세르지오",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [],
+  "country_of_origin": "China"
+ },
+ "web_ko/ko_20.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "충전재",
+    "오리깃털",
+    10
+   ],
+   [
+    "충전재",
+    "오리솜털",
+    90
+   ]
+  ],
+  "country_of_origin": null
+ },
+ "web_ko/ko_24.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "XL",
+  "composition": [
+   [
+    "본체",
+    "아크릴",
+    70
+   ],
+   [
+    "본체",
+    "레이온",
+    30
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_25.jpg": {
+  "verified": true,
+  "brand": "WHO.A.U",
+  "product_code": "WHTJB2401F-01",
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_26.jpg": {
+  "verified": true,
+  "brand": "Aricobebe",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "M",
+  "composition": [
+   [
+    "본체",
+    "면",
+    57
+   ],
+   [
+    "본체",
+    "모달",
+    38
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    5
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_27.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    55
+   ],
+   [
+    "본체",
+    "레이온",
+    41
+   ]
+  ],
+  "country_of_origin": "이탈리아",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_28.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "88-94-165(66)",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_29.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "85-91-160(55)",
+  "composition": [
+   [
+    "겉감",
+    "모",
+    70
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    24
+   ],
+   [
+    "겉감",
+    "나일론",
+    3
+   ],
+   [
+    "겉감",
+    "레이온",
+    1
+   ],
+   [
+    "겉감",
+    "면",
+    1
+   ],
+   [
+    "겉감",
+    "아크릴",
+    1
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_30.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "WBC2L05541",
+  "price_krw": null,
+  "size_label": "M",
+  "composition": [
+   [
+    "겉감",
+    "레이온",
+    84
+   ],
+   [
+    "겉감",
+    "나일론",
+    11
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    5
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_31.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "036",
+  "composition": [
+   [
+    "겉감",
+    "모",
+    100
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    57
+   ],
+   [
+    "안감",
+    "레이온",
+    43
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_32.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "18DBHA-15",
+  "price_krw": null,
+  "size_label": "Free Size",
+  "composition": [
+   [
+    "겉감",
+    "울",
+    90
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    9
+   ],
+   [
+    "겉감",
+    "나일론",
+    1
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_33.jpg": {
+  "verified": true,
+  "brand": "유니클로",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "L",
+  "composition": [
+   [
+    "본체",
+    "면",
+    73
+   ],
+   [
+    "본체",
+    "폴리에스터",
+    27
+   ],
+   [
+    "리브",
+    "면",
+    65
+   ],
+   [
+    "리브",
+    "폴리에스터",
+    35
+   ]
+  ],
+  "country_of_origin": "중국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_34.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "BO6841A01Z",
+  "price_krw": null,
+  "size_label": "090",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    94
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    6
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_35.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "82-82-150",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    97
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    3
+   ],
+   [
+    "안감",
+    "실크",
+    47
+   ],
+   [
+    "안감",
+    "레이온",
+    46
+   ],
+   [
+    "안감",
+    "폴리우레탄",
+    7
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_36.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_37.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_38.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "97.5-102.5",
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    85
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    15
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_39.jpg": {
+  "verified": true,
+  "brand": "andar",
+  "product_code": "AMFJT-17BLK",
+  "price_krw": null,
+  "size_label": "S",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    78
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    22
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_40.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "BJ2339B064",
+  "price_krw": null,
+  "size_label": "M",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    64
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    31
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    5
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_41.jpg": {
+  "verified": true,
+  "brand": "applerind",
+  "product_code": "MA21-MT402",
+  "price_krw": null,
+  "size_label": "110",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "배색",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감1",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감2",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_42.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "1100737",
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_43.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "871863",
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "모",
+    68
+   ],
+   [
+    "겉감",
+    "나일론",
+    25
+   ],
+   [
+    "겉감",
+    "캐시미어",
+    7
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_44.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "WA21-MT402",
+  "price_krw": null,
+  "size_label": "90",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "배색",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감1",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감2",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_45.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "B11D4U155",
+  "price_krw": null,
+  "size_label": "F",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_46.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "L41P15P1BL",
+  "price_krw": null,
+  "size_label": "100",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_47.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "MK6930C134",
+  "price_krw": null,
+  "size_label": "100(48)",
+  "composition": [
+   [
+    "겉감",
+    "모",
+    64
+   ],
+   [
+    "겉감",
+    "나일론",
+    25
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    9
+   ],
+   [
+    "겉감",
+    "기타섬유",
+    2
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감1",
+    "폴리에스터",
+    100
+   ],
+   [
+    "충전재",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_48.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "MM2137N025",
+  "price_krw": null,
+  "size_label": "105",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_49.jpg": {
+  "verified": true,
+  "brand": "JDX",
+  "product_code": "X1NM-TSW14",
+  "price_krw": null,
+  "size_label": "90",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    95
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    5
+   ],
+   [
+    "배색",
+    "폴리에스터",
+    95
+   ],
+   [
+    "배색",
+    "폴리우레탄",
+    5
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_50.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "MXSFP-201Z5",
+  "price_krw": null,
+  "size_label": "84",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    91
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    9
+   ],
+   [
+    "주머니감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_51.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "BC0941N064",
+  "price_krw": null,
+  "size_label": "100",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_52.jpg": {
+  "verified": true,
+  "brand": "Jeep",
+  "product_code": "JM6JPM105",
+  "price_krw": null,
+  "size_label": "XXL(110)",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "배색",
+    "나일론",
+    100
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_53.jpg": {
+  "verified": true,
+  "brand": "Columbia",
+  "product_code": "XR2289",
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_54.jpg": {
+  "verified": true,
+  "brand": "Cleveland GOLF",
+  "product_code": "CGKMPT667",
+  "price_krw": null,
+  "size_label": "82(31-32)",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    75
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    25
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    93
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    7
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_55.jpg": {
+  "verified": true,
+  "brand": "Unifriend",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "130",
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    90
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    10
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_56.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "MSB4TC2002A",
+  "price_krw": null,
+  "size_label": "95",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_57.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "MKB4TC3001B",
+  "price_krw": null,
+  "size_label": "110(4-5Y)",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_58.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "면",
+    100
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    65
+   ],
+   [
+    "안감",
+    "면",
+    35
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_59.jpg": {
+  "verified": true,
+  "brand": "Mind Bridge",
+  "product_code": "MMPT-3112",
+  "price_krw": null,
+  "size_label": "77-98",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    60
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    37
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    3
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_60.jpg": {
+  "verified": true,
+  "brand": "American Eagle",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "M",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    88
+   ],
+   [
+    "겉감",
+    "린넨",
+    12
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "인도",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_61.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "MSA4TC3911B",
+  "price_krw": null,
+  "size_label": "100",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_62.jpg": {
+  "verified": true,
+  "brand": "유니클로",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "XL",
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_63.jpg": {
+  "verified": true,
+  "brand": "BALMAIN",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "034",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    79
+   ],
+   [
+    "겉감",
+    "모",
+    15
+   ],
+   [
+    "겉감",
+    "면",
+    6
+   ]
+  ],
+  "country_of_origin": "폴란드",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_64.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_65.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감1",
+    "면",
+    100
+   ],
+   [
+    "겉감2",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감1",
+    "폴리에스터",
+    70
+   ],
+   [
+    "안감1",
+    "오리솜털",
+    30
+   ],
+   [
+    "안감2",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_66.jpg": {
+  "verified": true,
+  "brand": "24:BRIT KIM",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "FREE",
+  "composition": [
+   [
+    "본체",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_67.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "100x120cm",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    100
+   ],
+   [
+    "안감",
+    "면",
+    100
+   ],
+   [
+    "충전재",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_68.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "MI08-ZJK-910 LP 4",
+  "price_krw": null,
+  "size_label": "82-94-155",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    46
+   ],
+   [
+    "겉감",
+    "모",
+    29
+   ],
+   [
+    "겉감",
+    "레이온",
+    12
+   ],
+   [
+    "겉감",
+    "면",
+    7
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    3
+   ],
+   [
+    "겉감",
+    "금속섬유",
+    3
+   ],
+   [
+    "안감1",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감2",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_69.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "DR12-BL01-95",
+  "price_krw": null,
+  "size_label": "66(88-94-165)",
+  "composition": [
+   [
+    "겉감",
+    "아크릴",
+    60
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    20
+   ],
+   [
+    "겉감",
+    "나일론",
+    13
+   ],
+   [
+    "겉감",
+    "울",
+    5
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    2
+   ],
+   [
+    "배색",
+    "면",
+    60
+   ],
+   [
+    "배색",
+    "나일론",
+    37
+   ],
+   [
+    "배색",
+    "폴리우레탄",
+    3
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_70.jpg": {
+  "verified": true,
+  "brand": "소시트",
+  "product_code": "S16MJK105",
+  "price_krw": 79000,
+  "size_label": "100",
+  "composition": [
+   [
+    "겉감",
+    "모",
+    80
+   ],
+   [
+    "겉감",
+    "나일론",
+    20
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_71.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "F",
+  "composition": [
+   [
+    "겉감",
+    "알파카",
+    52
+   ],
+   [
+    "겉감",
+    "울",
+    48
+   ],
+   [
+    "안감",
+    "큐프라",
+    100
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_72.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "모",
+    61
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    39
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_73.jpg": {
+  "verified": true,
+  "brand": "BELLEGARDE",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "FREE",
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_74.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "86",
+  "composition": [
+   [
+    "겉감",
+    "모",
+    96
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    4
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_75.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    50
+   ],
+   [
+    "본체",
+    "캐시미어",
+    50
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_76.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_77.jpg": {
+  "verified": true,
+  "brand": "Lohnt",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    85
+   ],
+   [
+    "본체",
+    "나일론",
+    15
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_78.jpg": {
+  "verified": true,
+  "brand": "LINE",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "88-92-165",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    80
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    18
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    2
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "배색1",
+    "폴리에스터",
+    100
+   ],
+   [
+    "배색2",
+    "폴리에스터",
+    100
+   ],
+   [
+    "배색3",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_79.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "(W)MJ24-M411",
+  "price_krw": null,
+  "size_label": "100(L)",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100
+   ],
+   [
+    "주머니감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "인도네시아",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_80.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "92-180(4)",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "충전재",
+    "거위솜털",
+    90
+   ],
+   [
+    "충전재",
+    "거위깃털",
+    10
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_81.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "80-155",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "충전재",
+    "거위솜털",
+    90
+   ],
+   [
+    "충전재",
+    "거위깃털",
+    10
+   ]
+  ],
+  "country_of_origin": "몰도바",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_82.jpg": {
+  "verified": true,
+  "brand": "Lohnt",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_83.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    91
+   ],
+   [
+    "본체",
+    "면",
+    9
+   ]
+  ],
+  "country_of_origin": "중국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_84.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "095",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    50
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    50
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_85.jpg": {
+  "verified": true,
+  "brand": "Labsystech",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "90",
+  "composition": [
+   [
+    "본체",
+    "울",
+    30
+   ],
+   [
+    "본체",
+    "앙고라",
+    20
+   ],
+   [
+    "본체",
+    "나일론",
+    20
+   ],
+   [
+    "본체",
+    "비스코스",
+    30
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_86.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "SMUF1-3406",
+  "price_krw": null,
+  "size_label": "S",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "충전재",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_87.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "82-84-165",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_88.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_89.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "EFUS3-3530",
+  "price_krw": null,
+  "size_label": "004",
+  "composition": [
+   [
+    "본체",
+    "레이온",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_90.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "FREE",
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_91.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "S9121ZTS11",
+  "price_krw": null,
+  "size_label": "115",
+  "composition": [
+   [
+    "겉감1",
+    "폴리에스터",
+    100
+   ],
+   [
+    "겉감2",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "중국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_92.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "VB43LEUD02ZBRF",
+  "price_krw": null,
+  "size_label": "FREE",
+  "composition": [
+   [
+    "겉감",
+    "합성가죽",
+    100
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "중국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_93.jpg": {
+  "verified": true,
+  "brand": "POLO",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "S",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    60
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    40
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_94.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "95",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    71
+   ],
+   [
+    "겉감",
+    "마",
+    27
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    2
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_95.jpg": {
+  "verified": true,
+  "brand": "The North Face",
+  "product_code": "NJ4FJ53J",
+  "price_krw": null,
+  "size_label": "100(L)",
+  "composition": [
+   [
+    "겉감1",
+    "폴리에스터",
+    100
+   ],
+   [
+    "겉감2",
+    "폴리에스터",
+    94
+   ],
+   [
+    "겉감2",
+    "폴리우레탄",
+    6
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_96.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "100(L)",
+  "composition": [
+   [
+    "겉감1",
+    "나일론",
+    91
+   ],
+   [
+    "겉감1",
+    "폴리우레탄",
+    9
+   ],
+   [
+    "겉감2",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "주머니감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "충전재",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_97.jpg": {
+  "verified": true,
+  "brand": "SIGNATURE",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "면",
+    60
+   ],
+   [
+    "겉감",
+    "폴리에스터",
+    40
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_98.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "90(S)",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "옷깃안쪽",
+    "폴리에스터",
+    100
+   ],
+   [
+    "주머니감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "충전재",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_99.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "WSPA17NEG90034",
+  "price_krw": null,
+  "size_label": "34",
+  "composition": [
+   [
+    "겉감",
+    "폴리아미드",
+    80
+   ],
+   [
+    "겉감",
+    "엘라스탄",
+    20
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_100.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "95(M)",
+  "composition": [
+   [
+    "겉감1",
+    "폴리에스터",
+    100
+   ],
+   [
+    "겉감2",
+    "나일론",
+    66
+   ],
+   [
+    "겉감2",
+    "폴리에스터",
+    34
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "주머니감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "속감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "충전재1",
+    "거위솜털",
+    80
+   ],
+   [
+    "충전재1",
+    "거위깃털",
+    20
+   ],
+   [
+    "충전재2",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_101.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "110",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "충전재",
+    "거위솜털",
+    85
+   ],
+   [
+    "충전재",
+    "거위깃털",
+    15
+   ]
+  ],
+  "country_of_origin": "중국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_102.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "HZCO8D642",
+  "price_krw": null,
+  "size_label": "95",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    52
+   ],
+   [
+    "겉감",
+    "나일론",
+    48
+   ],
+   [
+    "배색1",
+    "나일론",
+    100
+   ],
+   [
+    "배색2",
+    "모",
+    49
+   ],
+   [
+    "배색2",
+    "아크릴",
+    44
+   ],
+   [
+    "배색2",
+    "폴리에스터",
+    6
+   ],
+   [
+    "배색2",
+    "폴리우레탄",
+    1
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "속감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "충전재",
+    "솜털",
+    90
+   ],
+   [
+    "충전재",
+    "깃털",
+    10
+   ],
+   [
+    "주머니감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_103.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "105",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100
+   ],
+   [
+    "안감",
+    "나일론",
+    100
+   ],
+   [
+    "충전재",
+    "거위솜털",
+    90
+   ],
+   [
+    "충전재",
+    "거위깃털",
+    10
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_104.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "90(M)",
+  "composition": [
+   [
+    "겉감1",
+    "아크릴",
+    79
+   ],
+   [
+    "겉감1",
+    "폴리에스터",
+    21
+   ],
+   [
+    "겉감2",
+    "폴리에스터",
+    100
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "속감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "충전재",
+    "오리솜털",
+    80
+   ],
+   [
+    "충전재",
+    "오리깃털",
+    20
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_105.jpg": {
+  "verified": true,
+  "brand": "VACCI",
+  "product_code": "VD102BR603VO",
+  "price_krw": null,
+  "size_label": "100",
+  "composition": [
+   [
+    "본체",
+    "폴리에스터",
+    80
+   ],
+   [
+    "본체",
+    "면",
+    17
+   ],
+   [
+    "본체",
+    "폴리우레탄",
+    3
+   ]
+  ],
+  "country_of_origin": "베트남",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_106.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": "DAS14-DE036",
+  "price_krw": null,
+  "size_label": "95(M)",
+  "composition": [
+   [
+    "겉감",
+    "면",
+    60
+   ],
+   [
+    "겉감",
+    "나일론",
+    40
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_107.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    88
+   ],
+   [
+    "겉감",
+    "나일론",
+    10
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    2
+   ],
+   [
+    "배색",
+    "폴리에스터",
+    86
+   ],
+   [
+    "배색",
+    "아크릴",
+    14
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "충전재1",
+    "오리솜털",
+    80
+   ],
+   [
+    "충전재1",
+    "오리깃털",
+    20
+   ],
+   [
+    "충전재2",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_108.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "97.5-102.5",
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    75
+   ],
+   [
+    "겉감",
+    "폴리우레탄",
+    25
+   ],
+   [
+    "안감",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": "중국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_109.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "몸판",
+    "나일론",
+    90
+   ],
+   [
+    "몸판",
+    "폴리우레탄",
+    10
+   ],
+   [
+    "속지",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": "중국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_110.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "S",
+  "composition": [
+   [
+    "겉감",
+    "폴리에스터",
+    100
+   ],
+   [
+    "배색",
+    "아크릴",
+    50
+   ],
+   [
+    "배색",
+    "모",
+    50
+   ],
+   [
+    "벨트",
+    "폴리에스터",
+    100
+   ],
+   [
+    "충전재",
+    "오리솜털",
+    90
+   ],
+   [
+    "충전재",
+    "오리깃털",
+    10
+   ],
+   [
+    "안감",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_111.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "S(구55)",
+  "composition": [
+   [
+    "겉감",
+    "모",
+    65
+   ],
+   [
+    "겉감",
+    "나일론",
+    15
+   ],
+   [
+    "겉감",
+    "비버",
+    10
+   ],
+   [
+    "겉감",
+    "캐시미어",
+    10
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "web_ko/ko_112.jpg": {
+  "verified": true,
+  "brand": "VERMONT",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "겉감",
+    "나일론",
+    100
+   ],
+   [
+    "배색",
+    "폴리에스터",
+    100
+   ]
+  ],
+  "country_of_origin": "한국",
+  "labeled_by": "assistant"
+ },
+ "commons/commons_19.jpg": {
+  "verified": true,
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "MEDIUM REGULAR",
+  "composition": [
+   [
+    "본체",
+    "나일론",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "commons/commons_20.jpg": {
+  "verified": true,
+  "brand": "Filson",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ },
+ "commons/commons_21.jpg": {
+  "verified": true,
+  "brand": "Hanes",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": "S 34-36",
+  "composition": [
+   [
+    "본체",
+    "면",
+    100
+   ]
+  ],
+  "country_of_origin": "미국",
+  "labeled_by": "assistant"
+ },
+ "commons/commons_22.jpg": {
+  "verified": true,
+  "brand": "Pola Stout",
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": [
+   [
+    "본체",
+    "울",
+    100
+   ]
+  ],
+  "country_of_origin": null,
+  "labeled_by": "assistant"
+ }
+}

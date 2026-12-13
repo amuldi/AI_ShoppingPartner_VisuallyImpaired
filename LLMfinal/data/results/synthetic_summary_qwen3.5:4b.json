@@ -1,0 +1,20 @@
+{
+ "model": "qwen3.5:4b",
+ "images": 130,
+ "scored": 0,
+ "failed": 130,
+ "field_accuracy": {
+  "brand": null,
+  "product_code": null,
+  "price_krw": null,
+  "size_label": null,
+  "composition": null,
+  "country_of_origin": null
+ },
+ "overall": null,
+ "all_fields_correct": "0/0",
+ "by_kind": {},
+ "by_level": {},
+ "latency_mean_s": null,
+ "latency_median_s": null
+}

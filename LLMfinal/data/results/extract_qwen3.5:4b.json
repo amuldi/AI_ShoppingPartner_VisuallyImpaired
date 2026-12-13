@@ -1,0 +1,2403 @@
+{
+ "commons/commons_02.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "약한 열로 철정리"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 불가"
+    }
+   ],
+   "warnings": [
+    "세탁 시 분리세탁",
+    "건조기 사용 금지"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 12.84,
+   "input_tokens": 4226,
+   "output_tokens": 317
+  }
+ },
+ "commons/commons_04.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    },
+    {
+     "category": "wash",
+     "instruction": "손세탁 권장"
+    }
+   ],
+   "warnings": [
+    "손세탁 시 주의"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 11.37,
+   "input_tokens": 4226,
+   "output_tokens": 255
+  }
+ },
+ "commons/commons_05.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 99.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 1.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dry_clean",
+     "instruction": "건조제 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "약간 뜨겁게 철저히"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 가능"
+    }
+   ],
+   "warnings": [
+    "표백제 사용 금지",
+    "건조기 사용 시 물빠짐 주의"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 13.43,
+   "input_tokens": 4226,
+   "output_tokens": 343
+  }
+ },
+ "commons/commons_06.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "HG-52",
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 가능 (저온)"
+    },
+    {
+     "category": "iron",
+     "instruction": "약한 열로 철정리 가능"
+    }
+   ],
+   "warnings": [
+    "어두운 색은 따로 세탁",
+    "세탁 후 즉시 꺼내기"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 12.39,
+   "input_tokens": 4176,
+   "output_tokens": 269
+  }
+ },
+ "commons/commons_07.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label",
+    "composition_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "레이온",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dry_clean",
+     "instruction": "드라이클리닝 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "약간만熨斗 사용"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 가능"
+    }
+   ],
+   "warnings": [
+    "물세탁 금지",
+    "드라이클리닝 금지"
+   ],
+   "country_of_origin": "일본",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 12.96,
+   "input_tokens": 4226,
+   "output_tokens": 322
+  }
+ },
+ "commons/commons_08.jpg": {
+  "tag": {
+   "label_types": [
+    "brand_label",
+    "size_label",
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": "카타레스",
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "XL",
+    "body": null
+   },
+   "price": null,
+   "composition": [],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "약간 뜨거운 철로熨斗 가능"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 불가"
+    }
+   ],
+   "warnings": [
+    "드라이클리닝 불가"
+   ],
+   "country_of_origin": "스페인",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 10.8,
+   "input_tokens": 3406,
+   "output_tokens": 317
+  }
+ },
+ "commons/commons_09.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리에스터, 아크릴",
+       "percent": 55.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 45.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 9.71,
+   "input_tokens": 3334,
+   "output_tokens": 269
+  }
+ },
+ "commons/commons_11.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "855370-2271",
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": null
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "손세탁"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 불가"
+    },
+    {
+     "category": "iron",
+     "instruction": "약간 뜨겁게 철정"
+    },
+    {
+     "category": "other",
+     "instruction": "건조기 사용 금지"
+    }
+   ],
+   "warnings": [
+    "드라이클리닝 불가"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 11.28,
+   "input_tokens": 3890,
+   "output_tokens": 310
+  }
+ },
+ "commons/commons_12.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dry_clean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 11.03,
+   "input_tokens": 4226,
+   "output_tokens": 242
+  }
+ },
+ "commons/commons_13.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "752",
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리우레탄",
+       "percent": 86.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 14.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 가능"
+    },
+    {
+     "category": "iron",
+     "instruction": "약간 열로 철정리 가능"
+    }
+   ],
+   "warnings": [
+    "세탁 후 건조기 사용 시 수축 주의"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": "1992",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 13.13,
+   "input_tokens": 3976,
+   "output_tokens": 346
+  }
+ },
+ "commons/commons_14.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label",
+    "brand_label",
+    "other"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 60.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 40.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 세척"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "약한 열로 철정"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "세탁제 사용 시 세안제(미림) 사용 권장",
+    "색소 탈락 주의"
+   ],
+   "country_of_origin": "말레이시아",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 11.06,
+   "input_tokens": 2486,
+   "output_tokens": 386
+  }
+ },
+ "commons/commons_15.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label",
+    "composition_label",
+    "brand_label",
+    "other"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "약한 열로 철정"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁"
+   ],
+   "country_of_origin": "인도",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 13.33,
+   "input_tokens": 4176,
+   "output_tokens": 343
+  }
+ },
+ "commons/commons_17.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 80.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "dry_clean",
+     "instruction": "드라이클리닝 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "약간만熨斗 사용"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 15.18,
+   "input_tokens": 4526,
+   "output_tokens": 362
+  }
+ },
+ "commons/commons_18.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dry_clean",
+     "instruction": "드라이클리닝 금지"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 9.33,
+   "input_tokens": 4226,
+   "output_tokens": 191
+  }
+ },
+ "demo/price_8seconds.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag",
+    "size_label",
+    "composition_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "에잇세컨즈",
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "110(XXL)",
+    "body": {
+     "chest_cm": 98.0,
+     "waist_cm": 100.0,
+     "hip_cm": 105.0,
+     "height_cm": 110.0
+    }
+   },
+   "price": {
+    "amount_krw": 29900,
+    "original_krw": null,
+    "raw_text": "₩29,900\n159,900"
+   },
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": []
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": "베트남",
+   "manufacture_date": "2017.03",
+   "other_price_tags": [
+    {
+     "position": "오른쪽",
+     "size_label": "100(L)",
+     "amount_krw": 69900,
+     "original_krw": 159900,
+     "product_code": "257838WY35-092"
+    }
+   ],
+   "uncertain_fields": [
+    "composition",
+    "product_name",
+    "color",
+    "price.original_krw"
+   ]
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 11.96,
+   "input_tokens": 2690,
+   "output_tokens": 409
+  }
+ },
+ "demo/price_northface.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag",
+    "size_label",
+    "composition_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "노스페이스",
+   "product_name": "솜털 재킷",
+   "product_code": "NN1DJ50A",
+   "color": "블랙/블랙",
+   "size": {
+    "label": "100(L)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 499000,
+    "original_krw": null,
+    "raw_text": "₩499,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 8.0,
+   "input_tokens": 2951,
+   "output_tokens": 247
+  }
+ },
+ "web_ko/ko_01.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": {
+    "amount_krw": 20000,
+    "original_krw": null,
+    "raw_text": "# 20,000"
+   },
+   "composition": [],
+   "care": [
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 6.59,
+   "input_tokens": 2551,
+   "output_tokens": 211
+  }
+ },
+ "web_ko/ko_02.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "composition_label",
+    "care_label",
+    "brand_label",
+    "other"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "MMANP005-WC",
+   "color": "청·워시드 블랙",
+   "size": {
+    "label": "신체 치수",
+    "body": {
+     "chest_cm": 80.0,
+     "waist_cm": 97.0,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "주머니감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 80.0
+      },
+      {
+       "fiber": "면",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "심지, 보강재, 상표, 무늬, 밴드 지수, 장식 제외"
+   ],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 13.94,
+   "input_tokens": 4226,
+   "output_tokens": 373
+  }
+ },
+ "web_ko/ko_03.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "size_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "TR1-SK001",
+   "color": null,
+   "size": {
+    "label": "L",
+    "body": {
+     "chest_cm": 88.0,
+     "waist_cm": 98.0,
+     "hip_cm": 165.0,
+     "height_cm": 100.0
+    }
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 95.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 5.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 93.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 7.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    },
+    {
+     "category": "iron",
+     "instruction": "약간 뜨겁게 철"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "한국",
+   "manufacture_date": "2013-10",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 13.89,
+   "input_tokens": 2802,
+   "output_tokens": 474
+  }
+ },
+ "web_ko/ko_04.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "손세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry_clean",
+     "instruction": "드라이클리닝 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "온도 150℃ 이하 철정"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    }
+   ],
+   "warnings": [
+    "이 상품은 반드시 손세탁 하십시오.",
+    "열건조기 사용 금지."
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 9.05,
+   "input_tokens": 2855,
+   "output_tokens": 288
+  }
+ },
+ "web_ko/ko_05.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "속감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "오리솜털",
+       "percent": 80.0
+      },
+      {
+       "fiber": "오리깃털",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 손세탁"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "철제 금지"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    }
+   ],
+   "warnings": [
+    "세탁시 이영 및 오염될 우려가 있으니 타이류와 함께 세탁하지 마십시오."
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 17.18,
+   "input_tokens": 3226,
+   "output_tokens": 572
+  }
+ },
+ "web_ko/ko_06.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [],
+   "care": [
+    {
+     "category": "dry_clean",
+     "instruction": "단독 드라이클리닝"
+    },
+    {
+     "category": "iron",
+     "instruction": "약한 온도에서 철을 갈고 스팀과 열아이퐁을 구분하여 철저히"
+    },
+    {
+     "category": "dry_clean",
+     "instruction": "코팅, 프린트, 주름, 고무 등의 장식 위는 드라이클리닝하지 마십시오."
+    },
+    {
+     "category": "other",
+     "instruction": "장시간 일광 노출은 피하고 방충제통 넣어 보관하십시오."
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "한국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 9.91,
+   "input_tokens": 3108,
+   "output_tokens": 296
+  }
+ },
+ "web_ko/ko_07.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "composition_label",
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "SE2SM21LS315SWH",
+   "color": null,
+   "size": {
+    "label": "100",
+    "body": {
+     "chest_cm": 100.0,
+     "waist_cm": null,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 84.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 16.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 손세탁"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "표백제 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "140~160도 철烫 가능"
+    },
+    {
+     "category": "other",
+     "instruction": "건조기 사용 금지"
+    }
+   ],
+   "warnings": [
+    "전율 대고 다림질해 주십시오."
+   ],
+   "country_of_origin": "한국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 14.62,
+   "input_tokens": 3770,
+   "output_tokens": 419
+  }
+ },
+ "web_ko/ko_08.jpg": {
+  "tag": {
+   "label_types": [
+    "brand_label",
+    "size_label",
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": "VACCI",
+   "product_name": null,
+   "product_code": "VD1N2CS255N0",
+   "color": null,
+   "size": {
+    "label": "호칭 100",
+    "body": {
+     "chest_cm": 100.0,
+     "waist_cm": null,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dry_clean",
+     "instruction": "건조기 사용 금지, 세탁망 사용 후 건조"
+    }
+   ],
+   "warnings": [
+    "열건조기 사용을 금지하며, 세탁망을 사용하시고 그늘에서 건조하십시오."
+   ],
+   "country_of_origin": "베트남",
+   "manufacture_date": "2024-04",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 16.24,
+   "input_tokens": 4535,
+   "output_tokens": 365
+  }
+ },
+ "web_ko/ko_09.jpg": {
+  "tag": {
+   "label_types": [
+    "brand_label",
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": "SELECTED",
+   "product_name": "M MARVIN SHIRT L/S S",
+   "product_code": null,
+   "color": null,
+   "size": {
+    "label": "L/S S",
+    "body": null
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 7.0,
+   "input_tokens": 2810,
+   "output_tokens": 210
+  }
+ },
+ "web_ko/ko_10.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "bleach",
+     "instruction": "표백제 사용 금지"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 8.51,
+   "input_tokens": 3001,
+   "output_tokens": 260
+  }
+ },
+ "web_ko/ko_11.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [],
+   "care": [
+    {
+     "category": "dry",
+     "instruction": "반드시 단독 석유계 드라이하세요."
+    },
+    {
+     "category": "dry",
+     "instruction": "온돌감이 생길 수 있으니 착용시 주의하세요."
+    },
+    {
+     "category": "dry",
+     "instruction": "원단 특성상 필링이 생길 수 있으니 주의하세요."
+    }
+   ],
+   "warnings": [
+    "온돌감 발생 주의",
+    "필링 발생 주의"
+   ],
+   "country_of_origin": "대한민국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 8.12,
+   "input_tokens": 3039,
+   "output_tokens": 246
+  }
+ },
+ "web_ko/ko_12.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 70.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 10.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 3.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "dry",
+     "instruction": "단독 드라이"
+    }
+   ],
+   "warnings": [
+    "단독 세탁"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": [
+    "size",
+    "price",
+    "product_name",
+    "brand",
+    "color",
+    "product_code"
+   ]
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 11.33,
+   "input_tokens": 3039,
+   "output_tokens": 347
+  }
+ },
+ "web_ko/ko_13.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "size_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "U7121TFT51BLU0110",
+   "color": null,
+   "size": {
+    "label": "110(2XL)",
+    "body": {
+     "chest_cm": 107.5,
+     "waist_cm": 112.0,
+     "hip_cm": null,
+     "height_cm": 180.0
+    }
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 77.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 23.0
+      }
+     ]
+    },
+    {
+     "part": "겉감1",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 77.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 23.0
+      }
+     ]
+    },
+    {
+     "part": "겉감2",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 97.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 3.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "단독 세탁"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 13.05,
+   "input_tokens": 2626,
+   "output_tokens": 452
+  }
+ },
+ "web_ko/ko_14.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label",
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": "형가리산거위솜",
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "거위솜털",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "중재솜털",
+       "percent": 90.0
+      },
+      {
+       "fiber": "깃털",
+       "percent": 10.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dry_clean",
+     "instruction": "드라이클리닝 가능"
+    },
+    {
+     "category": "iron",
+     "instruction": "약한 열로 철정리"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": "한국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 11.17,
+   "input_tokens": 2806,
+   "output_tokens": 373
+  }
+ },
+ "web_ko/ko_15.jpg": {
+  "tag": {
+   "label_types": [
+    "size_label",
+    "composition_label",
+    "care_label",
+    "brand_label",
+    "other"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "PJTZ5BEK081",
+   "color": null,
+   "size": {
+    "label": "M\n30",
+    "body": {
+     "chest_cm": 76.0,
+     "waist_cm": null,
+     "hip_cm": null,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 76.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 22.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 2.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": 76.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 22.0
+      },
+      {
+       "fiber": "폴리우레탄",
+       "percent": 2.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "표백제 사용 금지",
+    "건조기 사용 금지",
+    "철박 금지"
+   ],
+   "country_of_origin": "중국",
+   "manufacture_date": "2020.04",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 15.04,
+   "input_tokens": 2855,
+   "output_tokens": 502
+  }
+ },
+ "web_ko/ko_16.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag",
+    "size_label",
+    "composition_label",
+    "care_label",
+    "brand_label",
+    "other"
+   ],
+   "readability": "good",
+   "brand": "에프엑스씨 (RESPIRO)",
+   "product_name": null,
+   "product_code": "FRW 21834W",
+   "color": "블랙",
+   "size": {
+    "label": "76(구29)",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 50000,
+    "original_krw": null,
+    "raw_text": "판매원 (주)에프엑스씨 판매가격"
+   },
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "면",
+       "percent": null
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 12.81,
+   "input_tokens": 3856,
+   "output_tokens": 306
+  }
+ },
+ "web_ko/ko_17.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dry_clean",
+     "instruction": "드라이클리닝 가능"
+    }
+   ],
+   "warnings": [],
+   "country_of_origin": "한국",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 6.86,
+   "input_tokens": 3206,
+   "output_tokens": 190
+  }
+ },
+ "web_ko/ko_18.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "울",
+       "percent": 80.0
+      },
+      {
+       "fiber": "폴리에스터",
+       "percent": 20.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "오리솜털",
+       "percent": 80.0
+      },
+      {
+       "fiber": "오리깃털",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "자수, 상식, 상표, 유니레이스, 밴드, 심지, 보관재 제외"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 12.52,
+   "input_tokens": 3576,
+   "output_tokens": 354
+  }
+ },
+ "web_ko/ko_19.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label",
+    "other"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "C-816",
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [],
+   "care": [
+    {
+     "category": "dryclean",
+     "instruction": "별도세탁후 즉시 건조하여주십시오"
+    }
+   ],
+   "warnings": [
+    "탈색,이염물질 우려가 있으니 테스트후 표백제 및 강력효소제를 사용하지 마시고",
+    "부주의로 인해 변형된 상품은 반품불가합니다",
+    "a/s보증기간은 1년입니다"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": "2023.07",
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 12.12,
+   "input_tokens": 4535,
+   "output_tokens": 235
+  }
+ },
+ "web_ko/ko_20.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label",
+    "care_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": null,
+   "color": "노란색",
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "오리솜털",
+       "percent": 90.0
+      },
+      {
+       "fiber": "나일론",
+       "percent": 10.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "40도 이하 물세탁"
+    },
+    {
+     "category": "dryclean",
+     "instruction": "드라이클리닝 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "철제 사용 금지"
+    },
+    {
+     "category": "other",
+     "instruction": "세탁 후 건조기 사용 금지, 드라이클리닝 가능"
+    }
+   ],
+   "warnings": [
+    "단독 세탁",
+    "물빠짐 주의",
+    "충전재 세척 전 옷을 닫아두세요"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 14.09,
+   "input_tokens": 2700,
+   "output_tokens": 486
+  }
+ },
+ "web_ko/ko_21.jpg": {
+  "tag": {
+   "label_types": [
+    "composition_label"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "WHJDE4V37U-00",
+   "color": null,
+   "size": null,
+   "price": null,
+   "composition": [
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "주머니감",
+     "fibers": [
+      {
+       "fiber": "폴리에스터",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "거위솜털",
+       "percent": 80.0
+      },
+      {
+       "fiber": "오리깃털",
+       "percent": 20.0
+      }
+     ]
+    }
+   ],
+   "care": [],
+   "warnings": [
+    "물빠짐 주의"
+   ],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 11.4,
+   "input_tokens": 2866,
+   "output_tokens": 377
+  }
+ },
+ "web_ko/ko_22.jpg": {
+  "tag": {
+   "label_types": [
+    "price_tag",
+    "size_label",
+    "composition_label",
+    "brand_label",
+    "other"
+   ],
+   "readability": "good",
+   "brand": null,
+   "product_name": null,
+   "product_code": "SJPSSMF3171",
+   "color": "BEIGE",
+   "size": {
+    "label": "95",
+    "body": null
+   },
+   "price": {
+    "amount_krw": 476000,
+    "original_krw": null,
+    "raw_text": "판매가격 : ₩476,000"
+   },
+   "composition": [],
+   "care": [],
+   "warnings": [],
+   "country_of_origin": null,
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 10.94,
+   "input_tokens": 4535,
+   "output_tokens": 220
+  }
+ },
+ "web_ko/ko_23.jpg": {
+  "tag": {
+   "label_types": [
+    "care_label",
+    "composition_label",
+    "brand_label"
+   ],
+   "readability": "good",
+   "brand": "컬럼비아/Columbia",
+   "product_name": "솜털 재킷",
+   "product_code": "CY4-WE0866-010-100(L)",
+   "color": null,
+   "size": {
+    "label": "100(L)",
+    "body": {
+     "chest_cm": 100.0,
+     "waist_cm": 100.0,
+     "hip_cm": 135.0,
+     "height_cm": null
+    }
+   },
+   "price": null,
+   "composition": [
+    {
+     "part": "겉감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "안감",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    },
+    {
+     "part": "충전재",
+     "fibers": [
+      {
+       "fiber": "거위솜털",
+       "percent": 90.0
+      },
+      {
+       "fiber": "거위깃털",
+       "percent": 10.0
+      }
+     ]
+    },
+    {
+     "part": "배색",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 90.0
+      }
+     ]
+    },
+    {
+     "part": "주머니감",
+     "fibers": [
+      {
+       "fiber": "폴리우레탄",
+       "percent": 10.0
+      }
+     ]
+    },
+    {
+     "part": "본체",
+     "fibers": [
+      {
+       "fiber": "나일론",
+       "percent": 100.0
+      }
+     ]
+    }
+   ],
+   "care": [
+    {
+     "category": "wash",
+     "instruction": "30도 이하 물세탁"
+    },
+    {
+     "category": "dry",
+     "instruction": "건조기 사용 금지"
+    },
+    {
+     "category": "iron",
+     "instruction": "약한 열로 철정리"
+    },
+    {
+     "category": "other",
+     "instruction": "세탁제 사용 후 충분히 헹구기, 분리 세탁, 드라이클리닝 금지"
+    }
+   ],
+   "warnings": [
+    "분리 세탁",
+    "드라이클리닝 금지",
+    "영문 라벨과 한글 라벨 표기가 달라 한글 표기를 따랐어요"
+   ],
+   "country_of_origin": "베트남",
+   "manufacture_date": null,
+   "other_price_tags": [],
+   "uncertain_fields": []
+  },
+  "meta": {
+   "task": "tag_extract",
+   "provider": "ollama",
+   "model": "qwen3.5:4b",
+   "latency_s": 19.53,
+   "input_tokens": 2536,
+   "output_tokens": 703
+  }
+ }
+}
