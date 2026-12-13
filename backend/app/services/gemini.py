@@ -48,7 +48,7 @@ def get_client() -> genai.Client:
 
 def _new_client() -> genai.Client:
     if not GEMINI_API_KEY:
-        raise RuntimeError("GEMINI_API_KEY가 없습니다. LLMfinal/.env 파일을 확인하세요 (.env.example 참고).")
+        raise RuntimeError("GEMINI_API_KEY가 없습니다. 저장소 루트의 .env 파일을 확인하세요 (.env.example 참고).")
     return genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=REQUEST_TIMEOUT_MS))
 
 

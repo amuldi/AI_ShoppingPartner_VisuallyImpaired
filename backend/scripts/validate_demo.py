@@ -1,11 +1,11 @@
 """시연 전 종합 검증: 페이지·채팅·택 판독·평가·옷 분석·음성 합성과 말투 일관성.
-사용 (LLMfinal/backend 에서): python3 scripts/validate_demo.py <서버 주소> [반복횟수]
+사용 (backend 폴더에서): python3 scripts/validate_demo.py <서버 주소> [반복횟수]
   예) python3 scripts/validate_demo.py http://127.0.0.1:8010 1"""
 import json, re, sys, time, uuid, urllib.request, urllib.parse, urllib.error
 import mimetypes, os
 
 BASE = sys.argv[1].rstrip("/")
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))  # LLMfinal
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))  # 저장소 루트
 fails, warns = [], []
 
 FORMAL = re.compile(r"[가-힣]+(습니다|입니다|합니다|됩니다|십시오|습니까)(?=[\s.,!?]|$)")
