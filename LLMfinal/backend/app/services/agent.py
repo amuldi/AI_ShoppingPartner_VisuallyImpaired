@@ -17,7 +17,7 @@ from google.genai import types
 
 from app.config import TASK_MODELS
 from app.schemas import ChatRequest, Prefs, UserProfile, Weights
-from app.services.tone import clean_llm_text, to_haeyo
+from app.services.tone import clean_llm_text, has_meta_leak, to_haeyo
 from app.services.transcript import budget_from_text, normalize_transcript
 from app.services import cache, fashion_search, knowledge
 from app.services.llm import generate
@@ -755,6 +755,8 @@ def run_chat(req: ChatRequest) -> dict[str, Any]:
 
         if not fn_calls:
             reply_text = clean_llm_text(re.sub(r"[*#`]+", "", resp.text or "").strip())
+            if has_meta_leak(reply_text):  # 내부 점검 문구가 섞인 답은 버리고 아래 대체 문장을 쓴다
+                reply_text = ""
             break
 
         if cand_content:
@@ -776,7 +778,13 @@ def run_chat(req: ChatRequest) -> dict[str, Any]:
         contents.append(types.Content(role="user", parts=fn_response_parts))
 
     if not reply_text:
-        reply_text = "죄송해요. 답변을 정리하지 못했어요. 다시 한 번 말씀해 주세요."
+        action = (state.get("profile_update") or {}).get("action")
+        if action == "saved":
+            reply_text = "취향을 새로 저장했어요. 앞으로 이 기준에 맞춰 추천해 드릴게요."
+        elif action == "dismissed":
+            reply_text = "알겠어요. 기존 취향은 그대로 두고 이번 요청만 반영할게요."
+        else:
+            reply_text = "죄송해요. 답변을 정리하지 못했어요. 다시 한 번 말씀해 주세요."
 
     reply_text = _profile_safety_net(req, state, reply_text)
 
